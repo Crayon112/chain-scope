@@ -2,6 +2,7 @@ import http from 'node:http'
 import {readFile} from 'node:fs/promises'
 import {createRequire} from 'node:module'
 import {readSnapshot,refresh,HOUR} from './scripts/refresh.mjs'
+import {worldEnergy} from './scripts/world.mjs'
 import {industries,materials} from './public/catalog.js'
 import {codes,readTrade,updateTrade} from './scripts/trade.mjs'
 import regions from './data/regions.json' with {type:'json'}
@@ -16,7 +17,7 @@ for(const name of names){
 }
 const files=new Map(['index.html','app.js','style.css','sources.js','catalog.js','assets/materials.webp','assets/industries.webp','assets/mark.svg'].map(name=>['/'+name,name]))
 files.set('/','index.html')
-for(const name of ['hub.js','hub.css','mapping.js','firms.js','routes.js'])files.set('/'+name,name)
+for(const name of ['hub.js','hub.css','mapping.js','firms.js','routes.js','units.js','reports.js'])files.set('/'+name,name)
 const datasets=new Map(['industries','china-io','world-usda','world-energy','companies','paths','examples','audit'].map(key=>['/api/'+key,new URL('./data/'+key+'.json',import.meta.url)]))
 const types={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',webp:'image/webp',svg:'image/svg+xml'}
 const state=await readSnapshot()
@@ -24,10 +25,11 @@ const trade=await readTrade()
 const overview={}
 async function worldSummary(){
   for(const id of ['energy','usda']){
-    if(overview[id]?.hash===state.feeds[id]?.hash&&overview[id])continue
+    const extra=id==='energy'?state.feeds.fossils?.hash:null
+    if(overview[id]?.hash===state.feeds[id]?.hash&&overview[id]&&overview[id].extra===extra)continue
     try{
-      const {items,count,hash}=JSON.parse(await readFile(datasets.get('/api/world-'+id)))
-      overview[id]={names:Object.keys(items),count,hash}
+      const {items,count,hash}=id==='energy'?await worldEnergy():JSON.parse(await readFile(datasets.get('/api/world-'+id)))
+      overview[id]={names:Object.keys(items),count,hash,extra}
     }catch{overview[id]={names:[],count:0}}
   }
   return overview
@@ -76,6 +78,7 @@ const server=http.createServer(async(req,res)=>{
       return json(202,{running})
     }
     if(req.method!=='GET'&&req.method!=='HEAD')return json(405,{error:'不支持此操作'})
+    if(pathname==='/api/world-energy')return json(200,await worldEnergy())
     if(datasets.has(pathname))return send(200,'application/json; charset=utf-8',await readFile(datasets.get(pathname)))
     if(pathname==='/api/trade')return json(200,{...trade,partners:regions.partners,collecting,codes,hs})
     if(pathname==='/api/data')return json(200,{...state,running,revision,trade:coverage(),world:await worldSummary()})
@@ -96,6 +99,7 @@ export async function staticFiles(){
     ['api/trade.json',JSON.stringify({...trade,partners:regions.partners,collecting,codes,hs})],
   ])
   for(const [key,url] of datasets)output.set(key.slice(1)+'.json',await readFile(url))
+  output.set('api/world-energy.json',JSON.stringify(await worldEnergy()))
   return output
 }
 if(process.env.BUILD_PAGES!=='1')server.listen(Number(process.env.PORT||4173),process.env.HOST||'127.0.0.1',()=>{

@@ -10,7 +10,7 @@ const weight=v=>v==null?'—':(v/1000).toLocaleString('zh-CN',{maximumFractionDi
 const total=x=>x.find(r=>!r[0])
 const cn=(a,b)=>a.localeCompare(b,'zh-CN')
 const match=(text,q)=>text.toLowerCase().includes(q.trim().toLowerCase())
-const units={'(MT)':'吨','(1000 MT)':'千吨','(1000 MT CWE)':'千吨胴体重当量','(1000 HEAD)':'千头','(1000 60 KG BAGS)':'千袋（60 千克 / 袋）','1000 480 lb. Bales':'千包（480 磅 / 包）'}
+import {worldUnits,chinaYear} from './units.js'
 const aliasHS={锂电池:'850760',电动汽车:'870380',钢轨:null,原铝:'7601',轮胎:'4011',一次性注射器:'901831',原盐:'2501',铅酸电池:'850710',变压器:'8504',冰箱:'8418',风电机组:'850231',工业电机:'8501',光伏组件:'854143',货船:'8901',废铝罐:'7602',水产饲料:null}
 export function createHub({ic,esc,external,main,readData,go,tell}){
   const s={page:'catalog',q:'',sector:'',gap:'',io:8,product:'大豆',year:'',region:'',area:'',sort:1,hs:'283691',partner:''}
@@ -130,20 +130,24 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
   }
   function world(){
     if(!global[s.product])s.product=Object.keys(global)[0]
-    const group=global[s.product],ag=group.id==='usda',publisher=ag?'USDA · PSD':'Our World in Data · Energy'
+    const group=worldUnits(global[s.product]),ag=group.id==='usda',publisher=ag?'USDA · PSD':'Our World in Data · Energy'
     const feed=data().feeds[group.id]
     const years=Array.from(new Set(Object.values(group.markets).flatMap(m=>m.rows.map(row=>row[0])))).sort((a,b)=>b-a)
-    if(!years.includes(+s.year))s.year=String(years[0])
+    if(!years.includes(+s.year))s.year=String(years.find(y=>y<=chinaYear())??years[0])
     const use=group.use||(s.product==='电力'?'电力需求':'国内消费量')
-    const unit=units[group.unit]||group.unit
+    const unit=group.unit
+    const vintage=y=>ag&&+y>=chinaYear()?y+'（可能为预测）':y
+    const paired=(m,y)=>m.grapherYears?.includes(+y)
+    const origin=(m,y)=>paired(m,y)?group.productionURL:group.url
     const lst=Object.entries(group.markets).map(([code,m])=>({code,...m,row:m.rows.find(r=>r[0]===+s.year)})).filter(m=>m.row)
     const rows=lst.filter(m=>match([m.name,m.code].join(' '),s.region)).sort((a,b)=>(b.row[s.sort]??-Infinity)-(a.row[s.sort]??-Infinity)||cn(a.name,b.name))
     const productList=Object.keys(global).sort(cn)
     const fields=['产量',use,...(ag?['进口量','出口量']:[])]
-    const chooser=select('product',productList.map(n=>[n,n]),'品种')+select('year',years.map(y=>[y,y]),ag?'市场年度':'年份')+select('sort',fields.map((n,i)=>[i+1,n+'降序']),'排序')+search('region','搜索国家或地区')
+    const chooser=select('product',productList.map(n=>[n,n]),'品种')+select('year',years.map(y=>[y,vintage(y)]),ag?'市场年度':'年份')+select('sort',fields.map((n,i)=>[i+1,n+'降序']),'排序')+search('region','搜索国家或地区')
     const note=ag?'市场年度以起始年标注，最近年度可能为预测。'+(group.use==='鲜食消费量'?'鲜食消费不含加工等用途。':group.use==='总消耗量'?'总消耗量含非食用消耗。':'')+'产消差未计进出口和库存。':'发电或能源产量与消费的统计范围可能不同。分电源指标仅提供发电量。'
-    const info=`${note} 汇总地区可能重叠，不可相加。空值显示为横线。`
-    const evidence=(name,y)=>source(name+' · '+s.product+' · '+y,unit+' · '+group.description+'。'+note,publisher,group.url)
+    const info=`${note} ${group.originalUnit?'原表单位 '+group.originalUnit+'，统一换算为 '+unit+'。':''}汇总地区可能重叠，不可相加。空值显示为横线。`
+    const evidence=(m,y)=>source(m.name+' · '+s.product+' · '+vintage(y),unit+' · '+group.description+'。'+info,publisher,origin(m,y))+
+      (paired(m,y)?' data-demand="'+esc(group.consumptionURL)+'"':'')
     const cell=(v,index,max)=>`<td class="num"><div class="hub-meter" style="--pct:${!max||v==null?0:Math.max(0,v/max*100)}%;--color:${index===1?'#e2edff':'#def5f0'}">${fmt(v)}</div></td>`
     const comparable=ag&&!group.use
     const diff=r=>r[1]!=null&&r[2]!=null&&r[2]>=0?Math.round((r[1]-r[2])*1e5)/1e5:null
@@ -153,13 +157,15 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
     const numeric=(r,max)=>cell(r[1],1,max)+(r[2]<0?'<td title="来源为负值，暂不用于比较">原表负值 '+fmt(r[2])+'</td>':cell(r[2],2,max))+(ag?`<td>${fmt(r[3])}</td><td>${fmt(r[4])}</td>`:'')+rel(r)
     const max=maximum(rows.map(m=>m.row))
     const head=['市场',...cols]
-    const body=rows.map(m=>`<tr ${evidence(m.name,s.year)} class="${s.area===m.code?'is-area':''}"><td><button class="hub-name" data-area="${esc(m.code)}">${esc(m.name)}${ic('ChartSpline',15)}</button>${m.aggregate?' <small>汇总</small>':''}</td>${numeric(m.row,max)}</tr>`).join('')
+    const body=rows.map(m=>`<tr ${evidence(m,s.year)} class="${s.area===m.code?'is-area':''}"><td><button class="hub-name" data-area="${esc(m.code)}">${esc(m.name)}${ic('ChartSpline',15)}</button>${m.aggregate?' <small>汇总</small>':''}</td>${numeric(m.row,max)}</tr>`).join('')
     const current=group.markets[s.area]
-    const history=current&&s.area?panel(esc(current.name)+' · '+esc(s.product),'历史序列 · '+esc(unit),table(['年度',...cols],current.rows.slice().reverse().map(r=>`<tr ${evidence(current.name,r[0])}><td>${r[0]}</td>${numeric(r,maximum(current.rows))}</tr>`).join('')),'<button class="btn" data-area="">收起</button>'):''
+    const history=current&&s.area?panel(esc(current.name)+' · '+esc(s.product),'历史序列 · '+esc(unit),table(['年度',...cols],current.rows.slice().reverse().map(r=>`<tr ${evidence(current,r[0])}><td>${vintage(r[0])}</td>${numeric(r,maximum(current.rows))}</tr>`).join('')),'<button class="btn" data-area="">收起</button>'):''
     outName=s.product+'-'+s.year+'-全球供需'
-    exportRows=[['品种','原字段','单位','年度','地区代码或原名',...head,'说明','来源'],...rows.map(m=>[s.product,group.description,unit,s.year,m.code,m.name,...m.row.slice(1,ag?5:3),...(comparable?[diff(m.row)]:[]),info,group.url])]
+    exportRows=[['品种','原字段','单位','年度','地区代码或原名',...head,'说明','产量来源','消费来源'],...rows.map(m=>[s.product,group.description,unit,s.year,m.code,m.name,...m.row.slice(1,ag?5:3),...(comparable?[diff(m.row)]:[]),info,origin(m,s.year),paired(m,s.year)?group.consumptionURL:group.url])]
+    const newer=group.fossilHash&&data().feeds.fossils
+    const extra=newer?' '+external('分品种产量',group.productionURL)+' '+external('消费量',group.consumptionURL):''
     const hs=commodityHS(s.product)
-    return `<div class="hub-filter">${chooser}</div><div class="hub-tags">${graphLinks(s.product)}${hs?menu('trade',hs,'中国贸易 · HS '+hs):''}</div>${history}${panel(esc(s.product)+' · '+s.year+' <small>'+rows.length+' 条地区记录 · '+esc(unit)+'</small>',esc(group.description)+'　·　点击市场名称查看历年数据。',table(head,body),external(publisher,group.url))}<p class="hub-note">${info} 上次核验 ${dates(feed.success)}（北京时间）。${feed.failure||feed.hash!==group.hash?'最近检查异常或数据正在更新，请核对来源。':''}</p>`
+    return `<div class="hub-filter">${chooser}</div><div class="hub-tags">${graphLinks(s.product)}${hs?menu('trade',hs,'中国贸易 · HS '+hs):''}</div>${history}${panel(esc(s.product)+' · '+vintage(s.year)+' <small>'+rows.length+' 条地区记录 · '+esc(unit)+'</small>',esc(group.description)+'　·　点击市场名称查看历年数据。',table(head,body),external(publisher,group.url)+extra)}<p class="hub-note">${info} 最近成功检查 ${dates(feed.success)}（北京时间）。${newer?'能源分品种表 '+dates(newer.success)+'。':''}${feed.failure||feed.hash!==group.hash||newer&&(newer.failure||newer.hash!==group.fossilHash)?'最近检查异常或数据正在更新，请核对来源。':''}</p>`
   }
   function commerce(){
     const list=Object.keys(trade.items).sort((a,b)=>cn(trade.codes[a],trade.codes[b]))

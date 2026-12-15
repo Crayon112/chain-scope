@@ -4,7 +4,8 @@ import {fileURLToPath} from 'node:url'
 import {resolve} from 'node:path'
 import {setTimeout as delay} from 'node:timers/promises'
 import {nbsURL,nbsLink,fromNBS} from './feeds.mjs'
-import {saveWorld} from './world.mjs'
+import {saveWorld,saveFossils} from './world.mjs'
+import {currentJobs,releaseDate} from './current.mjs'
 import {minerals,mineralURL,fromMineral,fromEnergy,fromUSDA,fromEast,pdfText,energyURL,usdaURL,eastURL,eastLink} from './feeds.mjs'
 const directory=fileURLToPath(new URL('../data/',import.meta.url))
 const path=directory+'snapshot.json'
@@ -33,7 +34,7 @@ async function download(url,old={},time=35000) {
   const res=await fetch(url,{headers,signal:AbortSignal.timeout(time)})
   if(res.status===304&&old.items)return null
   if(!res.ok)throw Error('HTTP '+res.status)
-  if(new URL(url).hostname!==new URL(res.url).hostname)throw Error('请求跳转到未知来源')
+  if(new URL(url).hostname!==new URL(res.url).hostname||!res.url.startsWith('https://'))throw Error('请求跳转到未知来源')
   const bytes=new Uint8Array(await res.arrayBuffer())
   const hash=createHash('sha256').update(bytes).digest('hex')
   if(old.items&&old.hash===hash)return null
@@ -42,14 +43,20 @@ async function download(url,old={},time=35000) {
 export function validate(items,prev={}) {
   if(!Object.keys(items).length)throw Error('空数据')
   for(const name of Object.keys(prev))if(!items[name])throw Error('历史品种缺失')
-  for(const [name,{rows}] of Object.entries(items)) {
+  for(const [name,{rows,unit,kind,additional}] of Object.entries(items)) {
+    if(prev[name]?.unit&&prev[name].unit!==unit)throw Error('原始计量单位变更 '+name)
+    if(prev[name]?.additional&&!additional)throw Error('明细序列缺失 '+name)
+    if(prev[name]&&(prev[name].area!==items[name].area||prev[name].kind!==kind||prev[name].spec!==items[name].spec))throw Error('统计范围或规格变化 '+name)
+    if(additional)validate(additional,prev[name]?.additional||{})
     const last=prev[name]?.rows.at(-1)
     if(!rows.length||(last&&last[0]>rows.at(-1)[0]))throw Error('统计期间倒退')
     for(const [i,[period,p,c]] of rows.entries()) {
-      if(!/^\d{4}(-\d{2})?$/.test(period)||(i&&period<=rows[i-1][0])||!Number.isFinite(p)||p<0||(c!==null&&(!Number.isFinite(c)||c<0)))throw Error('日期或数量异常')
+      const pattern=kind==='price'?/^\d{4}-(0[1-9]|1[012])-(01|11|21)$/:/^\d{4}(-(0[1-9]|1[012]))?$/
+      if(!pattern.test(period)||(i&&period<=rows[i-1][0])||!Number.isFinite(p)||p<0||(c!==null&&(!Number.isFinite(c)||c<0)))throw Error('日期或数量异常')
     }
+    if(kind==='price'&&!rows.every(row=>row[2]===null&&Number.isFinite(row[4])&&Number.isFinite(row[5])))throw Error('价格与数量列混淆')
     const value=rows.at(-1)[1]
-    if(last?.[1]&&(value>last[1]*5||value<last[1]/5))throw Error('产量变化异常，需人工复核')
+    if(last?.[1]&&kind!=='ytd'&&(value>last[1]*5||value<last[1]/5))throw Error('数值变化异常，需人工复核')
   }
 }
 export function jobs(){
@@ -71,7 +78,6 @@ export function jobs(){
       const url=nbsLink(new TextDecoder().decode(list.bytes))
       if(url)return download(url,url===old.url?old:{})
     }
-    if(old.items)return download(old.url,old)
     throw Error('公告目录无可用月报')
   }},
   {id:'energy',title:'OWID · 世界能源数据',url:energyURL,parse:fromEnergy,time:150000},
@@ -83,7 +89,23 @@ export function jobs(){
       return download(usdaURL,old,540000)
     }
   }})
-  return result
+  return [...result,...currentJobs(download)]
+}
+export function retainHistory(items,previous){
+  for(const [key,item] of Object.entries(items)){
+    const prior=previous.items?.[key]
+    if(!prior)continue
+    if(prior.unit!==item.unit||prior.area!==item.area||prior.kind!==item.kind)throw Error('序列统计口径变更 '+key)
+    if(prior.spec!==item.spec)throw Error('价格规格变化 '+key)
+    if(item.rows.at(-1)[0]<prior.rows.at(-1)[0])throw Error('报表期间早于缓存')
+    const history=prior.rows.filter(r=>r[0]<item.rows[0][0]).map(r=>{
+      const row=r.slice()
+      row[3]||=previous.url
+      return row
+    })
+    item.rows=[...history,...item.rows].slice(-36)
+    if(item.additional&&prior.additional)retainHistory(item.additional,{items:prior.additional,url:previous.url})
+  }
 }
 export async function updateFeed(job,previous={}) {
   const base={title:job.title,url:job.url,...previous}
@@ -91,19 +113,15 @@ export async function updateFeed(job,previous={}) {
     const downloadResult=job.load?await job.load(previous):await download(job.url,previous.url===job.url?previous:{},job.time)
     if(downloadResult){
       const {bytes,...metadata}=downloadResult
-      const items=await job.parse(bytes)
-      // A weekly brief may only quote one or two months. Keep earlier vintages with their own source URL.
-      if(['east','nbs'].includes(job.id)&&previous.items){
-        for(const [key,item] of Object.entries(items)){
-          const prior=previous.items[key]
-          if(!prior||prior.unit!==item.unit)continue
-          if(item.rows.at(-1)[0]<prior.rows.at(-1)[0])throw Error('报表期间早于缓存')
-          item.rows=[...prior.rows.filter(r=>r[0]<item.rows[0][0]).map(r=>[...r.slice(0,3),r[3]||previous.url]),...item.rows].slice(-36)
-        }
-      }
+      const parsed=await job.parse(bytes)
+      const items=job.id==='fossils'?parsed.items:parsed
+      if(['east','nbs','nbsPair','nbsEnergy','prices','worldsteel','annual','grain','cotton'].includes(job.id))retainHistory(items,previous)
+      if(job.id==='casde'&&previous.published>metadata.published)throw Error('报告版本倒退')
       validate(items,previous.items)
+      if(job.id==='fossils')await saveFossils(parsed,metadata.hash)
       if(['energy','usda'].includes(job.id))await saveWorld(job.id,bytes,metadata.hash)
-      Object.assign(base,metadata,{items,updated:now()})
+      const published=metadata.published||Object.values(items)[0]?.published||releaseDate(metadata.url||'')||releaseDate(metadata.origin||'')
+      Object.assign(base,metadata,{items,published,updated:now()})
     }
     return {...base,checked:now(),failure:null,success:now()}
   }catch(err){

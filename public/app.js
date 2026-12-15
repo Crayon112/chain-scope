@@ -2,7 +2,7 @@ import icons from './icons.js'
 import {createHub,pages,api} from './hub.js'
 import {firms} from './firms.js'
 import {materials,industries,chains} from './catalog.js'
-import {refs,observations,status,isEstimate,firmRefs,cases} from './sources.js'
+import {refs,seriesByName,selectSeries,candidates,status,firmRefs,cases} from './sources.js'
 
 const $=s=>document.querySelector(s)
 const $$=s=>Array.from(document.querySelectorAll(s))
@@ -14,10 +14,25 @@ const number=v=>v==null?'—':v.toLocaleString('zh-CN',{maximumFractionDigits:4}
 const fmtTime=(s,date=false)=>!s?'尚未检查':new Date(s).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',...(date?{month:'2-digit',day:'2-digit'}:{}),hour:'2-digit',minute:'2-digit',hour12:false})
 const tone={'供大于需':'blue','供小于需':'red','供需平衡':'green','产量低于消费':'red','产量高于消费':'blue','产消相等':'green'}
 const badge=st=>`<span class="badge ${tone[st]||''}">${st}</span>`
-const timeLabel=item=>{
-  if(!item)return ''
-  const [y,m]=item.rows.at(-1)[0].split('-')
-  return y+(item.id==='usda'?' 市场年度':' 年')+(m?' '+Number(m)+' 月':'')+(isEstimate(item)?'（预估）':'')
+import {timeLabel,kinds,labels as measure,isOld,phase} from './units.js'
+import {reports,marketNotes} from './reports.js'
+let groups={},boardStats={},quotes={},priceMode=false
+const filters={area:'',kind:'',period:'',quality:''}
+const currentItem=name=>(active===1?boardStats:stats)[name]
+const age=v=>v.failure?'检查失败，沿用上次数据':isOld(v)?'较早数据':''
+const periodText=v=>timeLabel(v)+(age(v)?' · '+age(v):'')
+const sourceLinks=v=>external(v.title,v.url)+(v.demandUrl?' '+external('消费数据',v.demandUrl):'')
+function original(v){
+  if(v.unit===v.originalUnit)return ''
+  const period=v.rows.at(-1)[0]
+  const raw=v.rawRows.find(r=>r[0]===period)
+  const parts=raw.slice(1,3).filter(x=>x!=null).map(x=>number(v.kind==='price'?x/v.scale:x))
+  return '原表 '+parts.join(' / ')+' '+v.originalUnit+'，按 '+v.scale+' 倍换算为 '+v.unit+'。'
+}
+const dateInfo=v=>(v.published?'发布于 '+v.published+' · ':'')+(v.id?'最近成功检查 '+fmtTime(v.success,true):'人工整理 · 固定统计期')
+function trendRows(item){
+  const year=item.rows.at(-1)[0].slice(0,4)
+  return item.rows.filter(r=>item.kind!=='ytd'||r[0].startsWith(year)).slice(-12)
 }
 function sample(name){
   const {tile}=materials[name]
@@ -52,7 +67,7 @@ function tell(msg){
 }
 function health(){
   const bad=Object.values(data.feeds).filter(v=>v.failure).length
-  $('#health').innerHTML=`<button class="health-info" data-act="sources"><strong><i class="dot ${bad?'warn':''}"></i>${data.running?'正在同步数据':bad?'部分来源异常':'每小时自动更新'}</strong><small>上次检查 ${fmtTime(data.lastCheck,true)}</small></button>
+  $('#health').innerHTML=`<button class="health-info" data-act="sources"><strong><i class="dot ${bad?'warn':''}"></i>${data.running?'正在同步数据':bad?'部分来源异常':'每小时尝试检查'}</strong><small>上次检查 ${fmtTime(data.lastCheck,true)}</small></button>
     ${ib('RefreshCw','refresh','立即检查数据源')}`
   $('#health').classList.toggle('running',data.running)
 }
@@ -67,7 +82,7 @@ function sidebar(){
 }
 function navigate(index,page,value){
   active=index;full=false
-  if(active!==3&&location.hash)history.replaceState(null,'',location.pathname+location.search)
+  if(active!==3)history.replaceState(null,'',location.pathname+location.search+(active===1?(priceMode?'#prices':'#board'):active===2?'#sources':''))
   document.body.classList.remove('menu-open','fullscreen')
   document.title='链观 · '+(active?sections[index][1]:chain.name+'产业链')
   $('#sections').innerHTML=[0,1,3,4,2].map(i=>`<button data-tab="${i}" class="${active===i?'active':''}">${ic(sections[i][0])}${sections[i][1]}</button>`).join('')
@@ -220,26 +235,25 @@ function changeZoom(z){
 
 const diff=(s,d)=>Number((s-d).toFixed(4))
 function spark(item,i){
-  const vals=item.rows.slice(-12).map(r=>i===3?diff(r[1],r[2]):r[i])
+  const vals=trendRows(item).map(r=>i===3?diff(r[1],r[2]):r[i])
   if(vals.length<2)return ''
   const lo=Math.min(...vals),hi=Math.max(...vals)
   const d=vals.map((v,j)=>(j?'L':'M')+j*(85/(vals.length-1))+' '+(30-(v-lo)*26/(hi-lo||1))).join(' ')
   return `<svg class="spark" viewBox="0 0 85 36"><defs><linearGradient id="spark${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".2"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs><path d="${d}L85 36 H0 Z" fill="url(#spark${i})"/><path d="${d}" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>`
 }
-function metrics(name,withSpark=true){
-  const item=stats[name]
+function metrics(name,withSpark=true,item=stats[name]){
   if(!item)return '<div class="no-quant">暂缺可核实的供需量，可查看上下游路径和相关企业。</div>'
-  const [,s,d]=item.rows.at(-1)
-  const val=[s,d,item.compare&&d!=null?diff(s,d):null]
-  const labels=[d==null||item.id==='usda'?'产量':'供应量',item.id==='usda'?'国内消费量':'需求量',item.id==='usda'?'产消差':'供需差']
+  const [,s,d,,pct,change]=item.rows.at(-1)
+  const val=item.kind==='price'?[s,change,pct]:[s,d,item.compare&&d!=null?diff(s,d):null]
+  const labels=measure(item)
   return val.map((v,i)=>`<div class="metric m${i+1} ${i===2&&v<0?'neg':''}" data-stat="${name}">
-    <div><small>${labels[i]}</small><strong>${v===null?'—':(i===2&&v>0?'+':'')+number(v)}${v!==null?`<em>${item.unit}</em>`:''}</strong></div>
+    <div><small>${labels[i]}</small><strong>${v===null?'—':(i===2&&v>0?'+':'')+number(v)}${v!==null?`<em>${item.kind==='price'&&i===2?'%':item.unit}</em>`:''}</strong></div>
     ${withSpark&&v!=null?spark(item,i+1):''}</div>`).join('')
 }
 function summary(){
   const item=stats[selected]
   $('#summary').innerHTML=`<div class="summary-head"><div><h2>${selected} ${badge(status(item))}</h2>
-    <small>${item?item.area+' · '+timeLabel(item):'供应关系 · '+materials[selected].companies.length+' 家相关企业'}</small></div></div>
+    <small>${item?item.area+' · '+periodText(item):'供应关系 · '+materials[selected].companies.length+' 家相关企业'}</small></div></div>
     <div class="metrics">${metrics(selected)}</div>
     <button class="details" data-detail="${selected}">查看详情 ${ic('ChevronRight',16)}</button>`
 }
@@ -247,8 +261,8 @@ function basic(name){
   return `<button class="material-link" data-detail="${name}">${sample(name)}${name}</button>`
 }
 function figures(name){
-  const v=stats[name],r=v?.rows.at(-1)
-  return `<td>${v?v.area+' · '+timeLabel(v):'—'}</td><td class="num">${v?number(r[1])+' '+v.unit:'—'}</td><td class="num">${r?.[2]!=null?number(r[2])+' '+v.unit:'—'}</td><td>${badge(status(v))}</td>`
+  const v=currentItem(name),r=v?.rows.at(-1)
+  return `<td>${v?v.area+' · '+periodText(v):'—'}</td><td class="num">${v?number(r[1])+' '+v.unit:'—'}</td><td class="num">${r?.[2]!=null?number(r[2])+' '+v.unit:'—'}</td><td>${badge(status(v))}</td>`
 }
 function listMarkup(){
   return `<section class="table-panel"><table><thead><tr><th>材料 / 产品</th><th>环节</th>${showCompanies?'<th>相关企业</th>':''}<th>区域与时期</th><th>供应 / 产量</th><th>需求 / 消费</th><th>供需关系</th></tr></thead>
@@ -268,12 +282,12 @@ function firmLink(name){
   return external(label,firmRefs[name])
 }
 function tooltip(name){
-  const item=stats[name],row=item?.rows.at(-1),c=chain.nodes.includes(name)?chain:chains.find(c=>c.nodes.includes(name))
+  const item=currentItem(name),row=item?.rows.at(-1),c=chain.nodes.includes(name)?chain:chains.find(c=>c.nodes.includes(name))
   return `<div class="tip-head"><b>${name}</b>${badge(status(item))}</div>
    <div class="firm-buttons">${materials[name].companies.map(n=>directory.btn(n)).join('')}</div>
-   ${item?`<div class="tip-data"><span>${item.area} · ${timeLabel(item)}</span>
-    <div>${item.id==='usda'||row[2]===null?'产量':'供应'} <strong>${number(row[1])} ${item.unit}</strong>　${item.id==='usda'?'消费':'需求'} <strong>${row[2]!=null?number(row[2])+' '+item.unit:'暂无'}</strong></div></div>
-    <p>${esc(item.note)}</p><div class="tip-src">数据来源　${external(item.title,item.url)}</div>`:
+   ${item?`<div class="tip-data"><span>${item.area} · ${periodText(item)}</span>
+    <div>${measure(item)[0]} <strong>${number(row[1])} ${item.unit}</strong>　${measure(item)[1]} <strong>${item.kind==='price'?number(row[5])+' '+item.unit:row[2]!=null?number(row[2])+' '+item.unit:'暂无'}</strong></div></div>
+    <p>${esc(item.note)} ${esc(original(item))}</p><p>${dateInfo(item)}</p>${marketNotes[name]?'<p>'+marketNotes[name].period+' · 另有'+external(marketNotes[name].title,marketNotes[name].url)+'</p>':''}<div class="tip-src">数据来源　${sourceLinks(item)}</div>`:
      `<p>未获可比数量，需求流向见图中箭头。</p>`}
     <div class="tip-src">路径依据　${refLinks([connected(name,c)[0]?.ref||c.sources[0]])}</div>
     ${firmRefs[name]?'<div class="tip-src">企业参考　'+firmLink(name)+'</div>':''}`
@@ -285,7 +299,7 @@ function showTip(el,evt){
   const name=el.dataset.node||el.dataset.row||el.dataset.stat
   if(el.dataset.evidence){
     const {evidence,info,publisher,url}=el.dataset
-    tip.innerHTML=`<div class="tip-head"><b>${esc(evidence)}</b></div><p>${esc(info)}</p><div class="tip-src">${external(publisher,url)}</div>`
+    tip.innerHTML=`<div class="tip-head"><b>${esc(evidence)}</b></div><p>${esc(info)}</p><div class="tip-src">${external(publisher,url)}${el.dataset.demand?external('消费数据',el.dataset.demand):''}</div>`
   }else if(link!==undefined){
     const l=chain.links[link]
     tip.innerHTML=`<div class="tip-head"><b>${l.from} → ${l.to}</b></div><p>${l.verb} · ${cases[l.ref]||'代表性材料流向，未核实具体企业间交易。'}</p><div class="tip-src">路径依据　${refLinks([l.ref])}</div>`
@@ -316,36 +330,66 @@ function openDialog(title,content,classes=''){
   modal.scrollTop=0
 }
 function chart(item){
-  if(item.rows.length<2)return ''
-  const rows=item.rows.slice(-12)
+  const rows=trendRows(item)
+  if(!rows.length||item.rows.length<2)return ''
+  const [label1,label2]=measure(item),price=item.kind==='price'
   const vals=rows.flatMap(r=>r.slice(1,3)).filter(n=>n!=null)
   let lo=Math.min(...vals),hi=Math.max(...vals)
   const margin=(hi-lo)*.13||1
   lo=Math.max(0,lo-margin);hi+=margin
-  const xx=i=>74+350*i/(rows.length-1),yy=v=>25+124*(hi-v)/(hi-lo)
+  const xx=i=>74+350*i/Math.max(1,rows.length-1),yy=v=>25+124*(hi-v)/(hi-lo)
   const lines=[1,2].filter(i=>rows.every(r=>r[i]!=null)).map(i=>{
     const color=i===1?'#286af2':'#06a486'
     return `<polyline fill="none" stroke="${color}" stroke-width="2.5" points="${rows.map((r,j)=>xx(j)+','+yy(r[i])).join(' ')}"/>`+
-      rows.map((r,j)=>`<circle cx="${xx(j)}" cy="${yy(r[i])}" r="3.4" fill="${color}"><title>${r[0]} · ${number(r[i])} ${item.unit}</title></circle>`).join('')
+      rows.map((r,j)=>`<circle cx="${xx(j)}" cy="${yy(r[i])}" r="3.4" fill="${color}"><title>${timeLabel(item,r[0])} · ${number(r[i])} ${item.unit}</title></circle>`).join('')
   }).join('')
   return `<h3>历史趋势 <small>单位 · ${item.unit}</small></h3>
-    <div class="chart-key"><span>供应 / 产量</span>${rows.at(-1)[2]!=null?'<span>需求 / 消费</span>':''}</div>
+    <div class="chart-key"><span>${label1}</span>${rows.at(-1)[2]!=null?'<span>'+label2+'</span>':''}</div>
     <svg class="history" viewBox="0 0 460 187">${[0,1,2,3].map(i=>{
       const v=lo+(hi-lo)*i/3
       return `<line x1="74" y1="${yy(v)}" x2="426" y2="${yy(v)}" stroke="#e4eaf3" stroke-dasharray="4 3"/><text x="65" y="${yy(v)+4}" text-anchor="end">${number(+v.toFixed(2))}</text>`
     }).join('')}${lines}${rows.map((r,i)=>i===0||i===rows.length-1||i===Math.floor((rows.length-1)/2)?`<text x="${xx(i)}" y="176" text-anchor="middle">${r[0]}</text>`:'').join('')}</svg>
-    <details><summary>查看逐期数据和出处</summary><table><thead><tr><th>时期</th><th>供应 / 产量</th><th>需求 / 消费</th><th>来源</th></tr></thead><tbody>
-      ${[...item.rows].reverse().map(r=>`<tr><td>${r[0]}</td><td>${number(r[1])}</td><td>${number(r[2])}</td><td>${external('原文',r[3]||item.url)}</td></tr>`).join('')}</tbody></table></details>`
+    <details><summary>查看逐期数据和出处</summary><table><thead><tr><th>时期</th><th>${label1}</th><th>${label2}</th><th>来源</th></tr></thead><tbody>
+      ${[...item.rows].reverse().map(r=>`<tr><td>${timeLabel(item,r[0])}</td><td>${number(r[1])}</td><td>${number(r[price?5:2])}</td><td>${external('原文',r[3]||item.url)}</td></tr>`).join('')}</tbody></table></details>`
 }
-function detail(name){
-  const item=stats[name],relevant=chains.filter(c=>c.nodes.includes(name))
+function contextPanel(name){
+  const v=marketNotes[name]
+  if(!v)return ''
+  return `<h3>市场补充资料 <small>${v.period}</small></h3>
+    ${v.rows?'<div class="context-rows">'+v.rows.map(([name,value])=>`<div><small>${name}</small><b>${number(value)} ${v.unit}</b></div>`).join('')+'</div>':''}
+    <p>${v.note}</p>${external(v.title,v.url)}<div class="origin-note">发布于 ${v.published} · 人工整理</div>`
+}
+function alternatives(name,item){
+  const list=groups[name]||[]
+  const current=item?.rows.at(-1)[0]
+  const cards=list.flatMap((v,index)=>{
+    const same=item&&v.kind===item.kind&&v.area===item.area&&v.unit===item.unit&&v.rows.some(r=>r[0]===current)
+    const selected=same&&item.title===v.title
+    const periods=same&&current!==v.last?[current,v.last]:[v.last]
+    return periods.filter(period=>!(selected&&period===current)).map(period=>{
+      const row=v.rows.find(r=>r[0]===period)
+      const values=row.slice(1,3).filter(x=>x!=null).map(number).join(' / ')
+      const aligned=same&&period===current
+      return {aligned,html:`<button data-series="${index}" data-product="${name}" data-period="${period}">
+        <span>${esc(v.title)} · ${v.area}</span><b>${values} ${v.unit}</b>
+        <small>${timeLabel(v,period)} · ${kinds[v.kind]}${aligned?' · 同期同地区':''}</small>${ic('ChevronRight',15)}</button>`}
+    })
+  })
+  if(!cards.length)return ''
+  return `<h3>其他来源与口径 <small>点击切换查看</small></h3><div class="alternatives">`+
+    cards.sort((a,b)=>Number(b.aligned)-Number(a.aligned)).map(c=>c.html).join('')+
+    '</div><p>同一统计期仍可能有样本范围或计量基准差异。不同来源不拼接、不求平均。产消差未计进出口和库存变化。</p>'
+}
+function detail(name,item=currentItem(name)){
+  const relevant=chains.filter(c=>c.nodes.includes(name))
   const c=active===0&&relevant.includes(chain)?chain:relevant[0]
   openDialog('节点详情',`
     <div class="profile">${sample(name)}<div><h2>${name} ${badge(status(item))}</h2><p>${item?item.area+' · '+timeLabel(item):'仅有上下游关系'}</p></div></div>
-    <div class="metrics">${metrics(name,false)}</div>
+    <div class="metrics">${metrics(name,false,item)}</div>
       <div class="hub-tags">${hub.links(name)}</div>
-    ${item?`<p>${esc(item.note)}${item.failure?' 最近检查失败，显示上次有效结果。':''}</p>${external(item.title,item.url)}
-      <div class="origin-note">${item.id?'自动检查 · '+fmtTime(data.feeds[item.id].success,true)+' 核验成功':'人工整理 · 固定统计期'}</div>${chart(item)}`:''}
+    ${item?`<p>${esc(item.note)} ${esc(original(item))}</p>${sourceLinks(item)}
+      <div class="origin-note">${dateInfo(item)}</div>${chart(item)}`:''}
+    ${contextPanel(name)}${alternatives(name,item)}
     <h3>相关企业与机构</h3><div class="related-firms">${materials[name].companies.map(n=>`<div>${directory.btn(n)}${directory.resources(n)}</div>`).join('')}</div>
     ${firmRefs[name]?'<p>'+firmLink(name)+'</p>':''}
     <h3>${c.name} · 供应关系</h3>${routeMarkup(name,c)}
@@ -358,27 +402,49 @@ function detail(name){
 
 
 function boardRows(){
-  let names=allNames.filter(name=>stats[name]&&(!boardFilter||status(stats[name])===boardFilter)&&
+  const names=allNames.filter(name=>boardStats[name]&&(priceMode||!boardFilter||status(boardStats[name])===boardFilter)&&
     (!boardSector||chains.some(c=>c.industry===boardSector&&c.nodes.includes(name)))&&
-    [name,...materials[name].companies].join(' ').toLowerCase().includes(boardText.trim().toLowerCase()))
-  if(sortKey)names.sort((a,b)=>sortDir*(sortKey==='name'?a.localeCompare(b,'zh-CN'):stats[a].rows.at(-1)[0].localeCompare(stats[b].rows.at(-1)[0])))
+    [name,boardStats[name].spec,...materials[name].companies].join(' ').toLowerCase().includes(boardText.trim().toLowerCase()))
+  if(sortKey)names.sort((a,b)=>sortDir*(sortKey==='name'?a.localeCompare(b,'zh-CN'):boardStats[a].rows.at(-1)[0].localeCompare(boardStats[b].rows.at(-1)[0])))
   return names
 }
 function renderBoard(){
-  const opts=(items,sel)=>items.map(s=>`<option ${sel===s?'selected':''}>${s}</option>`).join('')
-  $main.innerHTML=`<div class="titlebar"><div><h1>供需看板</h1><p>共 ${Object.keys(stats).length} 个节点有数量记录，其中 ${Object.values(stats).filter(v=>v.rows.at(-1)[2]!=null).length} 个同时有供需两侧数据。悬浮可查看口径。</p></div><button class="btn" data-act="export">${ic('Download',16)}导出</button></div>
-    <div class="table-panel"><div class="filters">
+  const options=(items,val)=>Object.entries(items).map(([key,label])=>`<option value="${key}" ${val===key?'selected':''}>${label}</option>`).join('')
+  const opts=(items,val)=>options(Object.fromEntries(items.map(x=>[x,x])),val)
+  const periods=[...new Set(Object.values(groups).flat().filter(v=>v.kind!=='price').flatMap(v=>v.rows.map(r=>r[0])))].sort().reverse()
+  $main.innerHTML=`<div class="titlebar"><div><h1>供需看板</h1><p>${priceMode?'流通领域市场价格统一为元 / 吨，按品种规格记录。涨跌幅对比上旬。':'默认优先中国数据，每个品种选一条序列。点击材料可查看其他来源、原表单位和历史记录。'}</p></div><button class="btn" data-act="export">${ic('Download',16)}导出</button></div>
+    <div class="board-tabs"><button data-mode="quantity" aria-pressed="${!priceMode}">供需数量　${Object.keys(stats).length}</button><button data-mode="price" aria-pressed="${priceMode}">价格参考　${Object.keys(quotes).length}</button></div>
+    <div class="table-panel"><div class="filters board-filters">
       <label>${ic('Search',17)}<input id="board-search" placeholder="搜索材料、企业" value="${esc(boardText)}"></label>
       <select id="sector" aria-label="行业"><option value="">所有行业</option>${opts(industries.map(v=>v.name),boardSector)}</select>
-      <select id="condition" aria-label="供需关系"><option value="">全部供需关系</option>${opts([...Object.keys(tone),'仅产量','口径不同'],boardFilter)}</select><small id="total"></small>
+      ${priceMode?'':`<select id="condition" aria-label="供需关系"><option value="">全部供需关系</option>${opts([...Object.keys(tone),'仅产量','口径不同'],boardFilter)}</select>
+      <select data-filter="area" aria-label="区域"><option value="">所有区域</option>${opts(['中国','全球','报告国合计'],filters.area)}</select>
+      <select data-filter="kind" aria-label="统计口径"><option value="">全部统计口径</option>${options({month:kinds.month,ytd:kinds.ytd,year:kinds.year,market:kinds.market},filters.kind)}</select>
+      <select data-filter="period" aria-label="统计期"><option value="">各自最近一期</option>${opts(periods,filters.period)}</select>
+      <select data-filter="quality" aria-label="数据标记">${options({'':'全部数据',exclude:'排除估计和预测',old:'仅较早数据'},filters.quality)}</select>`}
+      <button class="reset-board" data-mode="reset">重置</button><small id="total"></small>
     </div>
-    <table><thead><tr><th><button data-sort="name">材料 / 产品 ${ic('ArrowUpDown',14)}</button></th><th><button data-sort="period">区域与时期 ${ic('ArrowUpDown',14)}</button></th><th>供应 / 产量</th><th>需求 / 消费</th><th>供需关系</th><th>来源</th></tr></thead><tbody id="results"></tbody></table></div>`
+    <table><thead><tr><th><button data-sort="name">材料 / 产品 ${ic('ArrowUpDown',14)}</button></th><th><button data-sort="period">${priceMode?'统计期':'区域与时期'} ${ic('ArrowUpDown',14)}</button></th>
+    ${priceMode?'<th>价格（元 / 吨）</th><th>较上旬（元 / 吨）</th><th>涨跌幅</th>':'<th>供应 / 产量</th><th>需求 / 消费</th><th>供需关系</th>'}<th>来源</th></tr></thead><tbody id="results"></tbody></table></div>
+    <p class="hub-note">${priceMode?'旬价为调查期内市场价格，不表示供需量或公司成交价。':'统计期按自然年、市场年度起始年或月份筛选。累计值从当年 1 月起算。产消差未计进出口和库存变化。较早数据指单月距今超过 2 个月、累计超过 6 个月、年度相隔至少 2 年。'}</p>`
   updateBoard()
 }
 function updateBoard(){
+  boardStats=priceMode?quotes:selectSeries(groups,{...filters,old:filters.quality==='old',exclude:filters.quality==='exclude'})
   const items=boardRows()
   $('#total').textContent='共 '+items.length+' 种材料'
-  $('#results').innerHTML=items.map(n=>`<tr data-row="${n}"><td>${basic(n)}</td>${figures(n)}<td>${external(stats[n].title.split(' · ')[0],stats[n].url)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty">没有符合条件的数据</td></tr>'
+  $('#results').innerHTML=items.map(n=>{
+    const v=boardStats[n],r=v.rows.at(-1)
+    const cells=priceMode?`<td>${periodText(v)}</td><td class="num">${number(r[1])}</td><td class="num">${number(r[5])}</td><td class="num">${number(r[4])}%</td>`:figures(n)
+    return `<tr data-row="${n}"><td>${basic(n)}${priceMode?'<small class="spec">'+esc(v.spec)+'</small>':''}</td>${cells}<td>${external(v.title.split(' · ')[0],v.url)}</td></tr>`
+  }).join('')||'<tr><td colspan="6" class="empty">没有符合条件的数据</td></tr>'
+}
+function coverage(f){
+  const dates=Object.values(f.items||{}).map(v=>v.rows.at(-1)[0]).sort()
+  if(!dates.length)return '—'
+  if(Object.values(f.items)[0].kind==='price')return timeLabel(Object.values(f.items)[0])
+  const range=dates[0]===dates.at(-1)?dates[0]:dates[0]+' 至 '+dates.at(-1)
+  return range+(f.title.startsWith('USDA')?'（含预测）':'')
 }
 function renderSources(){
   const list=Object.values(data.feeds)
@@ -392,12 +458,12 @@ function renderSources(){
    <p>${external('联合国 Comtrade','https://comtradeplus.un.org/en/trade-statistics')} · 已取得 ${t.available.length} / ${Object.keys(t.codes).length} 个 HS 编码 · ${t.collecting?'正在检查':Date.parse(t.blockedUntil)>Date.now()?'限流等待中':'上次检查 '+fmtTime(t.checked,true)} · ${Object.keys(t.errors).length} 个异常</p>
    ${Object.entries(t.errors).map(([k,e])=>'<p>'+k+' '+esc(t.codes[k])+' · '+esc(e.error)+'</p>').join('')}</section>
    <section class="table-panel sources"><h2>自动检查 <small>${list.length} 个来源 · ${broken.length} 个异常 · 北京时间</small></h2>
-   <p>${Object.values(stats).filter(v=>v.id).length} 个节点由采集程序更新。检查时间只反映抓取状态，统计期以各节点为准。抓取或校验失败时保留上次成功的数值。</p>
-   <table><thead><tr><th>公开来源</th><th>最近成功检查</th><th>数据写入</th><th>状态</th></tr></thead><tbody>
-    ${list.map(f=>`<tr><td>${external(f.title,f.url)}</td><td>${fmtTime(f.success,true)}</td><td>${fmtTime(f.updated,true)}</td><td>${f.failure?badge('读取失败')+' '+esc(f.failure):'<span class="badge green">正常</span>'}</td></tr>`).join('')}
+   <p>${Object.values(groups).filter(list=>list.some(v=>v.id&&v.kind!=='price')).length} 个节点有自动检查的数量数据。检查时间只反映抓取状态，统计期以各节点为准。抓取或校验失败时保留上次成功的数值。</p>
+   <table><thead><tr><th>公开来源</th><th>各品种最新统计期</th><th>发布日期</th><th>最近成功检查</th><th>状态</th></tr></thead><tbody>
+    ${list.map(f=>`<tr><td>${external(f.title,f.url)}</td><td>${coverage(f)}</td><td>${f.published||'—'}</td><td>${fmtTime(f.success,true)}</td><td>${f.failure?badge('读取失败')+' '+esc(f.failure):'<span class="badge green">正常</span>'}</td></tr>`).join('')}
    </tbody></table></section>
    <section class="table-panel sources"><h2>行业资料与人工整理</h2><p>以下报告用于整理工艺路线、行业参与者及部分统计快照，不会自动跟随原文修订。代表企业用于定位相关业务，材料路径不表示交易合同。未获得数据时保留空值。</p>
-    <div class="reference-grid">${refLinks(Object.keys(refs))}</div></section>
+    <div class="reference-grid">${[...new Map([...reports,...Object.values(marketNotes)].map(v=>[v.url,v])).values()].map(v=>external(v.title+(v.published?' · '+v.published:''),v.url)).join('')}${refLinks(Object.keys(refs))}</div></section>
     <section class="table-panel sources"><h2>上游企业参考</h2><p>各细分产业链首列材料的代表性企业资料，涵盖开采、加工、供应和采购等不同角色。</p>
     <div class="reference-grid">${[...new Set(chains.flatMap(c=>c.groups[0]))].map(n=>external(n+' · '+materials[n].companies[0],firmRefs[n])).join('')}</div></section>`
 }
@@ -428,19 +494,30 @@ function matches(q){
 }
 function exportFile(){
   const names=active===1?boardRows():visible()
-  const table=[['行业','细分领域','材料','相关企业','企业参考','区域','统计时期','供应或产量','需求或消费','单位','供需差','供需关系','口径','数量来源','数量链接','下游路径及依据']]
+  if(active===1&&priceMode){
+    const table=[['材料','规格','统计期','元/吨','较上旬变化（元/吨）','涨跌幅（%）','原单位','原价','发布日期','最近成功检查','来源']]
+    for(const n of names){
+      const v=quotes[n],r=v.rows.at(-1)
+      table.push([n,v.spec,timeLabel(v),r[1],r[5],r[4],v.originalUnit,r[1]/v.scale,v.published,v.success,v.url])
+    }
+    return downloadTable(table,'价格参考')
+  }
+  const table=[['行业','细分领域','材料','相关企业','企业参考','区域','统计时期','供应或产量','需求或消费','单位','供需差','供需关系','口径','数量来源','数量链接','下游路径及依据','统计口径','数据标记','供给侧指标','需求侧指标','发布日','最近成功检查','原始单位说明','消费来源','更新情况']]
   for(const n of names){
     const relevant=active===1?chains.filter(c=>c.nodes.includes(n)&&(!boardSector||c.industry===boardSector)):[chain]
-    const v=stats[n],r=v?.rows.at(-1)
+    const v=currentItem(n),r=v?.rows.at(-1)
     for(const c of relevant){
       const paths=c.links.filter(l=>l.from===n&&(active===1||names.includes(l.to))).map(l=>l.verb+' → '+l.to+' '+refs[l.ref][1])
-      table.push([c.industry,c.name,n,materials[n].companies.join('、'),firmRefs[n],v?.area,v?timeLabel(v):'',r?.[1],r?.[2],v?.unit,v?.compare&&r[2]!=null?diff(r[1],r[2]):'',status(v),v?.note,v?.title,v?.url,paths.join(' | ')])
+      table.push([c.industry,c.name,n,materials[n].companies.join('、'),firmRefs[n],v?.area,v?timeLabel(v):'',r?.[1],r?.[2],v?.unit,v?.compare&&r[2]!=null?diff(r[1],r[2]):'',status(v),v?.note,v?.title,v?.url,paths.join(' | '),v&&kinds[v.kind],v&&phase(v),...(v?measure(v).slice(0,2):['','']),v?.published,v?.success,v&&original(v),v?.demandUrl,v&&age(v)])
     }
   }
+  downloadTable(table,active===1?'供需看板':chain.name+'产业链')
+}
+function downloadTable(table,title){
   const csv=table.map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n')
   const link=document.createElement('a')
   link.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8;'}))
-  link.download=(active===1?'供需看板':chain.name+'产业链')+'.csv'
+  link.download=title+'.csv'
   link.click()
   setTimeout(()=>URL.revokeObjectURL(link.href),8000)
 }
@@ -485,6 +562,12 @@ document.addEventListener('click',e=>{
   if(!el)return
   const d=el.dataset
   if(d.act)return actions[d.act]?.()
+  if(d.mode){
+    if(d.mode!=='reset')priceMode=d.mode==='price'
+    for(const key of Object.keys(filters))filters[key]=''
+    boardText=boardFilter=boardSector=sortKey=''
+    return navigate(1)
+  }
   if(d.tab!=null)return navigate(+d.tab)
   if(d.sector!=null){
     const i=+d.sector
@@ -497,6 +580,10 @@ document.addEventListener('click',e=>{
   }
   if(d.chain)return switchChain(d.chain,d.select)
   if(d.company)return search(d.company)
+  if(d.series!=null){
+    const v=groups[d.product][+d.series]
+    return detail(d.product,candidates([v],{period:d.period,price:v.kind==='price'})[0])
+  }
   if(d.detail||d.row)return detail(d.detail||d.row)
   if(d.node){hideTip();return pick(d.node)}
   if(d.link!=null){
@@ -509,6 +596,7 @@ document.addEventListener('dblclick',e=>{const node=e.target.closest('[data-node
 document.addEventListener('input',e=>{
   const el=e.target
   if(el.id==='query')matches(el.value)
+  if(el.dataset.filter){filters[el.dataset.filter]=el.value;updateBoard()}
   if(el.id==='board-search'){boardText=el.value;updateBoard()}
   if(el.id==='condition'){boardFilter=el.value;updateBoard()}
   if(el.id==='sector'){boardSector=el.value;updateBoard()}
@@ -551,7 +639,9 @@ async function read(){
   const res=await api('data')
   if(!res.ok)throw Error('暂时无法读取数据')
   data=await res.json()
-  stats=observations(data.feeds)
+  groups=seriesByName(data.feeds)
+  stats=selectSeries(groups)
+  quotes=selectSeries(groups,{price:true})
   health()
 }
 async function poll(){
@@ -575,6 +665,8 @@ $$('[data-icon]').forEach(el=>el.innerHTML=ic(el.dataset.icon,el.dataset.icon===
 function openLocation(){
   const page=location.hash.slice(1)
   if(/^catalog\/\d{4}$/.test(page))navigate(3,'catalog',page.slice(-4))
+  else if(page==='prices'||page==='board'){priceMode=page==='prices';navigate(1)}
+  else if(page==='sources')navigate(2)
   else if(page==='companies')navigate(4)
   else if(Object.hasOwn(pages,page))navigate(3,page)
   else navigate(0)

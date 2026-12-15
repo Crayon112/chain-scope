@@ -267,7 +267,11 @@ export const refs = {
   ]
 }
 
-export function observations(feeds){
+import {normalize,chinaYear,isEstimate,isOld} from './units.js'
+import {reports} from './reports.js'
+export {status,isEstimate} from './units.js'
+
+function manualObservations(){
   const result={}
   function add(name,source,unit,note,rows,area='中国'){
     const [title,url]=refs[source]
@@ -299,27 +303,75 @@ export function observations(feeds){
   production('木浆','lign','万吨',18900,2024,'年度产量','全球')
   production('人造板','lign','亿立方米',3.93,2024,'年度产量','全球')
   production('工业原木','lign','亿立方米',19.6,2024,'采伐量，不含能源用木材。','全球')
+  return result
+}
+
+export function seriesByName(feeds){
+  const groups={},fixed=manualObservations()
+  const add=(name,item)=>{(groups[name]??=[]).push(normalize({...item,name}))}
+  for(const [name,item] of Object.entries(fixed)){
+    if(name!=='碳酸锂'||!feeds.east?.items?.[name])add(name,item)
+  }
+  for(const item of reports)add(item.name,item)
   for(const [id,f] of Object.entries(feeds)){
-    for(const [name,item] of Object.entries(f.items||{})){
-      const rows=id==='east'?[...result[name].rows.filter(r=>r[0]<item.rows[0][0]).map(r=>[...r,refs.east[1]]),...item.rows]:item.rows
-      result[name]={...item,rows,id,url:f.url,title:f.title,failure:f.failure,checked:f.checked}
+    for(const [name,record] of Object.entries(f.items||{})){
+      for(const item of [record,...record.additional||[]]){
+        const rows=id==='east'&&fixed[name]?[...fixed[name].rows.filter(r=>r[0]<item.rows[0][0]).map(r=>[...r,refs.east[1]]),...item.rows]:item.rows
+        add(name,{url:f.url,title:f.title,published:f.published,...item,rows,id,failure:f.failure,checked:f.checked,success:f.success})
+      }
     }
+  }
+  // 1—2 月只有累计列，放进同口径累计序列，保留独立公告的链接。
+  for(const list of Object.values(groups)){
+    const pair=list.find(v=>v.id==='nbsPair')
+    const ytd=list.find(v=>v.id==='nbs'&&v.kind==='ytd')
+    if(!pair||!ytd||pair.unit!==ytd.unit)continue
+    const more=pair.last>ytd.last?pair:ytd
+    const history=list=>list.flatMap(v=>v.rawRows.map(([t,p,d,url])=>[t,p,d,url||(v!==more?v.url:undefined)])).sort((a,b)=>a[0].localeCompare(b[0]))
+    list.splice(list.indexOf(pair),1)
+    list[list.indexOf(ytd)]=normalize({...more,title:ytd.title,note:ytd.note,unit:ytd.originalUnit,rows:history([pair,ytd])})
+  }
+  return groups
+}
+
+// Keep source series intact. A filtered period uses the original report link for that row.
+export function candidates(list,{area,kind,exclude,period,price=false}={}){
+  const result=[]
+  for(const v of list){
+    if((v.kind==='price')!==price||area&&area!==v.area||kind&&kind!==v.kind)continue
+    const rows=v.rows.filter(([t])=>(!exclude||!isEstimate(v,t))&&(!period||period>=t))
+    if(!rows.length||period&&rows.at(-1)[0]!==period)continue
+    const last=rows.at(-1),url=last[3]||v.url
+    const published=url===v.url?v.published:url.match(/\/t(\d{4})(\d{2})(\d{2})_/)?.slice(1).join('-')
+    result.push({...v,rows,url,published})
   }
   return result
 }
 
-export function status(stat){
-  if(!stat)return '仅关系'
-  const [,s,d]=stat.rows.at(-1)
-  if(d==null)return '仅产量'
-  if(!stat.compare)return '口径不同'
-  if(stat.id==='usda')return s===d?'产消相等':s>d?'产量高于消费':'产量低于消费'
-  return s===d?'供需平衡':s>d?'供大于需':'供小于需'
+export function selectSeries(groups,options={}){
+  const result={},year=chinaYear()
+  // Select by geography, reporting year, then comparable pairs and publication frequency.
+  function rank(v){
+    const t=v.rows.at(-1)[0],y=Number(t.slice(0,4))
+    const points=(v.area==='中国'?3:v.area==='全球'?2:1)*1e8+y*1e4
+    return points+(v.compare?1200:0)+(Number(t.slice(5,7))||0)*30+
+      (v.kind==='month'?20:0)+(v.id==='casde'?14:v.id==='nbs'?12:v.id==='fossils'?9:0)+
+      (isEstimate(v)?0:5)+(v.id==='usda'?3:0)
+  }
+  for(const [name,list] of Object.entries(groups)){
+    const choices=candidates(list,options).map(v=>{
+      if(v.id!=='usda'||options.period)return v
+      const rows=v.rows.filter(([y])=>Number(y)<=year)
+      return rows.length?{...v,rows}:null
+    }).filter(Boolean)
+    if(!choices.length)continue
+    const best=choices.sort((a,b)=>rank(b)-rank(a)||a.title.localeCompare(b.title,'zh-CN'))[0]
+    if(options.old&&!isOld(best))continue
+    result[name]=best
+  }
+  return result
 }
-export function isEstimate(stat){
-  const date=stat.rows.at(-1)[0]
-  return stat.id==='usda'?Number(date)>=new Date().getFullYear():stat.note.includes('估')||stat.note.includes('预测')
-}
+export function observations(feeds){return selectSeries(seriesByName(feeds))}
 
 Object.assign(refs,{
   "zinc": [

@@ -5,3 +5,4 @@ data/*.tmp
 *.log
 dist/
 .env*
+data/.hourly/

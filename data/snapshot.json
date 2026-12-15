@@ -415,9 +415,9 @@
         }
       },
       "updated": "2026-12-15T05:32:37.820Z",
-      "checked": "2026-12-15T05:55:23.239Z",
+      "checked": "2026-12-15T07:55:40.817Z",
       "failure": null,
-      "success": "2026-12-15T05:55:23.239Z"
+      "success": "2026-12-15T07:55:40.817Z"
     },
     "lithium": {
       "title": "USGS · 锂矿",
@@ -446,9 +446,9 @@
         }
       },
       "updated": "2026-12-15T05:32:39.315Z",
-      "checked": "2026-12-15T05:55:24.660Z",
+      "checked": "2026-12-15T07:55:41.756Z",
       "failure": null,
-      "success": "2026-12-15T05:55:24.660Z"
+      "success": "2026-12-15T07:55:41.756Z"
     },
     "nickel": {
       "title": "USGS · 镍矿",
@@ -477,9 +477,9 @@
         }
       },
       "updated": "2026-12-15T05:32:39.871Z",
-      "checked": "2026-12-15T05:55:25.589Z",
+      "checked": "2026-12-15T07:55:42.179Z",
       "failure": null,
-      "success": "2026-12-15T05:55:25.589Z"
+      "success": "2026-12-15T07:55:42.179Z"
     },
     "east": {
       "title": "东亚期货 · 碳酸锂周报",
@@ -509,9 +509,9 @@
         }
       },
       "updated": "2026-12-15T05:32:39.957Z",
-      "checked": "2026-12-15T05:55:24.635Z",
+      "checked": "2026-12-15T07:55:41.148Z",
       "failure": null,
-      "success": "2026-12-15T05:55:24.635Z"
+      "success": "2026-12-15T07:55:41.148Z"
     },
     "cobalt": {
       "title": "USGS · 钴矿",
@@ -540,9 +540,9 @@
         }
       },
       "updated": "2026-12-15T05:32:40.629Z",
-      "checked": "2026-12-15T05:55:25.589Z",
+      "checked": "2026-12-15T07:55:42.166Z",
       "failure": null,
-      "success": "2026-12-15T05:55:25.589Z"
+      "success": "2026-12-15T07:55:42.166Z"
     },
     "graphite": {
       "title": "USGS · 天然石墨",
@@ -571,9 +571,9 @@
         }
       },
       "updated": "2026-12-15T05:32:41.187Z",
-      "checked": "2026-12-15T05:55:25.589Z",
+      "checked": "2026-12-15T07:55:42.479Z",
       "failure": null,
-      "success": "2026-12-15T05:55:25.589Z"
+      "success": "2026-12-15T07:55:42.479Z"
     },
     "copper": {
       "title": "USGS · 铜矿、精炼铜",
@@ -620,9 +620,9 @@
         }
       },
       "updated": "2026-12-15T05:32:41.292Z",
-      "checked": "2026-12-15T05:55:25.590Z",
+      "checked": "2026-12-15T07:55:42.927Z",
       "failure": null,
-      "success": "2026-12-15T05:55:25.590Z"
+      "success": "2026-12-15T07:55:42.927Z"
     },
     "aluminum": {
       "title": "USGS · 原铝",
@@ -651,9 +651,9 @@
         }
       },
       "updated": "2026-12-15T05:32:42.056Z",
-      "checked": "2026-12-15T05:55:26.340Z",
+      "checked": "2026-12-15T07:55:42.865Z",
       "failure": null,
-      "success": "2026-12-15T05:55:26.340Z"
+      "success": "2026-12-15T07:55:42.865Z"
     },
     "bauxite-alumina": {
       "title": "USGS · 氧化铝、铝土矿",
@@ -700,9 +700,9 @@
         }
       },
       "updated": "2026-12-15T05:32:42.240Z",
-      "checked": "2026-12-15T05:55:26.291Z",
+      "checked": "2026-12-15T07:55:43.203Z",
       "failure": null,
-      "success": "2026-12-15T05:55:26.291Z"
+      "success": "2026-12-15T07:55:43.203Z"
     },
     "iron-ore": {
       "title": "USGS · 铁矿石",
@@ -731,9 +731,9 @@
         }
       },
       "updated": "2026-12-15T05:32:42.881Z",
-      "checked": "2026-12-15T05:55:26.706Z",
+      "checked": "2026-12-15T07:55:43.679Z",
       "failure": null,
-      "success": "2026-12-15T05:55:26.706Z"
+      "success": "2026-12-15T07:55:43.679Z"
     },
     "iron-steel": {
       "title": "USGS · 生铁、粗钢",
@@ -780,9 +780,9 @@
         }
       },
       "updated": "2026-12-15T05:32:43.496Z",
-      "checked": "2026-12-15T05:55:26.705Z",
+      "checked": "2026-12-15T07:55:43.670Z",
       "failure": null,
-      "success": "2026-12-15T05:55:26.705Z"
+      "success": "2026-12-15T07:55:43.670Z"
     },
     "silicon": {
       "title": "USGS · 工业硅",
@@ -811,9 +811,9 @@
         }
       },
       "updated": "2026-12-15T05:32:43.544Z",
-      "checked": "2026-12-15T05:55:27.090Z",
+      "checked": "2026-12-15T07:55:44.122Z",
       "failure": null,
-      "success": "2026-12-15T05:55:27.090Z"
+      "success": "2026-12-15T07:55:44.122Z"
     },
     "silver": {
       "title": "USGS · 银矿",
@@ -842,9 +842,9 @@
         }
       },
       "updated": "2026-12-15T05:32:44.488Z",
-      "checked": "2026-12-15T05:55:27.221Z",
+      "checked": "2026-12-15T07:55:44.470Z",
       "failure": null,
-      "success": "2026-12-15T05:55:27.221Z"
+      "success": "2026-12-15T07:55:44.470Z"
     },
     "gold": {
       "title": "USGS · 金矿",
@@ -873,9 +873,9 @@
         }
       },
       "updated": "2026-12-15T05:32:45.324Z",
-      "checked": "2026-12-15T05:55:28.105Z",
+      "checked": "2026-12-15T07:55:44.422Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.105Z"
+      "success": "2026-12-15T07:55:44.422Z"
     },
     "phosphate": {
       "title": "USGS · 磷矿石",
@@ -904,9 +904,9 @@
         }
       },
       "updated": "2026-12-15T05:32:46.391Z",
-      "checked": "2026-12-15T05:55:28.105Z",
+      "checked": "2026-12-15T07:55:45.386Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.105Z"
+      "success": "2026-12-15T07:55:45.386Z"
     },
     "potash": {
       "title": "USGS · 钾盐",
@@ -935,9 +935,9 @@
         }
       },
       "updated": "2026-12-15T05:32:47.559Z",
-      "checked": "2026-12-15T05:55:28.105Z",
+      "checked": "2026-12-15T07:55:45.387Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.105Z"
+      "success": "2026-12-15T07:55:45.387Z"
     },
     "nitrogen": {
       "title": "USGS · 合成氨",
@@ -966,9 +966,9 @@
         }
       },
       "updated": "2026-12-15T05:32:48.045Z",
-      "checked": "2026-12-15T05:55:28.268Z",
+      "checked": "2026-12-15T07:55:46.742Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.268Z"
+      "success": "2026-12-15T07:55:46.742Z"
     },
     "rare-earths": {
       "title": "USGS · 稀土矿",
@@ -997,9 +997,9 @@
         }
       },
       "updated": "2026-12-15T05:32:48.259Z",
-      "checked": "2026-12-15T05:55:27.444Z",
+      "checked": "2026-12-15T07:55:45.386Z",
       "failure": null,
-      "success": "2026-12-15T05:55:27.444Z"
+      "success": "2026-12-15T07:55:45.386Z"
     },
     "sulfur": {
       "title": "USGS · 硫磺",
@@ -1028,9 +1028,9 @@
         }
       },
       "updated": "2026-12-15T05:32:49.128Z",
-      "checked": "2026-12-15T05:55:28.823Z",
+      "checked": "2026-12-15T07:55:46.120Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.823Z"
+      "success": "2026-12-15T07:55:46.120Z"
     },
     "salt": {
       "title": "USGS · 原盐",
@@ -1059,9 +1059,9 @@
         }
       },
       "updated": "2026-12-15T05:32:49.676Z",
-      "checked": "2026-12-15T05:55:28.914Z",
+      "checked": "2026-12-15T07:55:46.168Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.914Z"
+      "success": "2026-12-15T07:55:46.168Z"
     },
     "gypsum": {
       "title": "USGS · 石膏",
@@ -1090,9 +1090,9 @@
         }
       },
       "updated": "2026-12-15T05:32:50.216Z",
-      "checked": "2026-12-15T05:55:28.898Z",
+      "checked": "2026-12-15T07:55:46.893Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.898Z"
+      "success": "2026-12-15T07:55:46.893Z"
     },
     "cement": {
       "title": "USGS · 水泥",
@@ -1121,9 +1121,9 @@
         }
       },
       "updated": "2026-12-15T05:32:50.608Z",
-      "checked": "2026-12-15T05:55:28.961Z",
+      "checked": "2026-12-15T07:55:46.956Z",
       "failure": null,
-      "success": "2026-12-15T05:55:28.961Z"
+      "success": "2026-12-15T07:55:46.956Z"
     },
     "lime": {
       "title": "USGS · 石灰",
@@ -1152,9 +1152,9 @@
         }
       },
       "updated": "2026-12-15T05:32:50.911Z",
-      "checked": "2026-12-15T05:55:29.664Z",
+      "checked": "2026-12-15T07:55:47.540Z",
       "failure": null,
-      "success": "2026-12-15T05:55:29.664Z"
+      "success": "2026-12-15T07:55:47.540Z"
     },
     "zinc": {
       "title": "USGS · 锌矿",
@@ -1183,9 +1183,9 @@
         }
       },
       "updated": "2026-12-15T05:32:51.413Z",
-      "checked": "2026-12-15T05:55:29.668Z",
+      "checked": "2026-12-15T07:55:47.828Z",
       "failure": null,
-      "success": "2026-12-15T05:55:29.668Z"
+      "success": "2026-12-15T07:55:47.828Z"
     },
     "tin": {
       "title": "USGS · 锡矿",
@@ -1214,9 +1214,9 @@
         }
       },
       "updated": "2026-12-15T05:32:52.356Z",
-      "checked": "2026-12-15T05:55:29.608Z",
+      "checked": "2026-12-15T07:55:47.828Z",
       "failure": null,
-      "success": "2026-12-15T05:55:29.608Z"
+      "success": "2026-12-15T07:55:47.828Z"
     },
     "lead": {
       "title": "USGS · 铅矿",
@@ -1245,9 +1245,9 @@
         }
       },
       "updated": "2026-12-15T05:32:52.714Z",
-      "checked": "2026-12-15T05:55:29.750Z",
+      "checked": "2026-12-15T07:55:48.324Z",
       "failure": null,
-      "success": "2026-12-15T05:55:29.750Z"
+      "success": "2026-12-15T07:55:48.324Z"
     },
     "fluorspar": {
       "title": "USGS · 萤石",
@@ -1276,9 +1276,9 @@
         }
       },
       "updated": "2026-12-15T05:32:52.948Z",
-      "checked": "2026-12-15T05:55:30.401Z",
+      "checked": "2026-12-15T07:55:48.645Z",
       "failure": null,
-      "success": "2026-12-15T05:55:30.401Z"
+      "success": "2026-12-15T07:55:48.645Z"
     },
     "manganese": {
       "title": "USGS · 锰矿",
@@ -1307,9 +1307,9 @@
         }
       },
       "updated": "2026-12-15T05:32:53.629Z",
-      "checked": "2026-12-15T05:55:30.403Z",
+      "checked": "2026-12-15T07:55:48.603Z",
       "failure": null,
-      "success": "2026-12-15T05:55:30.403Z"
+      "success": "2026-12-15T07:55:48.603Z"
     },
     "tungsten": {
       "title": "USGS · 钨矿",
@@ -1338,9 +1338,9 @@
         }
       },
       "updated": "2026-12-15T05:32:54.035Z",
-      "checked": "2026-12-15T05:55:30.431Z",
+      "checked": "2026-12-15T07:55:49.444Z",
       "failure": null,
-      "success": "2026-12-15T05:55:30.431Z"
+      "success": "2026-12-15T07:55:49.444Z"
     },
     "usda": {
       "title": "USDA · 农产品供需数据库",
@@ -3320,8 +3320,8 @@
         }
       },
       "hash": "fd93e6fd244ce0e212957d6c377dc1b57c09a75875b48587e2d83bdcb0cf5f4d",
-      "checked": "2026-12-15T05:55:24.270Z",
-      "success": "2026-12-15T05:55:24.270Z",
+      "checked": "2026-12-15T07:55:48.652Z",
+      "success": "2026-12-15T07:55:48.652Z",
       "updated": "2026-12-15T05:32:48.007Z",
       "modified": "Thu, 10 Dec 2026 16:44:47 GMT",
       "failure": null
@@ -3339,12 +3339,136 @@
           "note": "国家统计局规模以上工业企业当月产量。原表项目为布（亿米）。",
           "rows": [
             [
+              "2025-12",
+              30,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              26,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              25,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              25,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              27,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              26,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              26,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              26,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              26,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
               "2026-11",
               27,
               null
             ]
           ],
-          "compare": false
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿米",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为布（亿米）。",
+              "rows": [
+                [
+                  "2025-12",
+                  307,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  70,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  94,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  119,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  145,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  172,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  198,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  224,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  247,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  275,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
         },
         "硫酸": {
           "area": "中国",
@@ -3352,12 +3476,136 @@
           "note": "国家统计局规模以上工业企业当月产量。折 100% 计。原表项目为硫酸（折100％）（万吨）。",
           "rows": [
             [
+              "2025-12",
+              932,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              964,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              895,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              837,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              792,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              768,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              798,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              788,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              789,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
               "2026-11",
               804,
               null
             ]
           ],
-          "compare": false
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为硫酸（折100％）（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  11082,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  2827,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  3708,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  4429,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  5222,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  6024,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  6814,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  7603,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  8428,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  9237,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
         },
         "烧碱": {
           "area": "中国",
@@ -3365,12 +3613,136 @@
           "note": "国家统计局规模以上工业企业当月产量。折 100% 计。原表项目为烧碱（折100％）（万吨）。",
           "rows": [
             [
+              "2025-12",
+              422,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              413,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              404,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              390,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              379,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              362,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              375,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              377,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              379,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
               "2026-11",
               373,
               null
             ]
           ],
-          "compare": false
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为烧碱（折100％）（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  4654,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  1200,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  1603,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  1985,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  2366,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  2729,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  3099,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  3478,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  3857,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  4229,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
         },
         "乙烯": {
           "area": "中国",
@@ -3378,8 +3750,4478 @@
           "note": "国家统计局规模以上工业企业当月产量。原表项目为乙烯（万吨）。",
           "rows": [
             [
+              "2025-12",
+              356,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              364,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              315,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              338,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              337,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              348,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              360,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              355,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              356,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
               "2026-11",
               338,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为乙烯（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  4151,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  1038,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  1351,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  1701,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  2080,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  2429,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  2788,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  3143,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  3499,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  3836,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "化学纤维": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为化学纤维（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              782,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              785,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              705,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              697,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              694,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              706,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              700,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              720,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              699,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              686,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为化学纤维（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  8701,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  2177,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  2881,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  3508,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  4205,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  4907,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  5590,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  6312,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  6946,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  7603,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "水泥": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为水泥（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              14416,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              12310,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              14571,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              14991,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              14423,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              12671,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              12908,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              14401,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              14375,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              13424,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为水泥（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  169314,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  30102,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  44328,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  59091,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  73585,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  85987,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  98891,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  113119,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  127229,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  140666,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "平板玻璃": {
+          "area": "中国",
+          "unit": "万重量箱",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为平板玻璃（万重量箱）。",
+          "rows": [
+            [
+              "2025-12",
+              8829,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              7637,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              7283,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              7548,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              7654,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              7598,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              7500,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              6845,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              6821,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              6541,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万重量箱",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为平板玻璃（万重量箱）。",
+              "rows": [
+                [
+                  "2025-12",
+                  97591,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  22390,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  29639,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  37041,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  44683,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  51942,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  59442,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  66344,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  73158,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  79913,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "生铁": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为生铁（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              6072,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              7328,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              7069,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              7297,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              7199,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              6835,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              6765,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              6534,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              6307,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              6129,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为生铁（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  83604,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  21098,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  28228,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  35471,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  42664,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  49577,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  56340,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  62844,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  69152,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  75323,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "粗钢": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为粗钢（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              6818,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              8704,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              8363,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              8436,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              8367,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              7693,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              7461,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              7359,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              7083,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              6788,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为粗钢（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  96081,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  24755,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  33112,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  41553,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  49995,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  57704,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  65185,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  72477,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  79561,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  86401,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "钢材": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为钢材（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              11531,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              13098,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              12263,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              12303,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              12656,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              11646,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              11475,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              11817,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              11161,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              11165,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为钢材（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  144612,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  35144,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  47194,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  59299,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  71878,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  83616,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  95075,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  106710,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  117348,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  128364,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "原铝": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：原铝（电解铝）（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              387,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              385,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              387,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              389,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              398,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              390,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              398,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              391,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              385,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              379,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为其中：原铝（电解铝）（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  4502,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  1141,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  1533,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  1922,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  2319,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  2717,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  3112,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  3503,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  3885,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  4253,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "金属切削机床": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为金属切削机床（万台）。",
+          "rows": [
+            [
+              "2025-12",
+              9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              8,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万台",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为金属切削机床（万台）。",
+              "rows": [
+                [
+                  "2025-12",
+                  87,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  21,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  30,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  38,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  43,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  51,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  58,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  67,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  74,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  82,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "工业机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为工业机器人（套）。",
+          "rows": [
+            [
+              "2025-12",
+              90116,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              91954,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              93246,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              101150,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              110702,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              98677,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              96174,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              96752,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              82846,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              94121,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "套",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为工业机器人（套）。",
+              "rows": [
+                [
+                  "2025-12",
+                  773074,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  237554,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  323009,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  424368,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  537689,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  635056,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  729352,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  794781,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  874141,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  967733,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "服务机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为服务机器人（套）。",
+          "rows": [
+            [
+              "2025-12",
+              1564018,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              1928192,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              2064572,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              1971480,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              1832415,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              1685797,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              1656132,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              1658178,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              1582483,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              1501037,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "套",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为服务机器人（套）。",
+              "rows": [
+                [
+                  "2025-12",
+                  18581081,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  4439918,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  6502958,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  8474601,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  10319211,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  12139067,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  13931863,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  15588372,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  17266156,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  18775006,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "新能源汽车": {
+          "area": "中国",
+          "unit": "万辆",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：新能源汽车（万辆）。",
+          "rows": [
+            [
+              "2025-12",
+              179.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              133.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              129.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              148.9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              162.4,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              155,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              164.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              187,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              202.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              208.7,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万辆",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为其中：新能源汽车（万辆）。",
+              "rows": [
+                [
+                  "2025-12",
+                  1652.4,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  301.5,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  429,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  577.6,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  739.9,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  894.7,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  1059.1,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  1245.7,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  1448.2,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  1654.8,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "光伏电池片": {
+          "area": "中国",
+          "unit": "万千瓦",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为太阳能电池（光伏电池）（万千瓦）。",
+          "rows": [
+            [
+              "2025-12",
+              7444,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              7162,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              6494,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              6619,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              7420,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              6579,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              6702,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              7359,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              7310,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              7747,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万千瓦",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为太阳能电池（光伏电池）（万千瓦）。",
+              "rows": [
+                [
+                  "2025-12",
+                  83274,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  17290,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  24150,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  30631,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  38118,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  44608,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  50590,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  57903,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  65117,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  72950,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "智能手机": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：智能手机（万台）。",
+          "rows": [
+            [
+              "2025-12",
+              12654,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              10937,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              9180,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              8741,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              9633,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              7426,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              7931,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              9252,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              8345,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              8095,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万台",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为其中：智能手机（万台）。",
+              "rows": [
+                [
+                  "2025-12",
+                  126950,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  29757,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  38960,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  47680,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  57345,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  64770,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  72500,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  81763,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  90383,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  98494,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "集成电路": {
+          "area": "中国",
+          "unit": "亿块",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为集成电路（亿块）。",
+          "rows": [
+            [
+              "2025-12",
+              481,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              475,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              481,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              496,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              517,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              530,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              529,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              543,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              532,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              531,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿块",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为集成电路（亿块）。",
+              "rows": [
+                [
+                  "2025-12",
+                  4843,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  1272,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  1770,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  2286,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  2798,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  3342,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  3860,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  4428,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  4976,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  5508,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "煤炭": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为原煤（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              43703,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              44062,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              38563,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              39722,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              38088,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              34321,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              36182,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              38513,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              38494,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              39626,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为原煤（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  483178,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  120336,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  158391,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  198043,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  236508,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  270158,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  306443,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  344905,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  382942,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  422266,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "焦炭": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为焦炭（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              4274,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              4276,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              4153,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              4272,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              4204,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              4135,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              3992,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              3904,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              3924,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              3818,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为焦炭（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  50412,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  12589,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  16741,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  21037,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  25250,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  29420,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  33410,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  37316,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  41242,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  45054,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "石油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为原油（万吨）。",
+          "rows": [
+            [
+              "2025-12",
+              1780,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              1907,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              1794,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              1857,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              1812,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              1827,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              1843,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              1821,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              1845,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              1789,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为原油（万吨）。",
+              "rows": [
+                [
+                  "2025-12",
+                  21605,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  5480,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  7274,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  9131,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  10943,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  12769,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  14639,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  16460,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  18304,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  20093,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "天然气": {
+          "area": "中国",
+          "unit": "亿立方米",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为天然气（亿立方米）。",
+          "rows": [
+            [
+              "2025-12",
+              230,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              234,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              219,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              217,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              214,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              214,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              214,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              210,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              222,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              224,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿立方米",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为天然气（亿立方米）。",
+              "rows": [
+                [
+                  "2025-12",
+                  2619,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  681,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  900,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  1117,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  1330,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  1543,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  1757,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  1967,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  2181,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  2405,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "电力": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为规模以上工业发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2025-12",
+              8586,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              8025,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              7440,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              7843,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              8276,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              9439,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              9438,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              8294,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              7940,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              8079,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿千瓦时",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为规模以上工业发电量（亿千瓦时）。",
+              "rows": [
+                [
+                  "2025-12",
+                  97159,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  23782,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  31237,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  39129,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  47501,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  56985,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  66476,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  74916,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  82904,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  91107,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "火电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为火力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2025-12",
+              5812,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              5327,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              4638,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              4726,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              4980,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              5841,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              6020,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              5129,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              4777,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              5121,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿千瓦时",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为火力发电量（亿千瓦时）。",
+              "rows": [
+                [
+                  "2025-12",
+                  62945,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  15895,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  20546,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  25283,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  30282,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  36127,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  42170,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  47343,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  52128,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  57293,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "水电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为水力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2025-12",
+              865,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              862,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              881,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              1120,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              1457,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              1616,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              1522,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              1305,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              1096,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              854,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿千瓦时",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为水力发电量（亿千瓦时）。",
+              "rows": [
+                [
+                  "2025-12",
+                  13144,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  2425,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  3303,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  4426,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  5886,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  7504,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  9027,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  10339,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  11434,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  12307,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "风电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为风力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2025-12",
+              1041,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+            ],
+            [
+              "2026-03",
+              912,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+            ],
+            [
+              "2026-04",
+              974,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+            ],
+            [
+              "2026-05",
+              969,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+            ],
+            [
+              "2026-06",
+              733,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+            ],
+            [
+              "2026-07",
+              820,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+            ],
+            [
+              "2026-08",
+              728,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+            ],
+            [
+              "2026-09",
+              776,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+            ],
+            [
+              "2026-10",
+              1019,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+            ],
+            [
+              "2026-11",
+              1145,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿千瓦时",
+              "note": "规模以上工业企业年初至当月累计产量。原表项目为风力发电量（亿千瓦时）。",
+              "rows": [
+                [
+                  "2025-12",
+                  10531,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962329.html"
+                ],
+                [
+                  "2026-03",
+                  2857,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html"
+                ],
+                [
+                  "2026-04",
+                  3833,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html"
+                ],
+                [
+                  "2026-05",
+                  4820,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202606/t20260616_1963953.html"
+                ],
+                [
+                  "2026-06",
+                  5591,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+                ],
+                [
+                  "2026-07",
+                  6433,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202608/t20260817_1965055.html"
+                ],
+                [
+                  "2026-08",
+                  7196,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html"
+                ],
+                [
+                  "2026-09",
+                  8022,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html"
+                ],
+                [
+                  "2026-10",
+                  9067,
+                  null,
+                  "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html"
+                ],
+                [
+                  "2026-11",
+                  10248,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        }
+      },
+      "published": "2026-12-15",
+      "updated": "2026-12-15T07:55:54.513Z",
+      "checked": "2026-12-15T07:55:54.513Z",
+      "failure": null,
+      "success": "2026-12-15T07:55:54.513Z"
+    },
+    "grain": {
+      "title": "国家统计局 · 全国粮食调查",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+      "hash": "34934caa31d28de7767ec241e39d2527de3ab5414287b00df7c1e4a68660734a",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "小麦": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国粮食调查，按自然年收获量统计。表 1 总产量，不含进口及库存。",
+          "rows": [
+            [
+              "2026",
+              14023.5,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "玉米": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国粮食调查，按自然年收获量统计。表 1 总产量，不含进口及库存。",
+          "rows": [
+            [
+              "2026",
+              30990.7,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "published": "2026-12-11",
+      "updated": "2026-12-15T07:55:54.496Z",
+      "checked": "2026-12-15T07:55:54.496Z",
+      "failure": null,
+      "success": "2026-12-15T07:55:54.496Z"
+    },
+    "prices": {
+      "title": "国家统计局 · 生产资料旬价",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html",
+      "hash": "ac905e95058c6d6276c0e41aaaa9afab25ffd78dd4c2e59c3aee1062e9ed6b0a",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "螺纹钢": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "螺纹钢（Φ20mm，HRB400E） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              3141.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.3,
+              -10.8
+            ],
+            [
+              "2026-11-21",
+              3134.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.2,
+              -7
+            ],
+            [
+              "2026-12-01",
+              3129.5,
+              null,
+              null,
+              -0.2,
+              -5.1
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "螺纹钢（Φ20mm，HRB400E）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "精炼铜": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "电解铜（1#） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              107780.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1.8,
+              -1998.6
+            ],
+            [
+              "2026-11-21",
+              96643.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -10.3,
+              -11137.4
+            ],
+            [
+              "2026-12-01",
+              99512.5,
+              null,
+              null,
+              3,
+              2869.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "电解铜（1#）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "原铝": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "铝锭（A00） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              22800,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -2.6,
+              -607.1
+            ],
+            [
+              "2026-11-21",
+              22675,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.5,
+              -125
+            ],
+            [
+              "2026-12-01",
+              22088.8,
+              null,
+              null,
+              -2.6,
+              -586.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "铝锭（A00）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "精炼铅": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "铅锭（1#） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              15900,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.3,
+              -42.9
+            ],
+            [
+              "2026-11-21",
+              15633.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -1.7,
+              -266.7
+            ],
+            [
+              "2026-12-01",
+              15662.5,
+              null,
+              null,
+              0.2,
+              29.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "铅锭（1#）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "精炼锌": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "锌锭（0#） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              25034.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1.8,
+              -467.1
+            ],
+            [
+              "2026-11-21",
+              23985,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -4.2,
+              -1049.3
+            ],
+            [
+              "2026-12-01",
+              24021.3,
+              null,
+              null,
+              0.2,
+              36.3
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "锌锭（0#）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "硫酸": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "硫酸（98%） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              1435.4,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -3.3,
+              -49.2
+            ],
+            [
+              "2026-11-21",
+              1376.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -4.1,
+              -59.3
+            ],
+            [
+              "2026-12-01",
+              1250.9,
+              null,
+              null,
+              -9.1,
+              -125.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "硫酸（98%）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "烧碱": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "烧碱（液碱，32%） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              580.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.6,
+              -3.5
+            ],
+            [
+              "2026-11-21",
+              561.9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -3.2,
+              -18.8
+            ],
+            [
+              "2026-12-01",
+              563.7,
+              null,
+              null,
+              0.3,
+              1.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "烧碱（液碱，32%）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "乙醇": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "乙醇（95.0%） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              5575,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -4.6
+            ],
+            [
+              "2026-11-21",
+              5549,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.5,
+              -26
+            ],
+            [
+              "2026-12-01",
+              5502.1,
+              null,
+              null,
+              -0.8,
+              -46.9
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "乙醇（95.0%）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "聚乙烯": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "聚乙烯（LLDPE，熔融指数2薄膜料） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              9525.5,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -7.7,
+              -793.1
+            ],
+            [
+              "2026-11-21",
+              9110.8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -4.4,
+              -414.7
+            ],
+            [
+              "2026-12-01",
+              9808.3,
+              null,
+              null,
+              7.7,
+              697.5
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "聚乙烯（LLDPE，熔融指数2薄膜料）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "聚丙烯": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "聚丙烯（拉丝料） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              10503.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -6.8,
+              -771.4
+            ],
+            [
+              "2026-11-21",
+              9669.4,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -7.9,
+              -834.2
+            ],
+            [
+              "2026-12-01",
+              10256.3,
+              null,
+              null,
+              6.1,
+              586.9
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "聚丙烯（拉丝料）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "合成橡胶": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "顺丁胶（BR9000） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              15919,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1.2,
+              -197.7
+            ],
+            [
+              "2026-11-21",
+              15808.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.7,
+              -110.7
+            ],
+            [
+              "2026-12-01",
+              16400,
+              null,
+              null,
+              3.7,
+              591.7
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "顺丁胶（BR9000）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "聚酯纤维": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "涤纶长丝（POY150D/48F） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              8685.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -5.1,
+              -471.4
+            ],
+            [
+              "2026-11-21",
+              8787.5,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              1.2,
+              101.8
+            ],
+            [
+              "2026-12-01",
+              8987.5,
+              null,
+              null,
+              2.3,
+              200
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "涤纶长丝（POY150D/48F）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "磷酸铁锂": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "磷酸铁锂（普通动力型） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              42880.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1,
+              -423.6
+            ],
+            [
+              "2026-11-21",
+              41917.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -2.2,
+              -963
+            ],
+            [
+              "2026-12-01",
+              41875,
+              null,
+              null,
+              -0.1,
+              -42.6
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "磷酸铁锂（普通动力型）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "液化天然气": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "液化天然气（LNG） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              7260.5,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -4.5,
+              -340
+            ],
+            [
+              "2026-11-21",
+              6844.9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -5.7,
+              -415.6
+            ],
+            [
+              "2026-12-01",
+              6538,
+              null,
+              null,
+              -4.5,
+              -306.9
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "液化天然气（LNG）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "汽油": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "汽油（95#国VI） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              10305,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -6.9,
+              -762.3
+            ],
+            [
+              "2026-11-21",
+              9558.8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -7.2,
+              -746.2
+            ],
+            [
+              "2026-12-01",
+              9408.9,
+              null,
+              null,
+              -1.6,
+              -149.9
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "汽油（95#国VI）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "柴油": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "柴油（0#国VI） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              9253.8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -4.9,
+              -475.6
+            ],
+            [
+              "2026-11-21",
+              8883.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -4,
+              -370.2
+            ],
+            [
+              "2026-12-01",
+              8614.9,
+              null,
+              null,
+              -3,
+              -268.7
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "柴油（0#国VI）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "煤炭": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "山西优混（5500大卡） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              1020,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.4,
+              4.1
+            ],
+            [
+              "2026-11-21",
+              1009.8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -1,
+              -10.2
+            ],
+            [
+              "2026-12-01",
+              1017.6,
+              null,
+              null,
+              0.8,
+              7.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "山西优混（5500大卡）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "焦炭": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "焦炭（准一级冶金焦） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              1860.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1.9,
+              -35.7
+            ],
+            [
+              "2026-11-21",
+              1846.4,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.8,
+              -14.3
+            ],
+            [
+              "2026-12-01",
+              1846.4,
+              null,
+              null,
+              0,
+              0
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "焦炭（准一级冶金焦）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "水泥": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "普通硅酸盐水泥（P.O42.5散装） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              273.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -0.2
+            ],
+            [
+              "2026-11-21",
+              272,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.4,
+              -1.1
+            ],
+            [
+              "2026-12-01",
+              270.8,
+              null,
+              null,
+              -0.4,
+              -1.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "普通硅酸盐水泥（P.O42.5散装）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "平板玻璃": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "浮法平板玻璃（5/6mm） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              1075.2,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.2,
+              1.7
+            ],
+            [
+              "2026-11-21",
+              1076.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0.1,
+              1.5
+            ],
+            [
+              "2026-12-01",
+              1078.2,
+              null,
+              null,
+              0.1,
+              1.5
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "浮法平板玻璃（5/6mm）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "多晶硅": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "多晶硅（致密料） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              41000,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0,
+              0
+            ],
+            [
+              "2026-11-21",
+              41000,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0,
+              0
+            ],
+            [
+              "2026-12-01",
+              41000,
+              null,
+              null,
+              0,
+              0
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "多晶硅（致密料）",
+          "originalUnit": "元/千克",
+          "scale": 1000
+        },
+        "大米": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "稻米（粳稻米） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              3973.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -5.3
+            ],
+            [
+              "2026-11-21",
+              3967.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.2,
+              -6.3
+            ],
+            [
+              "2026-12-01",
+              3947.2,
+              null,
+              null,
+              -0.5,
+              -20.1
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "稻米（粳稻米）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "小麦": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "小麦（国标三等） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              2450.8,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -3.5
+            ],
+            [
+              "2026-11-21",
+              2446.5,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.2,
+              -4.3
+            ],
+            [
+              "2026-12-01",
+              2444.9,
+              null,
+              null,
+              -0.1,
+              -1.6
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "小麦（国标三等）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "玉米": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "玉米（黄玉米二等） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              2159.9,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.3,
+              7.3
+            ],
+            [
+              "2026-11-21",
+              2146.2,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.6,
+              -13.7
+            ],
+            [
+              "2026-12-01",
+              2137.4,
+              null,
+              null,
+              -0.4,
+              -8.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "玉米（黄玉米二等）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "棉花": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "棉花（皮棉，白棉三级） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              16491.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              1.4,
+              229.8
+            ],
+            [
+              "2026-11-21",
+              16346.2,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.9,
+              -145.5
+            ],
+            [
+              "2026-12-01",
+              16338.3,
+              null,
+              null,
+              0,
+              -7.9
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "棉花（皮棉，白棉三级）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "大豆": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "大豆（黄豆） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              4864,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -2.5
+            ],
+            [
+              "2026-11-21",
+              4766.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -2,
+              -97.9
+            ],
+            [
+              "2026-12-01",
+              4771.3,
+              null,
+              null,
+              0.1,
+              5.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "大豆（黄豆）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "豆粕": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "豆粕（粗蛋白含量≥43%） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              3132,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.4,
+              -12.1
+            ],
+            [
+              "2026-11-21",
+              3161.2,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0.9,
+              29.2
+            ],
+            [
+              "2026-12-01",
+              3215.7,
+              null,
+              null,
+              1.7,
+              54.5
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "豆粕（粗蛋白含量≥43%）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "花生": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "花生（油料花生米） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              7515.5,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.4,
+              32.2
+            ],
+            [
+              "2026-11-21",
+              7536.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0.3,
+              20.6
+            ],
+            [
+              "2026-12-01",
+              7533.3,
+              null,
+              null,
+              0,
+              -2.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "花生（油料花生米）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "食糖": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "白糖（国标一级白砂糖） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              5114.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.8,
+              -41.4
+            ],
+            [
+              "2026-11-21",
+              5081.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.6,
+              -32.6
+            ],
+            [
+              "2026-12-01",
+              5086.9,
+              null,
+              null,
+              0.1,
+              5.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "白糖（国标一级白砂糖）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "尿素": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "尿素（中小颗粒） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              1768.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.1,
+              -1.4
+            ],
+            [
+              "2026-11-21",
+              1771.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0.2,
+              3.1
+            ],
+            [
+              "2026-12-01",
+              1776.9,
+              null,
+              null,
+              0.3,
+              5.2
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "尿素（中小颗粒）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "磷铵": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "磷肥（55%磷酸一铵） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              3661.3,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.9,
+              31.1
+            ],
+            [
+              "2026-11-21",
+              3657.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.1,
+              -4.2
+            ],
+            [
+              "2026-12-01",
+              3636.3,
+              null,
+              null,
+              -0.6,
+              -20.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "磷肥（55%磷酸一铵）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "氯化钾": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "钾肥（港口62%白色氯化钾） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              2727.1,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -1.5,
+              -42.4
+            ],
+            [
+              "2026-11-21",
+              2647.2,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -2.9,
+              -79.9
+            ],
+            [
+              "2026-12-01",
+              2609.4,
+              null,
+              null,
+              -1.4,
+              -37.8
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "钾肥（港口62%白色氯化钾）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "复合肥": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "复合肥（硫酸钾复合肥，氮磷钾含量45%） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              3379,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              -0.8,
+              -27
+            ],
+            [
+              "2026-11-21",
+              3358.6,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              -0.6,
+              -20.4
+            ],
+            [
+              "2026-12-01",
+              3319,
+              null,
+              null,
+              -1.2,
+              -39.6
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "复合肥（硫酸钾复合肥，氮磷钾含量45%）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        },
+        "木浆": {
+          "area": "中国",
+          "unit": "元/吨",
+          "note": "纸浆（进口针叶浆） · 流通领域市场价格，较上旬比较。",
+          "rows": [
+            [
+              "2026-11-11",
+              4904.7,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
+              0.3,
+              17
+            ],
+            [
+              "2026-11-21",
+              4909.4,
+              null,
+              "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+              0.1,
+              4.7
+            ],
+            [
+              "2026-12-01",
+              4874.9,
+              null,
+              null,
+              -0.7,
+              -34.5
+            ]
+          ],
+          "compare": false,
+          "kind": "price",
+          "spec": "纸浆（进口针叶浆）",
+          "originalUnit": "元/吨",
+          "scale": 1
+        }
+      },
+      "published": "2026-12-14",
+      "updated": "2026-12-15T07:55:54.762Z",
+      "checked": "2026-12-15T07:55:54.762Z",
+      "failure": null,
+      "success": "2026-12-15T07:55:54.762Z"
+    },
+    "cotton": {
+      "title": "国家统计局 · 棉花产量",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962156.html",
+      "hash": "62b676ce7cbd088daeb26e30d7c916cf7800c5f36eb5bac471c8ce400ed682c0",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "棉花": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国棉花调查，按自然年收获量统计。",
+          "rows": [
+            [
+              "2025",
+              664.1,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "published": "2025-12-26",
+      "updated": "2026-12-15T07:55:54.945Z",
+      "checked": "2026-12-15T07:55:54.945Z",
+      "failure": null,
+      "success": "2026-12-15T07:55:54.945Z"
+    },
+    "annual": {
+      "title": "国家统计局 · 年度统计公报",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "hash": "38686120cd89155f7614f959d12252b386ada9cda282edd1777616afab0bfcc6",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "布匹": {
+          "area": "中国",
+          "unit": "亿米",
+          "note": "全国年度统计公报，原表项目为布。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              306.7,
               null
             ]
           ],
@@ -3388,24 +8230,76 @@
         "化学纤维": {
           "area": "中国",
           "unit": "万吨",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为化学纤维（万吨）。",
+          "note": "全国年度统计公报，原表项目为化学纤维。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              686,
+              "2025",
+              8701.1,
               null
             ]
           ],
           "compare": false
         },
-        "平板玻璃": {
+        "食糖": {
           "area": "中国",
-          "unit": "万重量箱",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为平板玻璃（万重量箱）。",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为成品糖。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              6541,
+              "2025",
+              1621,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "卷烟": {
+          "area": "中国",
+          "unit": "亿支",
+          "note": "全国年度统计公报，原表项目为卷烟。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              24703.9,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "冰箱": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "全国年度统计公报，原表项目为家用电冰箱。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              10924.4,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "空调": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "全国年度统计公报，原表项目为房间空气调节器。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              26697.5,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "粗钢": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为粗钢。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              96081.2,
               null
             ]
           ],
@@ -3414,50 +8308,89 @@
         "钢材": {
           "area": "中国",
           "unit": "万吨",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为钢材（万吨）。",
+          "note": "全国年度统计公报，原表项目为钢材。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              11165,
+              "2025",
+              144612.1,
               null
             ]
           ],
           "compare": false
         },
-        "金属切削机床": {
+        "精炼铜": {
           "area": "中国",
-          "unit": "万台",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为金属切削机床（万台）。",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为精炼铜（电解铜）。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              8,
+              "2025",
+              1472,
               null
             ]
           ],
           "compare": false
         },
-        "工业机器人": {
+        "原铝": {
           "area": "中国",
-          "unit": "套",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为工业机器人（套）。",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为原铝（电解铝）。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              94121,
+              "2025",
+              4501.6,
               null
             ]
           ],
           "compare": false
         },
-        "服务机器人": {
+        "水泥": {
           "area": "中国",
-          "unit": "套",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为服务机器人（套）。",
+          "unit": "亿吨",
+          "note": "全国年度统计公报，原表项目为水泥。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              1501037,
+              "2025",
+              16.9,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "硫酸": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为硫酸（折100%）。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              11081.6,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "烧碱": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为烧碱（折100%）。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              4653.5,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "乙烯": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为乙烯。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              4150.8,
               null
             ]
           ],
@@ -3466,37 +8399,11 @@
         "新能源汽车": {
           "area": "中国",
           "unit": "万辆",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：新能源汽车（万辆）。",
+          "note": "全国年度统计公报，原表项目为新能源汽车。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              208.7,
-              null
-            ]
-          ],
-          "compare": false
-        },
-        "光伏电池片": {
-          "area": "中国",
-          "unit": "万千瓦",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为太阳能电池（光伏电池）（万千瓦）。",
-          "rows": [
-            [
-              "2026-11",
-              7747,
-              null
-            ]
-          ],
-          "compare": false
-        },
-        "智能手机": {
-          "area": "中国",
-          "unit": "万台",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：智能手机（万台）。",
-          "rows": [
-            [
-              "2026-11",
-              8095,
+              "2025",
+              1652.4,
               null
             ]
           ],
@@ -3505,24 +8412,89 @@
         "集成电路": {
           "area": "中国",
           "unit": "亿块",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为集成电路（亿块）。",
+          "note": "全国年度统计公报，原表项目为集成电路。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              531,
+              "2025",
+              4842.8,
               null
             ]
           ],
           "compare": false
         },
-        "焦炭": {
+        "工业机器人": {
           "area": "中国",
-          "unit": "万吨",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为焦炭（万吨）。",
+          "unit": "万套",
+          "note": "全国年度统计公报，原表项目为工业机器人。规模以上工业企业全年产量。",
           "rows": [
             [
-              "2026-11",
-              3818,
+              "2025",
+              77.3,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "光伏电池片": {
+          "area": "中国",
+          "unit": "万千瓦",
+          "note": "全国年度统计公报，原表项目为太阳能电池（光伏电池）。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              83274.3,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "煤炭": {
+          "area": "中国",
+          "unit": "亿吨",
+          "note": "全国年度统计公报，原表项目为原煤。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              48.5,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "石油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，原表项目为原油。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              21608.7,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "天然气": {
+          "area": "中国",
+          "unit": "亿立方米",
+          "note": "全国年度统计公报，原表项目为天然气。规模以上工业企业全年产量。",
+          "rows": [
+            [
+              "2025",
+              2620.6,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "电力": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "全国年度统计公报，原表项目为发电量。能源统计范围可能与规上工业月报不同。",
+          "rows": [
+            [
+              "2025",
+              105752.5,
               null
             ]
           ],
@@ -3531,22 +8503,1067 @@
         "火电": {
           "area": "中国",
           "unit": "亿千瓦时",
-          "note": "国家统计局规模以上工业企业当月产量。原表项目为火力发电量（亿千瓦时）。",
+          "note": "全国年度统计公报，原表项目为火电。能源统计范围可能与规上工业月报不同。",
           "rows": [
             [
-              "2026-11",
-              5121,
+              "2025",
+              63271.5,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "水电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "全国年度统计公报，原表项目为水电。能源统计范围可能与规上工业月报不同。",
+          "rows": [
+            [
+              "2025",
+              14616.7,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "风电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "全国年度统计公报，原表项目为风电。能源统计范围可能与规上工业月报不同。",
+          "rows": [
+            [
+              "2025",
+              11279.2,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "猪肉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，按自然年统计的猪肉产量。",
+          "rows": [
+            [
+              "2025",
+              5938,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "牛肉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，按自然年统计的牛肉产量。",
+          "rows": [
+            [
+              "2025",
+              801,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "原料奶": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "全国年度统计公报，按自然年统计的牛奶产量。",
+          "rows": [
+            [
+              "2025",
+              4091,
               null
             ]
           ],
           "compare": false
         }
       },
-      "updated": "2026-12-15T05:50:25.343Z",
-      "checked": "2026-12-15T05:55:23.856Z",
+      "published": "2026-02-28",
+      "updated": "2026-12-15T08:10:03.601Z",
+      "checked": "2026-12-15T08:10:03.601Z",
       "failure": null,
-      "success": "2026-12-15T05:55:23.856Z"
+      "success": "2026-12-15T08:10:03.601Z"
+    },
+    "casde": {
+      "title": "农业农村部 · CASDE 月报",
+      "url": "https://scs.moa.gov.cn/jcyj/202612/P020261210707959287686.pdf",
+      "hash": "152a1a58992dfb945071bc9afe65f6c43479456249ab2953f394b868e7d59cc9",
+      "etag": "\"6b1a8f3f-58043\"",
+      "modified": "Thu, 10 Dec 2026 11:38:39 GMT",
+      "origin": "https://scs.moa.gov.cn/jcyj/202612/t20261210_6490150.htm",
+      "published": "2026-12-10",
+      "items": {
+        "玉米": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。产消差未计进出口及库存变化。",
+          "rows": [
+            [
+              "2024",
+              29492,
+              29786
+            ],
+            [
+              "2025",
+              30124,
+              30840
+            ],
+            [
+              "2026",
+              30600,
+              30835
+            ]
+          ],
+          "compare": true,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "大豆": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。产消差未计进出口及库存变化。",
+          "rows": [
+            [
+              "2024",
+              2065,
+              11856
+            ],
+            [
+              "2025",
+              2091,
+              12150
+            ],
+            [
+              "2026",
+              2036,
+              11396
+            ]
+          ],
+          "compare": true,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "棉花": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 9 月至次年 8 月。产消差未计进出口及库存变化。",
+          "rows": [
+            [
+              "2024",
+              616,
+              760
+            ],
+            [
+              "2025",
+              664,
+              780
+            ],
+            [
+              "2026",
+              648,
+              780
+            ]
+          ],
+          "compare": true,
+          "kind": "market",
+          "start": 9,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "豆油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。食用植物油表分项，仅列产量。",
+          "rows": [
+            [
+              "2024",
+              1774,
+              null
+            ],
+            [
+              "2025",
+              1854,
+              null
+            ],
+            [
+              "2026",
+              1717,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "菜籽油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。食用植物油表分项，仅列产量。",
+          "rows": [
+            [
+              "2024",
+              777,
+              null
+            ],
+            [
+              "2025",
+              788,
+              null
+            ],
+            [
+              "2026",
+              777,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "花生油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。食用植物油表分项，仅列产量。",
+          "rows": [
+            [
+              "2024",
+              382,
+              null
+            ],
+            [
+              "2025",
+              396,
+              null
+            ],
+            [
+              "2026",
+              417,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        },
+        "食糖": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度从 10 月至次年 9 月。产消差未计进出口及库存变化。",
+          "rows": [
+            [
+              "2024",
+              1116,
+              1567
+            ],
+            [
+              "2025",
+              1295,
+              1589
+            ],
+            [
+              "2026",
+              1360,
+              1590
+            ]
+          ],
+          "compare": true,
+          "kind": "market",
+          "start": 10,
+          "phases": {
+            "2024": "历史",
+            "2025": "估计",
+            "2026": "预测"
+          }
+        }
+      },
+      "updated": "2026-12-15T07:55:56.025Z",
+      "checked": "2026-12-15T07:55:56.025Z",
+      "failure": null,
+      "success": "2026-12-15T07:55:56.025Z"
+    },
+    "worldsteel": {
+      "title": "世界钢铁协会 · 粗钢月报",
+      "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
+      "hash": "dac589eb67646dafd7380e27061d2f6e2462495422ef886dd410e17cd5252855",
+      "etag": "\"24f62-662a76bc42ca6-gzip\"",
+      "modified": "Tue, 15 Dec 2026 07:51:07 GMT",
+      "items": {
+        "粗钢": {
+          "area": "中国",
+          "unit": "百万吨",
+          "note": "世界钢铁协会月报，中国粗钢产量，原表单位 Mt。",
+          "rows": [
+            [
+              "2026-09",
+              73.6,
+              null,
+              "https://worldsteel.org/media/press-releases/2026/september-2026-crude-steel-production/"
+            ],
+            [
+              "2026-10",
+              70.8,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "报告国合计",
+              "unit": "百万吨",
+              "note": "世界钢协当月 70 个报告国合计，范围随月份变化。",
+              "rows": [
+                [
+                  "2026-09",
+                  142.4,
+                  null,
+                  "https://worldsteel.org/media/press-releases/2026/september-2026-crude-steel-production/"
+                ],
+                [
+                  "2026-10",
+                  142.4,
+                  null
+                ]
+              ],
+              "compare": false
+            }
+          ],
+          "published": "2026-11-24"
+        }
+      },
+      "published": "2026-11-24",
+      "updated": "2026-12-15T07:56:01.502Z",
+      "checked": "2026-12-15T07:56:01.502Z",
+      "failure": null,
+      "success": "2026-12-15T07:56:01.502Z"
+    },
+    "fossils": {
+      "title": "OWID · 能源研究所分品种表",
+      "url": "https://ourworldindata.org/grapher/fossil-fuels",
+      "hash": "e53608fcd390d51f92779f733d5a44fa993de75da1cdca6f5dfff98ba07d78b1-ef1b22625fe9c1dda0fba601beed6aba8d5773545965e4b3768e60f2a108d20e-6ce30a405a9cafd3cff7b31bcd1c0d2f4f98d998248266f8b0277d4e2f08012d-7e9ca3621bec14edc50efa1857e32a93ebc8bd280b28dd92a5652329788a300c-2a7200b82f36e96108667bb1b6e4ea2c697ec62d5268fedb703b6fd15cadeb86-33e9ee71e69c02fa092b1c35d4d5e22f20dd0f17f258b4ef02ad7a770a73c203",
+      "items": {
+        "石油": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能源含量折算，产量和消费量统计范围可能不同，不计算缺口。",
+          "rows": [
+            [
+              "2016",
+              50943.246,
+              52248.414
+            ],
+            [
+              "2017",
+              51010.57,
+              53142.97
+            ],
+            [
+              "2018",
+              52217.19,
+              53727.49
+            ],
+            [
+              "2019",
+              52177.61,
+              53767.996
+            ],
+            [
+              "2020",
+              48732.34,
+              48859.16
+            ],
+            [
+              "2021",
+              49332.04,
+              51643.17
+            ],
+            [
+              "2022",
+              51576.973,
+              53404.652
+            ],
+            [
+              "2023",
+              52583.195,
+              54656.465
+            ],
+            [
+              "2024",
+              52977.074,
+              55289.016
+            ],
+            [
+              "2025",
+              54673.586,
+              55825.84
+            ]
+          ],
+          "compare": false,
+          "url": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=oil&metric=production&per_capita=total",
+          "demandUrl": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=oil&metric=consumption&per_capita=total"
+        },
+        "天然气": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能源含量折算，产量和消费量统计范围可能不同，不计算缺口。",
+          "rows": [
+            [
+              "2016",
+              35626.684,
+              35551.71
+            ],
+            [
+              "2017",
+              36935.62,
+              36561.074
+            ],
+            [
+              "2018",
+              38667.617,
+              38287.594
+            ],
+            [
+              "2019",
+              39852.242,
+              39041.223
+            ],
+            [
+              "2020",
+              38775.457,
+              38693.08
+            ],
+            [
+              "2021",
+              40482.8,
+              40232.574
+            ],
+            [
+              "2022",
+              40527.707,
+              40039.547
+            ],
+            [
+              "2023",
+              40660.945,
+              40152.266
+            ],
+            [
+              "2024",
+              41432.004,
+              41312.492
+            ],
+            [
+              "2025",
+              41964.707,
+              41860.348
+            ]
+          ],
+          "compare": false,
+          "url": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=gas&metric=production&per_capita=total",
+          "demandUrl": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=gas&metric=consumption&per_capita=total"
+        },
+        "煤炭": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能源含量折算，产量和消费量统计范围可能不同，不计算缺口。",
+          "rows": [
+            [
+              "2016",
+              42198.555,
+              42718.574
+            ],
+            [
+              "2017",
+              43192.855,
+              43126.863
+            ],
+            [
+              "2018",
+              45253.805,
+              43898.14
+            ],
+            [
+              "2019",
+              45588.43,
+              43411.945
+            ],
+            [
+              "2020",
+              43233.355,
+              41866.8
+            ],
+            [
+              "2021",
+              45007.402,
+              44228.82
+            ],
+            [
+              "2022",
+              48115.715,
+              44745.14
+            ],
+            [
+              "2023",
+              49672.98,
+              45500.543
+            ],
+            [
+              "2024",
+              50245.008,
+              45930.863
+            ],
+            [
+              "2025",
+              50210.082,
+              46119.5
+            ]
+          ],
+          "compare": false,
+          "url": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=coal&metric=production&per_capita=total",
+          "demandUrl": "https://ourworldindata.org/grapher/fossil-fuels.csv?fuel=coal&metric=consumption&per_capita=total"
+        }
+      },
+      "updated": "2026-12-15T07:56:02.736Z",
+      "checked": "2026-12-15T07:56:02.736Z",
+      "failure": null,
+      "success": "2026-12-15T07:56:02.736Z"
+    },
+    "nbsPair": {
+      "title": "国家统计局 · 1—2 月工业合并期",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962782.html",
+      "hash": "2115d7cc67a22dd15a88c93101be752711a72e7f41534b01b1e8f7528f341f8e",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "布匹": {
+          "area": "中国",
+          "unit": "亿米",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为布（亿米）。",
+          "rows": [
+            [
+              "2026-02",
+              44,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "硫酸": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。折 100% 计。原表项目为硫酸（折100％）（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              1851,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "烧碱": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。折 100% 计。原表项目为烧碱（折100％）（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              786,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "乙烯": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为乙烯（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              660,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "化学纤维": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为化学纤维（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              1380,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "水泥": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为水泥（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              17827,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "平板玻璃": {
+          "area": "中国",
+          "unit": "万重量箱",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为平板玻璃（万重量箱）。",
+          "rows": [
+            [
+              "2026-02",
+              14561,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "生铁": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为生铁（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              13770,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "粗钢": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为粗钢（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              16034,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "钢材": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为钢材（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              22119,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "原铝": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为其中：原铝（电解铝）（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              753,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "金属切削机床": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为金属切削机床（万台）。",
+          "rows": [
+            [
+              "2026-02",
+              13,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "工业机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为工业机器人（套）。",
+          "rows": [
+            [
+              "2026-02",
+              143608,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "服务机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为服务机器人（套）。",
+          "rows": [
+            [
+              "2026-02",
+              2547480,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "新能源汽车": {
+          "area": "中国",
+          "unit": "万辆",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为其中：新能源汽车（万辆）。",
+          "rows": [
+            [
+              "2026-02",
+              160.4,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "光伏电池片": {
+          "area": "中国",
+          "unit": "万千瓦",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为太阳能电池（光伏电池）（万千瓦）。",
+          "rows": [
+            [
+              "2026-02",
+              9826,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "智能手机": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为其中：智能手机（万台）。",
+          "rows": [
+            [
+              "2026-02",
+              18708,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "集成电路": {
+          "area": "中国",
+          "unit": "亿块",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为集成电路（亿块）。",
+          "rows": [
+            [
+              "2026-02",
+              815,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "煤炭": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为原煤（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              76289,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "焦炭": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为焦炭（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              8255,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "石油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为原油（万吨）。",
+          "rows": [
+            [
+              "2026-02",
+              3573,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "天然气": {
+          "area": "中国",
+          "unit": "亿立方米",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为天然气（亿立方米）。",
+          "rows": [
+            [
+              "2026-02",
+              446,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "电力": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为规模以上工业发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2026-02",
+              15718,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "火电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为火力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2026-02",
+              10539,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "水电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为水力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2026-02",
+              1560,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        },
+        "风电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业1—2 月累计产量。原表项目为风力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2026-02",
+              1946,
+              null
+            ]
+          ],
+          "compare": false,
+          "kind": "ytd"
+        }
+      },
+      "published": "2026-03-16",
+      "updated": "2026-12-15T08:10:01.766Z",
+      "checked": "2026-12-15T08:10:01.766Z",
+      "failure": null,
+      "success": "2026-12-15T08:10:01.766Z"
+    },
+    "nbsEnergy": {
+      "title": "国家统计局 · 能源生产月报",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html",
+      "hash": "9e0140d2f1dd510d217ba8c8dfdf1032f315efe6d7085ea07309019b0ed03635",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "煤炭": {
+          "area": "中国",
+          "unit": "亿吨",
+          "note": "规上工业原煤产量，与统计局工业月报可能同源。此表保留到 0.1 亿吨，精度低于工业月报。",
+          "rows": [
+            [
+              "2026-11",
+              4,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿吨",
+              "note": "规上工业原煤产量，与统计局工业月报可能同源。此表保留到 0.1 亿吨，精度低于工业月报。",
+              "rows": [
+                [
+                  "2026-11",
+                  42.2,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "石油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "规上工业原油产量，与统计局工业月报可能同源。",
+          "rows": [
+            [
+              "2026-11",
+              1789,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "万吨",
+              "note": "规上工业原油产量，与统计局工业月报可能同源。",
+              "rows": [
+                [
+                  "2026-11",
+                  20093,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "天然气": {
+          "area": "中国",
+          "unit": "亿立方米",
+          "note": "规上工业天然气产量，与统计局工业月报可能同源。",
+          "rows": [
+            [
+              "2026-11",
+              224,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿立方米",
+              "note": "规上工业天然气产量，与统计局工业月报可能同源。",
+              "rows": [
+                [
+                  "2026-11",
+                  2405,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        },
+        "电力": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "规上工业发电量，与统计局工业月报可能同源。",
+          "rows": [
+            [
+              "2026-11",
+              8079,
+              null
+            ]
+          ],
+          "compare": false,
+          "additional": [
+            {
+              "area": "中国",
+              "unit": "亿千瓦时",
+              "note": "规上工业发电量，与统计局工业月报可能同源。",
+              "rows": [
+                [
+                  "2026-11",
+                  91107,
+                  null
+                ]
+              ],
+              "compare": false,
+              "kind": "ytd"
+            }
+          ]
+        }
+      },
+      "published": "2026-12-15",
+      "updated": "2026-12-15T08:10:02.086Z",
+      "checked": "2026-12-15T08:10:02.086Z",
+      "failure": null,
+      "success": "2026-12-15T08:10:02.086Z"
     }
   },
-  "lastCheck": "2026-12-15T05:55:30.433Z"
+  "lastCheck": "2026-12-15T07:56:02.736Z"
 }

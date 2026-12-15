@@ -1,5 +1,6 @@
 import {chains,materials} from './catalog.js'
-import {cases,refs,firmRefs,observations,isEstimate,status} from './sources.js'
+import {cases,refs,firmRefs,observations,status} from './sources.js'
+import {labels,timeLabel,isOld} from './units.js'
 import {gbURL} from './mapping.js'
 
 // Show a single continuous example, without joining unrelated charts or fabricating edges.
@@ -29,11 +30,10 @@ export function routes({paths,examples,classes,feeds,esc,ic,source,external,chai
   function amount(n){
     const v=stats[n]
     if(!v)return ''
-    const [period,supply,demand]=v.rows.at(-1),usda=v.id==='usda'
-    const label=usda||demand==null?'产量':'供应量'
-    return [v.area,period+(usda?' 市场年度':'')+(isEstimate(v)?'（预估）':''),label+' '+supply.toLocaleString('zh-CN')+v.unit,
-      demand==null?'需求量待补':(usda?'国内消费量 ':'需求量 ')+demand.toLocaleString('zh-CN')+v.unit,
-      status(v),v.failure?'沿用历史值':''].filter(Boolean).join(' · ')
+    const [,supply,demand]=v.rows.at(-1),[label,use]=labels(v)
+    return [v.area,timeLabel(v),label+' '+supply.toLocaleString('zh-CN',{maximumFractionDigits:4})+v.unit,
+      demand==null?'需求量待补':use+' '+demand.toLocaleString('zh-CN',{maximumFractionDigits:4})+v.unit,
+      status(v),v.failure?'沿用历史值':isOld(v)?'较早数据':''].filter(Boolean).join(' · ')
   }
   const firmList=n=>materials[n].companies
   function fields(code){
@@ -41,7 +41,7 @@ export function routes({paths,examples,classes,feeds,esc,ic,source,external,chai
     return [(examples[code]||[]).join('、'),nodes.join(' → '),use,output,
       nodes.map(n=>n+' / '+firmList(n).join('、')).join(' | '),
       nodes.filter(n=>stats[n]).map(n=>n+' / '+amount(n)).join(' | '),
-      [...new Set([...nodes.flatMap(n=>[firmRefs[n],stats[n]?.url]),...steps.map(l=>refs[l.ref][1])].filter(Boolean))].join(' | '),
+      [...new Set([...nodes.flatMap(n=>[firmRefs[n],stats[n]?.url,stats[n]?.demandUrl]),...steps.map(l=>refs[l.ref][1])].filter(Boolean))].join(' | '),
       '行业用途推定，企业为节点示例',workbook,cases[notice(code)]||'',refs[notice(code)]?.[1]||'']
   }
   function render(code){
@@ -56,7 +56,7 @@ export function routes({paths,examples,classes,feeds,esc,ic,source,external,chai
       return `<li>
         <div><button class="lane-node" data-detail="${esc(name)}" ${detail}>${esc(name)} ${ic('ChevronRight',14)}</button>
           ${companies.map(n=>`<button class="firm" data-firm="${esc(n)}">${esc(n)}</button>`).join('')}${links(name)}</div>
-        ${v?`<p ${source(name,v.note,v.title,v.url)}>${esc(amount(name))}　${external('数据来源',v.url)}</p>`:''}
+        ${v?`<p ${source(name,v.note,v.title,v.url)}>${esc(amount(name))}　${external('数据来源',v.url)}${v.demandUrl?external('消费数据',v.demandUrl):''}</p>`:''}
         ${edge?`<p class="lane-step" ${source(name+' → '+edge.to,edge.verb,relation[0],relation[1])}>↓　${esc(edge.verb)}　${external('路径依据',relation[1])}</p>`:''}
       </li>`
     }).join('')

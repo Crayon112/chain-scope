@@ -1,3 +1,4 @@
+import {convert} from '../public/units.js'
 import { extractText } from 'unpdf'
 import { parse } from 'csv-parse/sync'
 import { unzipSync } from 'fflate'
@@ -110,13 +111,13 @@ export function fromUSDA(bytes) {
     const name=crops[code]
     if(!name||country!=='CH')continue
     if(attr==='Total Disappearance'&&name!=='食糖')continue
-    const factor={'(1000 MT)':.1,'(1000 MT CWE)':.1,'(MT)':.0001,'1000 480 lb. Bales':.02177243376,'(1000 60 KG BAGS)':.006}[unit]
-    if(!factor)throw Error('未知单位 '+unit)
+    const metric=convert(unit)
+    if(!metric.unit.startsWith('万吨'))throw Error('未知单位 '+unit)
     const note='市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。'+(unit.includes('CWE')?'胴体重当量。':'')
-    const item=output[name]??=series('中国','万吨',note+(name==='食糖'?'需求采用总消耗量，含非食用消耗。':''),[])
+    const item=output[name]??=series('中国','万吨',note+(name==='食糖'?'需求采用总消耗量，含非食用消耗。':''),[],name!=='食糖')
     let row=item.rows.find(v=>v[0]===year)
     if(!row)item.rows.push(row=[year,null,null])
-    row[attr==='Production'?1:2]=round(+val*factor)
+    row[attr==='Production'?1:2]=metric.value(+val)
   }
   for(const [key,v] of Object.entries(output)) {
     v.rows=v.rows.filter(([,p,c])=>p!=null&&c!=null).sort((a,b)=>a[0]-b[0]).slice(-10)
@@ -129,28 +130,38 @@ export function fromUSDA(bytes) {
 
 export const nbsURL='https://www.stats.gov.cn/sj/zxfb/'
 export function nbsLink(html){
-  const path=html.match(/href=["'](\.\/\d{6}\/t\d{8}_\d+\.html)["'][^>]*title=["']20\d\d年\d{1,2}月份规模以上工业增加值/)?.[1]
+  const path=html.match(/href=["'](\.\/\d{6}\/t\d{8}_\d+\.html)["'][^>]*title=["']20\d\d年(?:1[—–-])?(?:[3-9]|1[0-2])月份规模以上工业增加值/)?.[1]
   return path?new URL(path,nbsURL).href:null
 }
 const products={
+  '水泥（万吨）':'水泥','生铁（万吨）':'生铁','粗钢（万吨）':'粗钢','其中：原铝（电解铝）（万吨）':'原铝',
+  '原煤（万吨）':'煤炭','原油（万吨）':'石油','天然气（亿立方米）':'天然气',
+  '规模以上工业发电量（亿千瓦时）':'电力','水力发电量（亿千瓦时）':'水电','风力发电量（亿千瓦时）':'风电',
   '硫酸（折100％）（万吨）':'硫酸','烧碱（折100％）（万吨）':'烧碱','乙烯（万吨）':'乙烯','钢材（万吨）':'钢材',
   '平板玻璃（万重量箱）':'平板玻璃','焦炭（万吨）':'焦炭','火力发电量（亿千瓦时）':'火电',
   '工业机器人（套）':'工业机器人','服务机器人（套）':'服务机器人','金属切削机床（万台）':'金属切削机床',
   '其中：新能源汽车（万辆）':'新能源汽车','化学纤维（万吨）':'化学纤维','布（亿米）':'布匹',
   '其中：智能手机（万台）':'智能手机','集成电路（亿块）':'集成电路','太阳能电池（光伏电池）（万千瓦）':'光伏电池片'
 }
-export function fromNBS(bytes){
+export function fromNBS(bytes,combined=false){
   const doc=new TextDecoder().decode(bytes)
-  const match=doc.match(/<title>\s*(20\d\d)年(\d{1,2})月份规模以上工业增加值/)
-  if(!match||+match[2]<1||+match[2]>12||!doc.includes('国家统计局'))throw Error('统计局报表周期不明')
+  const match=doc.match(/<title>\s*(20\d\d)年(?:1[—–-])?(\d{1,2})月份规模以上工业增加值/)
+  if(!match||(combined?!/年1[—–-]2月份/.test(match[0]):+match[2]<3)||+match[2]>12||!doc.includes('国家统计局'))throw Error('统计局报表周期不明')
   const period=match[1]+'-'+match[2].padStart(2,'0')
   const out={}
   for(const tr of doc.match(/<tr\b[\s\S]+?<\/tr>/gi)||[]){
     const cells=(tr.match(/<td\b[\s\S]+?<\/td>/gi)||[]).map(s=>s.replace(/<[^>]+>|\s|&[^;]+;/g,'').replaceAll('%','％'))
     const [label,s]=cells
-    if(!Object.hasOwn(products,label)||cells.length!==5||!/^\d+(?:\.\d+)?$/.test(s))continue
+    if(!Object.hasOwn(products,label)||cells.length!==(combined?3:5)||!/^\d+(?:\.\d+)?$/.test(s))continue
     const unit=label.match(/（([^（）]+)）$/)[1]
-    out[products[label]]=series('中国',unit,'国家统计局规模以上工业企业当月产量。'+(label.includes('100')?'折 100% 计。':'')+'原表项目为'+label+'。',[[period,+s,null]],false)
+    const item=series('中国',unit,'国家统计局规模以上工业企业当月产量。'+(label.includes('100')?'折 100% 计。':'')+'原表项目为'+label+'。',[[period,+s,null]],false)
+    if(combined){
+      item.kind='ytd'
+      item.note=item.note.replace('当月','1—2 月累计')
+    }else if(/^\d+(\.\d+)?$/.test(cells[3])){
+      item.additional=[{...item,kind:'ytd',note:'规模以上工业企业年初至当月累计产量。原表项目为'+label+'。',rows:[[period,+cells[3],null]]}]
+    }
+    out[products[label]]=item
   }
   if(Object.keys(out).length!==Object.keys(products).length)throw Error('统计局产品或计量单位变化，需复核')
   return out

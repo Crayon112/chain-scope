@@ -77,3 +77,49 @@ export async function saveWorld(id,bytes,hash){
     catch(e){if(i>=5||!['EACCES','EPERM','EBUSY'].includes(e.code))throw e;await delay(100*2**i)}
   }
 }
+
+// Only replace matched country codes in the monthly refreshed OWID aggregate with paired
+// values from the same Grapher edition. Retain historical values where a pair is missing.
+export async function saveFossils({items,countries},hash){
+  const data={}
+  for(const [name,markets] of Object.entries(countries)){
+    data[name]={url:items[name].url,demandUrl:items[name].demandUrl,markets:{}}
+    for(const [country,years] of Object.entries(markets)){
+      const rows=Object.values(years).filter(r=>r[1]!=null&&r[2]!=null)
+      if(rows.length)data[name].markets[country]=rows
+    }
+    if(!data[name].markets.World||Object.keys(data[name].markets).length<35)throw Error('分国能源数据覆盖异常')
+  }
+  const tmp=new URL(target('fossils').href+'.'+process.pid+'.tmp')
+  await writeFile(tmp,JSON.stringify({data,hash}))
+  await rename(tmp,target('fossils'))
+}
+export function mergeFuels(energy,fossils){
+  for(const [name,extra] of Object.entries(fossils.data)){
+    const base=energy.items[name]
+    if(!base||base.unit!=='TWh')throw Error('能源表单位不符')
+    for(const [country,rows] of Object.entries(extra.markets)){
+      const market=base.markets[country]
+      if(!market)continue
+      const years=new Map(market.rows.map(r=>[r[0],r]))
+      const latestPair=market.rows.filter(r=>r[1]!=null&&r[2]!=null).at(-1)?.[0]||0
+      if(rows.at(-1)[0]<latestPair)continue
+      for(const r of rows){
+        if(!years.has(r[0]))energy.count++
+        years.set(r[0],r)
+      }
+      market.grapherYears=rows.map(r=>r[0])
+      market.rows=[...years.values()].sort((a,b)=>a[0]-b[0])
+    }
+    base.productionURL=extra.url
+    base.consumptionURL=extra.demandUrl
+    base.fossilHash=fossils.hash
+  }
+  return energy
+}
+export async function worldEnergy(){
+  const energy=JSON.parse(await readFile(target('energy')))
+  let extra
+  try{extra=JSON.parse(await readFile(target('fossils')))}catch(e){if(e.code!=='ENOENT')throw e}
+  return extra?mergeFuels(energy,extra):energy
+}
