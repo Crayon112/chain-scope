@@ -115,3 +115,40 @@
  .hub-table th:first-child{background:#f9fbfe;z-index:2}
  .hub-name{white-space:normal;text-align:left;min-width:74px}
 }
+.firm-buttons,.related-firms>div,.ticker,.firm-urls,.firm-docs{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.firm-buttons{margin:10px 0;gap:6px}
+.firm{color:#215cbf;font-weight:550;max-width:100%;white-space:normal;word-break:break-word;text-align:left;gap:5px}
+.firm small{color:#3c72bf;font-variant-numeric:tabular-nums;font-size:12px}
+.firm:hover{text-decoration:underline}
+.related-firms>div{justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0}
+.firm-urls,.ticker,.firm-docs{font-size:13px}
+.firm-urls a,.ticker a{white-space:nowrap}
+.firm-docs{align-items:start;flex-direction:column}
+.tickers,.firm-notice{padding:12px 15px;border-radius:9px;background:#f6f8fb}
+.tickers .ticker{font-size:14px;padding:4px 0}
+.ticker b{font-variant-numeric:tabular-nums;min-width:104px;color:#2b405d}
+.ticker+.ticker{margin-top:6px}
+.firm-notice{color:#8a5b18;background:#fff8e6}
+.co-logo{width:46px;height:46px;border-radius:11px;background:#e7efff;color:var(--blue);display:grid;place-items:center;flex:none}
+.firms{max-height:calc(100dvh - 350px);min-height:310px}
+.firms table{white-space:normal;min-width:795px}
+.firms th{position:sticky;top:0;z-index:1}
+.firms td:nth-child(1){width:27%}
+.firms td:nth-child(2){width:28%;min-width:252px}
+.firms td:nth-child(3){width:20%;min-width:180px}
+.firms td:first-child>small{display:block;font-size:12px;margin-top:4px}
+.firms td:last-child button{font-size:12px;margin:3px 7px 3px 0;padding:3px 7px;border-radius:5px;color:#38597c;background:#eef4fc;white-space:normal}
+.firms td:last-child button:hover{background:#daeaff;color:var(--blue)}
+@media(min-width:1091px) and (max-width:1250px){nav{gap:11px;margin-left:11px}nav button{font-size:13px;gap:4px}.search{width:215px}.top-tools{margin-left:5px}}
+@media(min-width:741px) and (max-width:950px){nav button svg{display:none}nav{gap:7px}}
+@media(max-width:740px){
+ nav button{font-size:12.5px}
+ .firms{max-height:none;overflow:visible;background:none;border:none}
+ .firms table,.firms tbody,.firms tr,.firms td{display:block;width:100%!important;min-width:0!important}
+ .firms thead{display:none}
+ .firms tr{background:white;margin-bottom:12px;border:1px solid var(--line);border-radius:13px;padding:10px}
+ .firms td{border:0;padding:5px 8px}
+ .firms .firm{font-size:15px}
+ .firm-buttons{gap:4px}
+}
+@media(max-width:350px){nav button{font-size:11.5px}}

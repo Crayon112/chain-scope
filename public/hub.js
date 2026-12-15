@@ -1,5 +1,5 @@
 import {chains} from './catalog.js'
-import {hierarchy,gbURL} from './mapping.js'
+import {hierarchy,gbURL,illustrations} from './mapping.js'
 export const api=path=>fetch('./api/'+path+(document.documentElement.hasAttribute('data-pages')?'.json':''),{cache:'no-store'})
 export const pages={catalog:'行业目录',flows:'投入产出',world:'全球供需',trade:'中国贸易'}
 const keys=Object.keys(pages)
@@ -13,7 +13,7 @@ const units={'(MT)':'吨','(1000 MT)':'千吨','(1000 MT CWE)':'千吨胴体重�
 const aliasHS={锂电池:'850760',电动汽车:'870380',钢轨:null,原铝:'7601',轮胎:'4011',一次性注射器:'901831',原盐:'2501',铅酸电池:'850710',变压器:'8504',冰箱:'8418',风电机组:'850231',工业电机:'8501',光伏组件:'854143',货船:'8901',废铝罐:'7602',水产饲料:null}
 export function createHub({ic,esc,external,main,readData,go,tell}){
   const s={page:'catalog',q:'',sector:'',gap:'',io:8,product:'大豆',year:'',region:'',area:'',sort:1,hs:'283691',partner:''}
-  let io,classes,sections,global,trade,version=0,exportRows=[],outName
+  let io,classes,sections,global,trade,version=0,exportRows=[],outName,globalVersion,tradeVersion
   const data=()=>readData()
   const commodityHS=name=>aliasHS[name]||Object.keys(data().trade.codes).find(k=>data().trade.codes[k]===name)
   const allProducts=()=>Object.values(data().world).flatMap(x=>x.names)
@@ -51,11 +51,12 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
         classes??=await fetchJSON('industries')
         sections??=hierarchy(classes)
       }
-      if(page==='world'){
+      if(page==='world'&&globalVersion!==data().revision){
         const sets=await Promise.all(['usda','energy'].map(async key=>[key,await fetchJSON('world-'+key)]))
         global=Object.fromEntries(sets.flatMap(([id,f])=>Object.entries(f.items).map(([name,group])=>[name,{...group,id,url:f.url,hash:f.hash}])))
+        globalVersion=data().revision
       }
-      if(page==='trade')trade=await fetchJSON('trade')
+      if(page==='trade'&&tradeVersion!==data().revision){trade=await fetchJSON('trade');tradeVersion=data().revision}
       if(current!==version||!main.querySelector('#hub-body'))return
       render()
     }catch(err){
@@ -73,26 +74,25 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
     const divisions=sections.flatMap(a=>a.children),linked=divisions.filter(d=>d.links.length).length
     const stats=Object.values(data().world)
     const controls=select('sector',[['','全部门类'],...sections.map(k=>[k.code,k.code+' '+k.name])],'门类')+
-      select('gap',[['','全部大类'],['yes','有关联图谱'],['no','待补充图谱']],'图谱')+search('q','搜索行业名称或代码')
+      select('gap',[['','全部小类'],['yes','有对应示例'],['no','未标注示例']],'小类')+search('q','搜索行业名称或代码')
     const boxes=card('行业分类',fmt(classes.filter(a=>a[0].length===4).length)+' 小类',sections.length+' 门类 · '+divisions.length+' 大类 · '+classes.filter(a=>a[0].length===3).length+' 中类',source('国民经济行业分类','GB/T 4754—2017，按第 1 号修改单修订。','国家统计局',gbURL))+
-      card('材料图谱',chains.length+' 条',linked+' 个大类有关联图谱 · '+(divisions.length-linked)+' 个待补充')+
+      card('材料图谱',chains.length+' 条',linked+' 个大类 · '+Object.keys(illustrations).length+' 个小类有示例')+
       card('跨国供需',allProducts().length+' 个品种及指标',fmt(stats.reduce((n,f)=>n+f.count,0))+' 条年度记录')+
       card('中国贸易',data().trade.available.length+' 个 HS 编码','按商品查询进口来源和出口去向')
     const result=[]
     outName='行业分类'
-    exportRows=[['门类','大类','中类','小类代码','小类','大类关联图谱','参考投入产出部门','分类来源']]
+    exportRows=[['门类','大类','中类','小类代码','小类','小类示例','大类关联图谱','参考投入产出部门','分类来源']]
     const matches=n=>match(n.code+' '+n.name,s.q)
     for(const a of sections){
       if(s.sector&&a.code!==s.sector)continue
       const rows=[]
       for(const d of a.children){
-        if(s.gap&&Boolean(d.links.length)!==(s.gap==='yes'))continue
         const all=matches(a)||matches(d)
         const sub=d.children.map(g=>{
-          const leaves=g.children.filter(c=>all||matches(g)||matches(c))
-          for(const c of leaves)exportRows.push([a.code+a.name,d.code+d.name,g.code+g.name,c.code,c.name,d.links.join('、'),io.labels[d.io]||'',gbURL])
+          const leaves=g.children.filter(c=>(!s.gap||Boolean(illustrations[c.code])===(s.gap==='yes'))&&(all||matches(g)||matches(c)))
+          for(const c of leaves)exportRows.push([a.code+a.name,d.code+d.name,g.code+g.name,c.code,c.name,illustrations[c.code]||'',d.links.join('、'),io.labels[d.io]||'',gbURL])
           if(!leaves.length)return ''
-          return `<div class="gb-group"><b>${g.code}　${esc(g.name)}</b><div>${leaves.map(c=>`<span ${source(c.code+' '+c.name,a.name+' › '+d.name+' › '+g.name,'国家统计局 · 分类注释',gbURL)}><em>${c.code}</em>${esc(c.name)}</span>`).join('')}</div></div>`
+          return `<div class="gb-group"><b>${g.code}　${esc(g.name)}</b><div>${leaves.map(c=>`<span ${source(c.code+' '+c.name,a.name+' › '+d.name+' › '+g.name,'国家统计局 · 分类注释',gbURL)}><em>${c.code}</em>${esc(c.name)} ${illustrations[c.code]?chainBtn(illustrations[c.code]):''}</span>`).join('')}</div></div>`
         }).join('')
         if(!sub)continue
         rows.push(`<article class="division"><details ${s.q?'open':''}><summary>${ic('ChevronRight',15)}<em>${d.code}</em> ${esc(d.name)} <small>${d.children.length} 中类</small></summary>${sub}</details><div class="hub-tags">${d.links.map(n=>chainBtn(n)).join('')||'<small>图谱待补充</small>'}${d.io===-1?'<small>无对应国内部门</small>':menu('flows',d.io,'参考 · '+io.short[d.io])}</div></article>`)
@@ -137,11 +137,11 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
     const evidence=(name,y)=>source(name+' · '+s.product+' · '+y,unit+' · '+group.description+'。'+note,publisher,group.url)
     const cell=(v,index,max)=>`<td class="num"><div class="hub-meter" style="--pct:${!max||v==null?0:Math.max(0,v/max*100)}%;--color:${index===1?'#e2edff':'#def5f0'}">${fmt(v)}</div></td>`
     const comparable=ag&&!group.use
-    const diff=r=>r[1]!=null&&r[2]!=null?Math.round((r[1]-r[2])*1e5)/1e5:null
+    const diff=r=>r[1]!=null&&r[2]!=null&&r[2]>=0?Math.round((r[1]-r[2])*1e5)/1e5:null
     const rel=r=>comparable?`<td class="num">${fmt(diff(r))}</td>`:''
     const cols=[...fields,...(comparable?['产消差']:[])]
     const maximum=markets=>Math.max(0,...markets.flatMap(row=>row.slice(1,3)))
-    const numeric=(r,max)=>cell(r[1],1,max)+cell(r[2],2,max)+(ag?`<td>${fmt(r[3])}</td><td>${fmt(r[4])}</td>`:'')+rel(r)
+    const numeric=(r,max)=>cell(r[1],1,max)+(r[2]<0?'<td title="来源为负值，暂不用于比较">原表负值 '+fmt(r[2])+'</td>':cell(r[2],2,max))+(ag?`<td>${fmt(r[3])}</td><td>${fmt(r[4])}</td>`:'')+rel(r)
     const max=maximum(rows.map(m=>m.row))
     const head=['市场',...cols]
     const body=rows.map(m=>`<tr ${evidence(m.name,s.year)} class="${s.area===m.code?'is-area':''}"><td><button class="hub-name" data-area="${esc(m.code)}">${esc(m.name)}${ic('ChartSpline',15)}</button>${m.aggregate?' <small>汇总</small>':''}</td>${numeric(m.row,max)}</tr>`).join('')

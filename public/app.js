@@ -1,5 +1,6 @@
 import icons from './icons.js'
 import {createHub,pages,api} from './hub.js'
+import {firms} from './firms.js'
 import {materials,industries,chains} from './catalog.js'
 import {refs,observations,status,isEstimate,firmRefs,cases} from './sources.js'
 
@@ -27,7 +28,8 @@ function sample(name){
 const $main=$('main'),modal=$('dialog')
 let data,stats={},chain=chains[0],selected=chain.focus,active=0,view='graph',zoom=1,full=false,expanded=new Set([0])
 let restricted=false,showCompanies=true,boardFilter='',boardText='',boardSector='',sortDir=1,sortKey='',drag,hoverTimer
-const sections=[['Workflow','产业图谱'],['ChartNoAxesCombined','供需看板'],['Database','数据来源'],['Globe','行业全景']]
+const sections=[['Workflow','产业图谱'],['ChartNoAxesCombined','供需看板'],['Database','数据来源'],['Globe','行业全景'],['Building2','企业档案']]
+const directory=firms({main:$main,esc,ic,external,openDialog,tell})
 const hub=createHub({ic,esc,external,main:$main,readData:()=>data,go:(page,value)=>navigate(3,page,value),tell})
 const allNames=[...new Set(chains.flatMap(c=>c.nodes))]
 const companies=nodes=>new Set(nodes.flatMap(n=>materials[n].companies))
@@ -68,12 +70,13 @@ function navigate(index,page,value){
   if(active!==3&&location.hash)history.replaceState(null,'',location.pathname+location.search)
   document.body.classList.remove('menu-open','fullscreen')
   document.title='链观 · '+(active?sections[index][1]:chain.name+'产业链')
-  $('#sections').innerHTML=[0,1,3,2].map(i=>`<button data-tab="${i}" class="${active===i?'active':''}">${ic(sections[i][0])}${sections[i][1]}</button>`).join('')
+  $('#sections').innerHTML=[0,1,3,4,2].map(i=>`<button data-tab="${i}" class="${active===i?'active':''}">${ic(sections[i][0])}${sections[i][1]}</button>`).join('')
   sidebar();hideTip();closeDialog()
   if(index===0)renderMap()
   if(index===1)renderBoard()
   if(index===2)renderSources()
   if(index===3)void hub.mount(page,value)
+  if(index===4)void directory.render()
   window.scrollTo(0,0)
 }
 function switchChain(name,material){
@@ -249,7 +252,7 @@ function figures(name){
 }
 function listMarkup(){
   return `<section class="table-panel"><table><thead><tr><th>材料 / 产品</th><th>环节</th>${showCompanies?'<th>相关企业</th>':''}<th>区域与时期</th><th>供应 / 产量</th><th>需求 / 消费</th><th>供需关系</th></tr></thead>
-   <tbody>${chain.groups.flatMap((g,i)=>g.filter(n=>visible().includes(n)).map(n=>`<tr data-row="${n}" class="${selected===n?'pick':''}"><td>${basic(n)}</td><td>${chain.stages[i]}</td>${showCompanies?`<td class="co-cell">${materials[n].companies.join('、')}</td>`:''}${figures(n)}</tr>`)).join('')}</tbody></table></section>`
+   <tbody>${chain.groups.flatMap((g,i)=>g.filter(n=>visible().includes(n)).map(n=>`<tr data-row="${n}" class="${selected===n?'pick':''}"><td>${basic(n)}</td><td>${chain.stages[i]}</td>${showCompanies?`<td class="co-cell">${materials[n].companies.map(n=>directory.btn(n)).join(' ')}</td>`:''}${figures(n)}</tr>`)).join('')}</tbody></table></section>`
 }
 function routeMarkup(n,c=chain){
   const pills=items=>items.map(v=>`<button data-chain="${c.name}" data-select="${v}">${v} ${ic('ChevronRight',14)}</button>`).join('')||'<span class="muted">本图未再展开</span>'
@@ -267,7 +270,7 @@ function firmLink(name){
 function tooltip(name){
   const item=stats[name],row=item?.rows.at(-1),c=chain.nodes.includes(name)?chain:chains.find(c=>c.nodes.includes(name))
   return `<div class="tip-head"><b>${name}</b>${badge(status(item))}</div>
-   <p>相关企业 · ${materials[name].companies.join('、')}</p>
+   <div class="firm-buttons">${materials[name].companies.map(n=>directory.btn(n)).join('')}</div>
    ${item?`<div class="tip-data"><span>${item.area} · ${timeLabel(item)}</span>
     <div>${item.id==='usda'||row[2]===null?'产量':'供应'} <strong>${number(row[1])} ${item.unit}</strong>　${item.id==='usda'?'消费':'需求'} <strong>${row[2]!=null?number(row[2])+' '+item.unit:'暂无'}</strong></div></div>
     <p>${esc(item.note)}</p><div class="tip-src">数据来源　${external(item.title,item.url)}</div>`:
@@ -343,7 +346,7 @@ function detail(name){
       <div class="hub-tags">${hub.links(name)}</div>
     ${item?`<p>${esc(item.note)}${item.failure?' 最近检查失败，显示上次有效结果。':''}</p>${external(item.title,item.url)}
       <div class="origin-note">${item.id?'自动检查 · '+fmtTime(data.feeds[item.id].success,true)+' 核验成功':'人工整理 · 固定统计期'}</div>${chart(item)}`:''}
-    <h3>相关企业</h3><div class="tags">${materials[name].companies.map(co=>`<button data-company="${co}">${co} ${ic('Search',14)}</button>`).join('')}</div>
+    <h3>相关企业与机构</h3><div class="related-firms">${materials[name].companies.map(n=>`<div>${directory.btn(n)}${directory.resources(n)}</div>`).join('')}</div>
     ${firmRefs[name]?'<p>'+firmLink(name)+'</p>':''}
     <h3>${c.name} · 供应关系</h3>${routeMarkup(name,c)}
       ${relevant.flatMap(x=>connected(name,x)).filter(l=>cases[l.ref]).map(l=>'<p>'+cases[l.ref]+' '+external(...refs[l.ref])+'</p>').join('')}
@@ -409,12 +412,16 @@ function matches(q){
   for(const c of chains){
     if(!query||[c.name,c.industry].some(s=>s.includes(query)))rows.push([c,null,c.industry])
     if(query)for(const name of c.nodes){
-      const co=materials[name].companies.filter(s=>s.toLowerCase().includes(query))
+      const co=materials[name].companies.filter(s=>directory.find(s,query))
       if(co.length||name.toLowerCase().includes(query))rows.push([c,name,co.join('、')])
     }
   }
   $('#matches').innerHTML=`<div class="search-hint">${query?'搜索结果 · '+rows.length:'浏览所有产业链'}</div>`+rows.map(([c,n,company])=>`<button data-chain="${c.name}" data-select="${n||''}">
    ${n?sample(n):ic(industries[c.index].icon,22)}<b>${n||c.name}</b><span>${[company,n?c.name:''].filter(Boolean).join(' · ')}</span>${ic('ArrowRight',16)}</button>`).join('')
+  if(query){
+    const names=[...companies(allNames)].filter(n=>directory.find(n,query))
+    $('#matches').insertAdjacentHTML('beforeend',names.map(n=>directory.btn(n)).join(''))
+  }
   if(query)$('#matches').insertAdjacentHTML('beforeend',hub.menu('catalog',q,'在行业目录中检索 “'+q+'”')+
     hub.allProducts().filter(n=>n.includes(query)).map(n=>hub.menu('world',n,'全球供需 · '+n)).join('')+
     Object.entries(data.trade.codes).filter(([hs,n])=>n.includes(query)||hs.includes(query)).map(([hs,n])=>hub.menu('trade',hs,'中国贸易 · '+n+' · '+hs)).join(''))
@@ -556,8 +563,8 @@ async function poll(){
       if(active===3){if(!data.running)void hub.mount()}
       else if(active===2)renderSources()
       else if(active===1)updateBoard()
-      else if(view==='list')renderMap()
-      else summary()
+      else if(active===0&&view==='list')renderMap()
+      else if(active===0)summary()
       if(was&&!data.running)tell('检查完成，详情见数据来源页')
     }
     else if($('#health strong').textContent==='与本地服务断开')health()
@@ -567,9 +574,11 @@ async function poll(){
 $$('[data-icon]').forEach(el=>el.innerHTML=ic(el.dataset.icon,el.dataset.icon==='Search'?17:19))
 function openLocation(){
   const page=location.hash.slice(1)
-  if(Object.hasOwn(pages,page))navigate(3,page)
+  if(page==='companies')navigate(4)
+  else if(Object.hasOwn(pages,page))navigate(3,page)
   else navigate(0)
 }
 window.addEventListener('hashchange',openLocation)
+void directory.get().catch(()=>tell('企业档案未加载，可通过企业档案页重试'))
 try{await read();openLocation();poll()}catch(err){$main.textContent='读取失败，请刷新后重试。';console.error(err)}
 

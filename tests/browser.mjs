@@ -8,7 +8,7 @@ const browser=await chromium.launch({channel:'chrome',headless:true})
 const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true})
 const errors=[]
 page.on('pageerror',e=>errors.push(e.message))
-page.setDefaultTimeout(4500)
+page.setDefaultTimeout(base.startsWith('https:')?45000:4500)
 const capture=key=>page.screenshot({path:'.cache/'+key+'.png'})
 const click=sel=>page.locator(sel).first().click()
 const act=name=>click('[data-act="'+name+'"]')

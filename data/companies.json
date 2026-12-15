@@ -1,0 +1,4838 @@
+{
+  "天齐锂业": {
+    "issuer": "天齐锂业",
+    "stocks": [
+      "SZ:002466",
+      "HK:09696"
+    ],
+    "cninfo": "9900014189",
+    "full": "天齐锂业股份有限公司",
+    "web": "https://www.tianqilithium.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811002_1.pdf",
+    "reportTitle": "天齐锂业:2025年年度报告"
+  },
+  "赣锋锂业": {
+    "issuer": "赣锋锂业",
+    "stocks": [
+      "SZ:002460",
+      "HK:01772"
+    ],
+    "cninfo": "9900013787",
+    "full": "江西赣锋锂业集团股份有限公司",
+    "web": "https://www.ganfenglithium.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820873426_1.pdf",
+    "reportTitle": "赣锋锂业:2025年年度报告"
+  },
+  "华友钴业": {
+    "issuer": "华友钴业",
+    "stocks": [
+      "SH:603799"
+    ],
+    "cninfo": "9900023781",
+    "full": "浙江华友钴业股份有限公司",
+    "web": "https://www.huayou.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604071821048078_1.pdf",
+    "reportTitle": "华友钴业:华友钴业2025年年度报告"
+  },
+  "洛阳钼业": {
+    "issuer": "洛阳钼业",
+    "stocks": [
+      "SH:603993",
+      "HK:03993"
+    ],
+    "cninfo": "gshk0003993",
+    "full": "洛阳栾川钼业集团股份有限公司",
+    "web": "https://www.cmoc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604011820957439_1.pdf",
+    "reportTitle": "洛阳钼业:洛阳钼业2025年年度报告(更新版)"
+  },
+  "中国石墨": {
+    "issuer": "中国石墨",
+    "stocks": [
+      "HK:02237"
+    ],
+    "cninfo": "9900056255",
+    "hkId": 1000158796,
+    "full": "中国石墨集团有限公司",
+    "web": "https://www.chinagraphite.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0413/2026041300641.pdf",
+    "year": 2025,
+    "reportTitle": "2025 ANNUAL REPORT"
+  },
+  "贝特瑞": {
+    "issuer": "贝特瑞",
+    "stocks": [
+      "BJ:920185"
+    ],
+    "cninfo": "gfbj0835185",
+    "full": "贝特瑞新材料集团股份有限公司",
+    "web": "https://www.btrchina.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821571508_1.pdf",
+    "reportTitle": "贝特瑞:2025年年度报告"
+  },
+  "盐湖股份": {
+    "issuer": "盐湖股份",
+    "stocks": [
+      "SZ:000792"
+    ],
+    "cninfo": "gssz0000792",
+    "full": "青海盐湖工业股份有限公司",
+    "web": "https://www.qhyhgf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820875157_1.pdf",
+    "reportTitle": "盐湖股份:2025年年度报告"
+  },
+  "格林美": {
+    "issuer": "格林美",
+    "stocks": [
+      "SZ:002340"
+    ],
+    "cninfo": "9900010252",
+    "full": "格林美股份有限公司",
+    "web": "https://www.gem.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821394831_1.pdf",
+    "reportTitle": "格林美:2025年年度报告"
+  },
+  "中伟股份": {
+    "issuer": "中伟新材",
+    "stocks": [
+      "SZ:300919",
+      "HK:02579"
+    ],
+    "cninfo": "nssc1000144",
+    "note": "图中使用历史名称，业务范围可能已有变更",
+    "full": "中伟新材料股份有限公司",
+    "web": "https://www.cngrgf.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820866765_1.pdf",
+    "reportTitle": "中伟新材:2025年年度报告"
+  },
+  "寒锐钴业": {
+    "issuer": "寒锐钴业",
+    "stocks": [
+      "SZ:300618"
+    ],
+    "cninfo": "9900030835",
+    "full": "南京寒锐钴业股份有限公司",
+    "web": "https://www.hrcobalt.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604151821244371_1.pdf",
+    "reportTitle": "寒锐钴业:2025年年度报告"
+  },
+  "湖南裕能": {
+    "issuer": "湖南裕能",
+    "stocks": [
+      "SZ:301358"
+    ],
+    "cninfo": "9900048816",
+    "full": "湖南裕能新能源电池材料股份有限公司",
+    "web": "https://www.hunanyuneng.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821464973_1.pdf",
+    "reportTitle": "湖南裕能:2025年年度报告"
+  },
+  "德方纳米": {
+    "issuer": "德方纳米",
+    "stocks": [
+      "SZ:300769"
+    ],
+    "cninfo": "9900033756",
+    "full": "深圳市德方纳米科技股份有限公司",
+    "web": "https://www.dynanonic.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821711294_1.pdf",
+    "reportTitle": "德方纳米:2025年年度报告"
+  },
+  "万润新能": {
+    "issuer": "万润新能",
+    "stocks": [
+      "SH:688275"
+    ],
+    "cninfo": "9900052406",
+    "full": "湖北万润新能源科技股份有限公司",
+    "web": "https://www.hbwanrun.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821550349_1.pdf",
+    "reportTitle": "万润新能:2025年年度报告"
+  },
+  "容百科技": {
+    "issuer": "容百科技",
+    "stocks": [
+      "SH:688005"
+    ],
+    "cninfo": "9900038937",
+    "full": "宁波容百新能源科技股份有限公司",
+    "web": "https://www.ronbaymat.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821124156_1.pdf",
+    "reportTitle": "容百科技:2025年年度报告"
+  },
+  "当升科技": {
+    "issuer": "当升科技",
+    "stocks": [
+      "SZ:300073"
+    ],
+    "cninfo": "9900011167",
+    "full": "北京当升材料科技股份有限公司",
+    "web": "https://www.easpring.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820870837_1.pdf",
+    "reportTitle": "当升科技:2025年年度报告"
+  },
+  "厦钨新能": {
+    "issuer": "厦钨新能",
+    "stocks": [
+      "SH:688778"
+    ],
+    "cninfo": "9900046057",
+    "full": "厦门厦钨新能源材料股份有限公司",
+    "web": "https://www.xtc-xny.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821450145_1.pdf",
+    "reportTitle": "厦钨新能:厦门厦钨新能源材料股份有限公司2025年年度报告"
+  },
+  "璞泰来": {
+    "issuer": "璞泰来",
+    "stocks": [
+      "SH:603659"
+    ],
+    "cninfo": "9900033054",
+    "full": "上海璞泰来新能源科技集团股份有限公司",
+    "web": "https://www.putailai.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603051820313504_1.pdf",
+    "reportTitle": "璞泰来:上海璞泰来新能源科技集团股份有限公司2025年年度报告"
+  },
+  "杉杉股份": {
+    "issuer": "杉杉股份",
+    "stocks": [
+      "SH:600884"
+    ],
+    "cninfo": "gssh0600884",
+    "full": "宁波杉杉股份有限公司",
+    "web": "https://www.ssgf.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821766108_1.pdf",
+    "reportTitle": "杉杉股份:杉杉股份2025年年度报告"
+  },
+  "宁德时代": {
+    "issuer": "宁德时代",
+    "stocks": [
+      "SZ:300750",
+      "HK:03750"
+    ],
+    "cninfo": "GD165627",
+    "full": "宁德时代新能源科技股份有限公司",
+    "web": "https://www.catl.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603091820421719_1.pdf",
+    "reportTitle": "宁德时代:2025年年度报告"
+  },
+  "比亚迪": {
+    "issuer": "比亚迪",
+    "stocks": [
+      "SZ:002594",
+      "HK:01211"
+    ],
+    "cninfo": "gshk0001211",
+    "full": "比亚迪股份有限公司",
+    "web": "https://www.bydglobal.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820812475_1.pdf",
+    "reportTitle": "比亚迪:2025年年度报告"
+  },
+  "中创新航": {
+    "issuer": "中创新航",
+    "stocks": [
+      "HK:03931"
+    ],
+    "cninfo": "9900056833",
+    "hkId": 1000167851,
+    "full": "中创新航科技集团股份有限公司",
+    "web": "https://www.calb-tech.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042900020_c.pdf",
+    "reportTitle": "2025年年度報告"
+  },
+  "亿纬锂能": {
+    "issuer": "亿纬锂能",
+    "stocks": [
+      "SZ:300014"
+    ],
+    "cninfo": "9900008311",
+    "full": "惠州亿纬锂能股份有限公司",
+    "web": "https://www.evebattery.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820812500_1.pdf",
+    "reportTitle": "亿纬锂能:2025年年度报告"
+  },
+  "欣旺达": {
+    "issuer": "欣旺达",
+    "stocks": [
+      "SZ:300207"
+    ],
+    "cninfo": "9900018948",
+    "full": "欣旺达电子股份有限公司",
+    "web": "https://www.sunwoda.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821503560_1.pdf",
+    "reportTitle": "欣旺达:2025年年度报告"
+  },
+  "珠海冠宇": {
+    "issuer": "珠海冠宇",
+    "stocks": [
+      "SH:688772"
+    ],
+    "cninfo": "9900046634",
+    "full": "珠海冠宇电池股份有限公司",
+    "web": "https://www.cosmx.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820860503_1.pdf",
+    "reportTitle": "珠海冠宇:2025年年度报告"
+  },
+  "通威股份": {
+    "issuer": "通威股份",
+    "stocks": [
+      "SH:600438"
+    ],
+    "cninfo": "gssh0600438",
+    "full": "通威股份有限公司",
+    "web": "https://www.tongwei.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821754875_1.pdf",
+    "reportTitle": "通威股份:通威股份有限公司2025年年度报告"
+  },
+  "大全能源": {
+    "issuer": "大全能源",
+    "stocks": [
+      "SH:688303"
+    ],
+    "cninfo": "gfbj0837316",
+    "full": "新疆大全新能源股份有限公司",
+    "web": "https://www.xjdqsolar.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821350721_1.pdf",
+    "reportTitle": "大全能源:新疆大全新能源股份有限公司2025年年度报告"
+  },
+  "协鑫科技": {
+    "issuer": "协鑫科技",
+    "stocks": [
+      "HK:03800"
+    ],
+    "cninfo": "gshk0003800",
+    "hkId": 19503,
+    "full": "协鑫科技控股有限公司",
+    "web": "https://www.gcltech.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042903516_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "兴业银锡": {
+    "issuer": "兴业银锡",
+    "stocks": [
+      "SZ:000426"
+    ],
+    "cninfo": "gssz0000426",
+    "full": "内蒙古兴业银锡矿业股份有限公司",
+    "web": "https://www.xyyxky.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821386893_1.pdf",
+    "reportTitle": "兴业银锡:2025年年度报告"
+  },
+  "盛达资源": {
+    "issuer": "盛达资源",
+    "stocks": [
+      "SZ:000603"
+    ],
+    "cninfo": "gssz0000603",
+    "full": "盛达金属资源股份有限公司",
+    "web": "https://www.sdkygf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821703495_1.pdf",
+    "reportTitle": "盛达资源:2025年年度报告"
+  },
+  "隆基绿能": {
+    "issuer": "隆基绿能",
+    "stocks": [
+      "SH:601012"
+    ],
+    "cninfo": "9900022338",
+    "full": "隆基绿能科技股份有限公司",
+    "web": "https://www.longi.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821711124_1.pdf",
+    "reportTitle": "隆基绿能:2025年年度报告"
+  },
+  "TCL中环": {
+    "issuer": "TCL中环",
+    "stocks": [
+      "SZ:002129"
+    ],
+    "cninfo": "9900002703",
+    "full": "TCL中环新能源科技股份有限公司",
+    "web": "https://www.tzeco.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820728853_1.pdf",
+    "reportTitle": "TCL中环:2025年年度报告"
+  },
+  "聚和材料": {
+    "issuer": "聚和材料",
+    "stocks": [
+      "SH:688503"
+    ],
+    "cninfo": "9900046635",
+    "full": "常州聚和新材料股份有限公司",
+    "web": "https://www.fusion-materials.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820871894_1.pdf",
+    "reportTitle": "聚和材料:2025年年度报告"
+  },
+  "帝科股份": {
+    "issuer": "帝科股份",
+    "stocks": [
+      "SZ:300842"
+    ],
+    "cninfo": "9900038394",
+    "full": "无锡帝科电子材料股份有限公司",
+    "web": "https://www.dkem.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603191820652312_1.pdf",
+    "reportTitle": "帝科股份:2025年年度报告"
+  },
+  "爱旭股份": {
+    "issuer": "爱旭股份",
+    "stocks": [
+      "SH:600732"
+    ],
+    "cninfo": "gssh0600732",
+    "full": "上海爱旭新能源股份有限公司",
+    "web": "https://www.aikosolar.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821640327_1.pdf",
+    "reportTitle": "爱旭股份:2025年年度报告"
+  },
+  "晶科能源": {
+    "issuer": "晶科能源",
+    "stocks": [
+      "SH:688223"
+    ],
+    "cninfo": "9900017709",
+    "full": "晶科能源股份有限公司",
+    "web": "https://www.jinkosolar.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821762409_1.pdf",
+    "reportTitle": "晶科能源:晶科能源2025年年度报告"
+  },
+  "天合光能": {
+    "issuer": "天合光能",
+    "stocks": [
+      "SH:688599"
+    ],
+    "cninfo": "GD155612",
+    "full": "天合光能股份有限公司",
+    "web": "https://www.trinasolar.com/cn",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821767678_1.pdf",
+    "reportTitle": "天合光能:天合光能股份有限公司2025年年度报告"
+  },
+  "紫金矿业": {
+    "issuer": "紫金矿业",
+    "stocks": [
+      "SH:601899",
+      "HK:02899"
+    ],
+    "cninfo": "9900004143",
+    "full": "紫金矿业集团股份有限公司",
+    "web": "https://www.zjky.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603201820676006_1.pdf",
+    "reportTitle": "紫金矿业:紫金矿业集团股份有限公司2025年年度报告"
+  },
+  "江西铜业": {
+    "issuer": "江西铜业",
+    "stocks": [
+      "SH:600362",
+      "HK:00358"
+    ],
+    "cninfo": "gssh0600362",
+    "full": "江西铜业股份有限公司",
+    "web": "https://www.jxcc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820769507_1.pdf",
+    "reportTitle": "江西铜业:江西铜业股份有限公司2025年年度报告"
+  },
+  "北方稀土": {
+    "issuer": "北方稀土",
+    "stocks": [
+      "SH:600111"
+    ],
+    "cninfo": "gssh0600111",
+    "full": "中国北方稀土(集团)高科技股份有限公司",
+    "web": "https://www.reht.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821299367_1.pdf",
+    "reportTitle": "北方稀土:北方稀土2025年度报告全文"
+  },
+  "中国稀土": {
+    "issuer": "中国稀土",
+    "stocks": [
+      "SZ:000831"
+    ],
+    "cninfo": "gssz0000831",
+    "full": "中国稀土集团资源科技股份有限公司",
+    "web": "https://www.cmreltd.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821642186_1.pdf",
+    "reportTitle": "中国稀土:2025年年度报告"
+  },
+  "宝钢股份": {
+    "issuer": "宝钢股份",
+    "stocks": [
+      "SH:600019"
+    ],
+    "cninfo": "gssh0600019",
+    "full": "宝山钢铁股份有限公司",
+    "web": "https://www.baosteel.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821750657_1.pdf",
+    "reportTitle": "宝钢股份:宝钢股份2025年年度报告全文"
+  },
+  "鞍钢股份": {
+    "issuer": "鞍钢股份",
+    "stocks": [
+      "SZ:000898",
+      "HK:00347"
+    ],
+    "cninfo": "gssz0000898",
+    "full": "鞍钢股份有限公司",
+    "web": "https://www.ansteel.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820876354_1.pdf",
+    "reportTitle": "鞍钢股份:2025年年度报告"
+  },
+  "铜陵有色": {
+    "issuer": "铜陵有色",
+    "stocks": [
+      "SZ:000630"
+    ],
+    "cninfo": "gssz0000630",
+    "full": "铜陵有色金属集团股份有限公司",
+    "web": "https://www.tlys.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604191821321313_1.pdf",
+    "reportTitle": "铜陵有色:2025年年度报告"
+  },
+  "金力永磁": {
+    "issuer": "金力永磁",
+    "stocks": [
+      "SZ:300748",
+      "HK:06680"
+    ],
+    "cninfo": "gfbj0835009",
+    "full": "江西金力永磁科技股份有限公司",
+    "web": "https://www.jlmag.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603251820745357_1.pdf",
+    "reportTitle": "金力永磁:2025年年度报告"
+  },
+  "中科三环": {
+    "issuer": "中科三环",
+    "stocks": [
+      "SZ:000970"
+    ],
+    "cninfo": "gssz0000970",
+    "full": "北京中科三环高技术股份有限公司",
+    "web": "https://www.san-huan.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820806285_1.pdf",
+    "reportTitle": "中科三环:2025年年度报告"
+  },
+  "天顺风能": {
+    "issuer": "天顺风能",
+    "stocks": [
+      "SZ:002531"
+    ],
+    "cninfo": "9900016748",
+    "full": "天顺风能(苏州)股份有限公司",
+    "web": "https://www.titanwind.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820864736_1.pdf",
+    "reportTitle": "天顺风能:2025年年度报告"
+  },
+  "大金重工": {
+    "issuer": "大金重工",
+    "stocks": [
+      "SZ:002487",
+      "HK:01081"
+    ],
+    "cninfo": "9900014996",
+    "full": "大金重工股份有限公司",
+    "web": "https://www.dajin.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603051820311357_1.pdf",
+    "reportTitle": "大金重工:2025年年度报告"
+  },
+  "东方电气": {
+    "issuer": "东方电气",
+    "stocks": [
+      "SH:600875",
+      "HK:01072"
+    ],
+    "cninfo": "gssh0600875",
+    "full": "东方电气股份有限公司",
+    "web": "https://www.dec-ltd.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820923172_1.pdf",
+    "reportTitle": "东方电气:2025年年度报告"
+  },
+  "金风科技": {
+    "issuer": "金风科技",
+    "stocks": [
+      "SZ:002202",
+      "HK:02208"
+    ],
+    "cninfo": "9900003947",
+    "full": "金风科技股份有限公司",
+    "web": "https://www.goldwind.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820806828_1.pdf",
+    "reportTitle": "金风科技:2025年年度报告"
+  },
+  "明阳智能": {
+    "issuer": "明阳智能",
+    "stocks": [
+      "SH:601615"
+    ],
+    "cninfo": "9900036760",
+    "full": "明阳智慧能源集团股份公司",
+    "web": "https://www.myse.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821701898_1.pdf",
+    "reportTitle": "明阳智能:明阳智慧能源集团股份公司2025年年度报告"
+  },
+  "中国石油": {
+    "issuer": "中国石油",
+    "stocks": [
+      "SH:601857",
+      "HK:00857"
+    ],
+    "cninfo": "9900003825",
+    "full": "中国石油天然气股份有限公司",
+    "web": "https://www.petrochina.com.cn/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301797.pdf",
+    "year": 2025,
+    "reportTitle": "2025 ANNUAL REPORT"
+  },
+  "中国海油": {
+    "issuer": "中国海油",
+    "stocks": [
+      "SH:600938",
+      "HK:00883"
+    ],
+    "cninfo": "gshk0000883",
+    "full": "中国海洋石油有限公司",
+    "web": "https://www.cnoocltd.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773087_1.pdf",
+    "reportTitle": "中国海油:中国海洋石油有限公司2025年年度报告"
+  },
+  "北控水务": {
+    "issuer": "北控水务集团",
+    "stocks": [
+      "HK:00371"
+    ],
+    "cninfo": "gshk0000371",
+    "hkId": 729,
+    "full": "北控水务集团有限公司",
+    "web": "https://www.bewg.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042701801.pdf",
+    "year": 2025,
+    "reportTitle": "2025 ANNUAL REPORT"
+  },
+  "首创环保": {
+    "issuer": "首创环保",
+    "stocks": [
+      "SH:600008"
+    ],
+    "cninfo": "gssh0600008",
+    "full": "北京首创生态环保集团股份有限公司",
+    "web": "https://www.capitaleco-pro.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821124002_1.pdf",
+    "reportTitle": "首创环保:首创环保2025年年度报告"
+  },
+  "中国石化": {
+    "issuer": "中国石化",
+    "stocks": [
+      "SH:600028",
+      "HK:00386"
+    ],
+    "cninfo": "gssh0600028",
+    "full": "中国石油化工股份有限公司",
+    "web": "https://www.sinopec.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603221820687180_1.pdf",
+    "reportTitle": "中国石化:中国石化2025年度报告"
+  },
+  "国富氢能": {
+    "issuer": "国富氢能",
+    "stocks": [
+      "HK:02582"
+    ],
+    "cninfo": "9900053949",
+    "hkId": 1000233879,
+    "full": "江苏国富氢能技术装备股份有限公司",
+    "web": "https://www.guofuhee.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042703014.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "中集安瑞科": {
+    "issuer": "中集安瑞科",
+    "stocks": [
+      "HK:03899"
+    ],
+    "cninfo": "gshk0003899",
+    "hkId": 11868,
+    "full": "中集安瑞科控股有限公司",
+    "web": "https://www.enricgroup.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042202029_c.pdf",
+    "reportTitle": "2025年年報"
+  },
+  "亿华通": {
+    "issuer": "亿华通",
+    "stocks": [
+      "SH:688339",
+      "HK:02402"
+    ],
+    "cninfo": "gfbj0834613",
+    "full": "北京亿华通科技股份有限公司",
+    "web": "https://www.sinohytec.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821768402_1.pdf",
+    "reportTitle": "亿华通:亿华通2025年年度报告"
+  },
+  "国鸿氢能": {
+    "issuer": "国鸿氢能",
+    "stocks": [
+      "HK:09663"
+    ],
+    "cninfo": "9900060116",
+    "hkId": 1000208764,
+    "full": "国鸿氢能科技(嘉兴)股份有限公司",
+    "web": "https://www.sinosynergypower.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042805187.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "石英股份": {
+    "issuer": "石英股份",
+    "stocks": [
+      "SH:603688"
+    ],
+    "cninfo": "9900023189",
+    "full": "江苏太平洋石英股份有限公司",
+    "web": "https://www.quartzpacific.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820802776_1.pdf",
+    "reportTitle": "石英股份:江苏太平洋石英股份有限公司2025年年度报告"
+  },
+  "凯盛新能": {
+    "issuer": "凯盛新能",
+    "stocks": [
+      "SH:600876",
+      "HK:01108"
+    ],
+    "cninfo": "gssh0600876",
+    "full": "凯盛新能源股份有限公司",
+    "web": "https://www.zhglb.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820873229_1.pdf",
+    "reportTitle": "凯盛新能:凯盛新能2025年年度报告"
+  },
+  "合盛硅业": {
+    "issuer": "合盛硅业",
+    "stocks": [
+      "SH:603260"
+    ],
+    "cninfo": "9900031901",
+    "full": "合盛硅业股份有限公司",
+    "web": "https://www.hoshinesilicon.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821271846_1.pdf",
+    "reportTitle": "合盛硅业:合盛硅业2025年年度报告"
+  },
+  "沪硅产业": {
+    "issuer": "沪硅产业",
+    "stocks": [
+      "SH:688126"
+    ],
+    "cninfo": "9900039304",
+    "full": "上海硅产业集团股份有限公司",
+    "web": "https://www.nsig.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821273355_1.pdf",
+    "reportTitle": "沪硅产业:沪硅产业2025年年度报告"
+  },
+  "中芯国际": {
+    "issuer": "中芯国际",
+    "stocks": [
+      "SH:688981",
+      "HK:00981"
+    ],
+    "cninfo": "gshk0000981",
+    "full": "中芯国际集成电路制造有限公司",
+    "web": "https://www.smics.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820774268_1.pdf",
+    "reportTitle": "中芯国际:中芯国际2025年年度报告"
+  },
+  "锡业股份": {
+    "issuer": "锡业股份",
+    "stocks": [
+      "SZ:000960"
+    ],
+    "cninfo": "gssz0000960",
+    "full": "云南锡业股份有限公司",
+    "web": "https://www.ytl.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603291820837202_1.pdf",
+    "reportTitle": "锡业股份:2025年年度报告"
+  },
+  "华锡有色": {
+    "issuer": "华锡有色",
+    "stocks": [
+      "SH:600301"
+    ],
+    "cninfo": "gssh0600301",
+    "full": "广西华锡有色金属股份有限公司",
+    "web": "https://www.china-tin.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821396152_1.pdf",
+    "reportTitle": "华锡有色:广西华锡有色金属股份有限公司2025年年度报告"
+  },
+  "山东黄金": {
+    "issuer": "山东黄金",
+    "stocks": [
+      "SH:600547",
+      "HK:01787"
+    ],
+    "cninfo": "gssh0600547",
+    "full": "山东黄金矿业股份有限公司",
+    "web": "https://www.sdhjgf.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820772195_1.pdf",
+    "reportTitle": "山东黄金:山东黄金矿业股份有限公司2025年年度报告"
+  },
+  "诺德股份": {
+    "issuer": "诺德股份",
+    "stocks": [
+      "SH:600110"
+    ],
+    "cninfo": "gssh0600110",
+    "full": "诺德新材料股份有限公司",
+    "web": "https://www.ndgf.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821457812_1.pdf",
+    "reportTitle": "诺德股份:诺德新材料股份有限公司2025年年度报告"
+  },
+  "嘉元科技": {
+    "issuer": "嘉元科技",
+    "stocks": [
+      "SH:688388"
+    ],
+    "cninfo": "gfbj0833790",
+    "full": "广东嘉元科技股份有限公司",
+    "web": "https://www.gdjygf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821340141_1.pdf",
+    "reportTitle": "嘉元科技:广东嘉元科技股份有限公司2025年年度报告"
+  },
+  "鹏鼎控股": {
+    "issuer": "鹏鼎控股",
+    "stocks": [
+      "SZ:002938"
+    ],
+    "cninfo": "9900036236",
+    "full": "鹏鼎控股(深圳)股份有限公司",
+    "web": "https://www.avaryholding.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820875864_1.pdf",
+    "reportTitle": "鹏鼎控股:2025年年度报告"
+  },
+  "深南电路": {
+    "issuer": "深南电路",
+    "stocks": [
+      "SZ:002916"
+    ],
+    "cninfo": "9900022488",
+    "full": "深南电路股份有限公司",
+    "web": "https://www.scc.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603121820524917_1.pdf",
+    "reportTitle": "深南电路:2025年年度报告"
+  },
+  "小米": {
+    "issuer": "小米集团-W",
+    "stocks": [
+      "HK:01810"
+    ],
+    "cninfo": "9900037222",
+    "hkId": 190371,
+    "note": "按关联上市主体列示",
+    "full": "小米集团",
+    "web": "https://www.mi.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800526.pdf",
+    "year": 2025,
+    "reportTitle": "2025 ANNUAL REPORT"
+  },
+  "联想": {
+    "issuer": "联想集团",
+    "stocks": [
+      "HK:00992"
+    ],
+    "cninfo": "gshk0000992",
+    "hkId": 2325,
+    "full": "联想集团有限公司",
+    "web": "https://www.lenovo.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0626/2026062600475.pdf",
+    "year": 2026,
+    "reportTitle": "2025/26 ANNUAL REPORT"
+  },
+  "卧龙电驱": {
+    "issuer": "卧龙电驱",
+    "stocks": [
+      "SH:600580"
+    ],
+    "cninfo": "gssh0600580",
+    "full": "卧龙电气驱动集团股份有限公司",
+    "web": "https://www.wolong.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603201820672693_1.pdf",
+    "reportTitle": "卧龙电驱:卧龙电驱2025年年度报告"
+  },
+  "精进电动": {
+    "issuer": "精进电动",
+    "stocks": [
+      "SH:688280"
+    ],
+    "cninfo": "nssc1000348",
+    "full": "精进电动科技股份有限公司",
+    "web": "https://www.jjeglobal.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569431_1.pdf",
+    "reportTitle": "精进电动:精进电动科技股份有限公司2025年年度报告"
+  },
+  "吉利汽车": {
+    "issuer": "吉利汽车",
+    "stocks": [
+      "HK:00175"
+    ],
+    "cninfo": "gshk0000175",
+    "hkId": 312,
+    "full": "吉利汽车控股有限公司",
+    "web": "https://www.geelyauto.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700756.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "中国铝业": {
+    "issuer": "中国铝业",
+    "stocks": [
+      "SH:601600",
+      "HK:02600"
+    ],
+    "cninfo": "9900002901",
+    "full": "中国铝业股份有限公司",
+    "web": "https://www.chalco.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820805979_1.pdf",
+    "reportTitle": "中国铝业:中国铝业2025年年度报告(全文)"
+  },
+  "中国宏桥": {
+    "issuer": "中国宏桥",
+    "stocks": [
+      "HK:01378"
+    ],
+    "cninfo": "9900018950",
+    "hkId": 58953,
+    "full": "中国宏桥集团有限公司",
+    "web": "https://www.hongqiaochina.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400889_c.pdf",
+    "reportTitle": "2025年年報"
+  },
+  "首钢股份": {
+    "issuer": "首钢股份",
+    "stocks": [
+      "SZ:000959"
+    ],
+    "cninfo": "gssz0000959",
+    "full": "北京首钢股份有限公司",
+    "web": "https://www.sggf.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821303204_1.pdf",
+    "reportTitle": "首钢股份:2025年年度报告"
+  },
+  "南山铝业": {
+    "issuer": "南山铝业",
+    "stocks": [
+      "SH:600219"
+    ],
+    "cninfo": "gssh0600219",
+    "full": "山东南山铝业股份有限公司",
+    "web": "https://www.600219.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820768986_1.pdf",
+    "reportTitle": "南山铝业:山东南山铝业股份有限公司2025年度报告"
+  },
+  "明泰铝业": {
+    "issuer": "明泰铝业",
+    "stocks": [
+      "SH:601677"
+    ],
+    "cninfo": "9900021432",
+    "full": "河南明泰铝业股份有限公司",
+    "web": "https://www.hngymt.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821345645_1.pdf",
+    "reportTitle": "明泰铝业:明泰铝业2025年度报告"
+  },
+  "上汽集团": {
+    "issuer": "上汽集团",
+    "stocks": [
+      "SH:600104"
+    ],
+    "cninfo": "gssh0600104",
+    "full": "上海汽车集团股份有限公司",
+    "web": "https://www.saicmotor.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604011820954382_1.pdf",
+    "reportTitle": "上汽集团:上汽集团2025年年度报告"
+  },
+  "拓普集团": {
+    "issuer": "拓普集团",
+    "stocks": [
+      "SH:601689"
+    ],
+    "cninfo": "9900023677",
+    "full": "宁波拓普集团股份有限公司",
+    "web": "https://www.tuopu.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603231820705870_1.pdf",
+    "reportTitle": "拓普集团:拓普集团2025年年度报告"
+  },
+  "旭升集团": {
+    "issuer": "旭升集团",
+    "stocks": [
+      "SH:603305"
+    ],
+    "cninfo": "9900032571",
+    "full": "宁波旭升集团股份有限公司",
+    "web": "https://www.nbxus.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821450246_1.pdf",
+    "reportTitle": "旭升集团:宁波旭升集团股份有限公司2025年年度报告"
+  },
+  "中金岭南": {
+    "issuer": "中金岭南",
+    "stocks": [
+      "SZ:000060"
+    ],
+    "cninfo": "gssz0000060",
+    "full": "深圳市中金岭南有色金属股份有限公司",
+    "web": "https://www.nonfemet.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821393850_1.pdf",
+    "reportTitle": "中金岭南:2025年年度报告"
+  },
+  "豫光金铅": {
+    "issuer": "豫光金铅",
+    "stocks": [
+      "SH:600531"
+    ],
+    "cninfo": "gssh0600531",
+    "full": "河南豫光金铅股份有限公司",
+    "web": "https://www.yggf.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821674573_1.pdf",
+    "reportTitle": "豫光金铅:河南豫光金铅股份有限公司2025年年度报告(更正后)"
+  },
+  "驰宏锌锗": {
+    "issuer": "驰宏锌锗",
+    "stocks": [
+      "SH:600497"
+    ],
+    "cninfo": "gssh0600497",
+    "full": "云南驰宏锌锗股份有限公司",
+    "web": "https://chxz.chinalco.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820770803_1.pdf",
+    "reportTitle": "驰宏锌锗:云南驰宏锌锗股份有限公司2025年年度报告"
+  },
+  "天能股份": {
+    "issuer": "天能股份",
+    "stocks": [
+      "SH:688819"
+    ],
+    "cninfo": "9900041888",
+    "full": "天能电池集团股份有限公司",
+    "web": "https://www.cn-tn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820804544_1.pdf",
+    "reportTitle": "天能股份:天能电池集团股份有限公司2025年年度报告"
+  },
+  "超威集团": {
+    "issuer": "超威动力",
+    "stocks": [
+      "HK:00951"
+    ],
+    "cninfo": "9900013648",
+    "hkId": 49562,
+    "note": "关联上市公司，集团与上市主体有区别",
+    "full": "超威动力控股有限公司",
+    "web": "https://www.chaowei.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403282.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "骆驼股份": {
+    "issuer": "骆驼股份",
+    "stocks": [
+      "SH:601311"
+    ],
+    "cninfo": "9900019962",
+    "full": "骆驼集团股份有限公司",
+    "web": "https://www.chinacamel.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821383757_1.pdf",
+    "reportTitle": "骆驼股份:骆驼股份2025年年度报告"
+  },
+  "海亮股份": {
+    "issuer": "海亮股份",
+    "stocks": [
+      "SZ:002203"
+    ],
+    "cninfo": "9900003945",
+    "full": "浙江海亮股份有限公司",
+    "web": "https://www.hailiangstock.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821711436_1.pdf",
+    "reportTitle": "海亮股份:2025年年度报告"
+  },
+  "金田股份": {
+    "issuer": "金田股份",
+    "stocks": [
+      "SH:601609"
+    ],
+    "cninfo": "9900023721",
+    "full": "宁波金田铜业(集团)股份有限公司",
+    "web": "https://www.jtgroup.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821494132_1.pdf",
+    "reportTitle": "金田股份:金田股份2025年年度报告"
+  },
+  "远东股份": {
+    "issuer": "远东股份",
+    "stocks": [
+      "SH:600869"
+    ],
+    "cninfo": "gssh0600869",
+    "full": "远东智慧能源股份有限公司",
+    "web": "https://www.600869.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821388749_1.pdf",
+    "reportTitle": "远东股份:2025年年度报告"
+  },
+  "亨通光电": {
+    "issuer": "亨通光电",
+    "stocks": [
+      "SH:600487"
+    ],
+    "cninfo": "gssh0600487",
+    "full": "江苏亨通光电股份有限公司",
+    "web": "https://www.htgd.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821569528_1.pdf",
+    "reportTitle": "亨通光电:亨通光电2025年年度报告"
+  },
+  "兴发铝业": {
+    "issuer": "兴发铝业",
+    "stocks": [
+      "HK:00098"
+    ],
+    "cninfo": "9900006167",
+    "hkId": 22029,
+    "full": "兴发铝业控股有限公司",
+    "web": "https://www.xingfa.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043003559_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "厦门钨业": {
+    "issuer": "厦门钨业",
+    "stocks": [
+      "SH:600549"
+    ],
+    "cninfo": "gssh0600549",
+    "full": "厦门钨业股份有限公司",
+    "web": "https://www.cxtc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821508158_1.pdf",
+    "reportTitle": "厦门钨业:厦门钨业2025年年度报告"
+  },
+  "中钨高新": {
+    "issuer": "中钨高新",
+    "stocks": [
+      "SZ:000657"
+    ],
+    "cninfo": "gssz0000657",
+    "full": "中钨高新材料股份有限公司",
+    "web": "https://www.minmetalstungsten.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821588866_1.pdf",
+    "reportTitle": "中钨高新:2025年年度报告"
+  },
+  "章源钨业": {
+    "issuer": "章源钨业",
+    "stocks": [
+      "SZ:002378"
+    ],
+    "cninfo": "9900011447",
+    "full": "崇义章源钨业股份有限公司",
+    "web": "https://www.zy-tungsten.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821334641_1.pdf",
+    "reportTitle": "章源钨业:2025年年度报告"
+  },
+  "欧科亿": {
+    "issuer": "欧科亿",
+    "stocks": [
+      "SH:688308"
+    ],
+    "cninfo": "9900041574",
+    "full": "株洲欧科亿数控精密刀具股份有限公司",
+    "web": "https://www.oke-carbide.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821501911_1.pdf",
+    "reportTitle": "欧科亿:欧科亿2025年年度报告"
+  },
+  "中国神华": {
+    "issuer": "中国神华",
+    "stocks": [
+      "SH:601088",
+      "HK:01088"
+    ],
+    "cninfo": "9900003701",
+    "full": "中国神华能源股份有限公司",
+    "web": "https://www.csec.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820880234_1.pdf",
+    "reportTitle": "中国神华:中国神华2025年度报告"
+  },
+  "中煤能源": {
+    "issuer": "中煤能源",
+    "stocks": [
+      "SH:601898",
+      "HK:01898"
+    ],
+    "cninfo": "9900004221",
+    "full": "中国中煤能源股份有限公司",
+    "web": "https://www.chinacoalenergy.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811305_1.pdf",
+    "reportTitle": "中煤能源:中国中煤能源股份有限公司2025年年度报告"
+  },
+  "南方锰业": {
+    "issuer": "南方锰业",
+    "stocks": [
+      "HK:01091"
+    ],
+    "cninfo": "9900016269",
+    "hkId": 55320,
+    "full": "南方锰业投资有限公司",
+    "web": "https://www.southmn.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0415/2026041500949.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "河钢股份": {
+    "issuer": "河钢股份",
+    "stocks": [
+      "SZ:000709"
+    ],
+    "cninfo": "gssz0000709",
+    "full": "河钢股份有限公司",
+    "web": "https://www.hebgtgf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821688366_1.pdf",
+    "reportTitle": "河钢股份:2025年年度报告"
+  },
+  "美锦能源": {
+    "issuer": "美锦能源",
+    "stocks": [
+      "SZ:000723"
+    ],
+    "cninfo": "gssz0000723",
+    "full": "山西美锦能源股份有限公司",
+    "web": "https://www.mjenergy.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821566703_1.pdf",
+    "reportTitle": "美锦能源:2025年年度报告"
+  },
+  "陕西黑猫": {
+    "issuer": "陕西黑猫",
+    "stocks": [
+      "SH:601015"
+    ],
+    "cninfo": "9900022940",
+    "full": "陕西黑猫焦化股份有限公司",
+    "web": "https://www.heimaocoking.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821550177_1.pdf",
+    "reportTitle": "陕西黑猫:2025年年度报告"
+  },
+  "鄂尔多斯": {
+    "issuer": "鄂尔多斯",
+    "stocks": [
+      "SH:600295"
+    ],
+    "cninfo": "gssh0600295",
+    "full": "内蒙古鄂尔多斯资源股份有限公司",
+    "web": "https://www.chinaerdos.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604141821185331_1.pdf",
+    "reportTitle": "鄂尔多斯:内蒙古鄂尔多斯资源股份有限公司2025年年度报告"
+  },
+  "新钢股份": {
+    "issuer": "新钢股份",
+    "stocks": [
+      "SH:600782"
+    ],
+    "cninfo": "gssh0600782",
+    "full": "新余钢铁股份有限公司",
+    "web": "https://www.xinsteel.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821342327_1.pdf",
+    "reportTitle": "新钢股份:新钢股份2025年年度报告全文"
+  },
+  "华菱钢铁": {
+    "issuer": "华菱钢铁",
+    "stocks": [
+      "SZ:000932"
+    ],
+    "cninfo": "gssz0000932",
+    "full": "湖南华菱钢铁股份有限公司",
+    "web": "https://www.valin.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820875844_1.pdf",
+    "reportTitle": "华菱钢铁:2025年年度报告"
+  },
+  "海螺水泥": {
+    "issuer": "海螺水泥",
+    "stocks": [
+      "SH:600585",
+      "HK:00914"
+    ],
+    "cninfo": "gssh0600585",
+    "full": "安徽海螺水泥股份有限公司",
+    "web": "https://www.conch.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820726829_1.pdf",
+    "reportTitle": "海螺水泥:2025年度报告"
+  },
+  "中国建材": {
+    "issuer": "中国建材",
+    "stocks": [
+      "HK:03323"
+    ],
+    "cninfo": "gshk0003323",
+    "hkId": 10899,
+    "full": "中国建材股份有限公司",
+    "web": "https://www.cnbmltd.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033100720_c.pdf",
+    "reportTitle": "2025年度報告"
+  },
+  "株冶集团": {
+    "issuer": "株冶集团",
+    "stocks": [
+      "SH:600961"
+    ],
+    "cninfo": "gssh0600961",
+    "full": "株洲冶炼集团股份有限公司",
+    "web": "https://www.torchcn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821269284_1.pdf",
+    "reportTitle": "株冶集团:株冶集团2025年年度报告"
+  },
+  "华能国际": {
+    "issuer": "华能国际",
+    "stocks": [
+      "SH:600011",
+      "HK:00902"
+    ],
+    "cninfo": "gssh0600011",
+    "full": "华能国际电力股份有限公司",
+    "web": "https://www.hpi.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820728656_1.pdf",
+    "reportTitle": "华能国际:华能国际2025年年度报告"
+  },
+  "国电电力": {
+    "issuer": "国电电力",
+    "stocks": [
+      "SH:600795"
+    ],
+    "cninfo": "gssh0600795",
+    "full": "国电电力发展股份有限公司",
+    "web": "https://www.600795.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604141821195047_1.pdf",
+    "reportTitle": "国电电力:国电电力2025年年度报告"
+  },
+  "长江电力": {
+    "issuer": "长江电力",
+    "stocks": [
+      "SH:600900"
+    ],
+    "cninfo": "gssh0600900",
+    "full": "中国长江电力股份有限公司",
+    "web": "https://www.cypc.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821763631_1.pdf",
+    "reportTitle": "长江电力:长江电力2025年年度报告"
+  },
+  "国投电力": {
+    "issuer": "国投电力",
+    "stocks": [
+      "SH:600886"
+    ],
+    "cninfo": "gssh0600886",
+    "full": "国投电力控股股份有限公司",
+    "web": "https://www.sdicpower.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821752291_1.pdf",
+    "reportTitle": "国投电力:国投电力控股股份有限公司2025年年度报告"
+  },
+  "新奥能源": {
+    "issuer": "新奥能源",
+    "stocks": [
+      "HK:02688"
+    ],
+    "cninfo": "gshk0002688",
+    "hkId": 4648,
+    "full": "新奥能源控股有限公司",
+    "web": "https://www.ennenergy.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042802499.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "龙源电力": {
+    "issuer": "龙源电力",
+    "stocks": [
+      "SZ:001289",
+      "HK:00916"
+    ],
+    "cninfo": "9900009768",
+    "full": "龙源电力集团股份有限公司",
+    "web": "https://www.clypg.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820923911_1.pdf",
+    "reportTitle": "龙源电力:2025年年度报告"
+  },
+  "三峡能源": {
+    "issuer": "三峡能源",
+    "stocks": [
+      "SH:600905"
+    ],
+    "cninfo": "9900016549",
+    "full": "中国三峡新能源(集团)股份有限公司",
+    "web": "https://www.ctgne.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821753498_1.pdf",
+    "reportTitle": "三峡能源:2025年年度报告"
+  },
+  "顺丰控股": {
+    "issuer": "顺丰控股",
+    "stocks": [
+      "SZ:002352",
+      "HK:06936"
+    ],
+    "cninfo": "9900010448",
+    "full": "顺丰控股股份有限公司",
+    "web": "https://www.sf-express.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820870054_1.pdf",
+    "reportTitle": "顺丰控股:2025年年度报告"
+  },
+  "京东物流": {
+    "issuer": "京东物流",
+    "stocks": [
+      "HK:02618"
+    ],
+    "cninfo": "9900052015",
+    "hkId": 1000095726,
+    "full": "京东物流股份有限公司",
+    "web": "https://ir.jdl.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401323_c.pdf",
+    "reportTitle": "2025 年度報告"
+  },
+  "荣盛石化": {
+    "issuer": "荣盛石化",
+    "stocks": [
+      "SZ:002493"
+    ],
+    "cninfo": "9900015502",
+    "full": "荣盛石化股份有限公司",
+    "web": "https://www.cnrspc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821637767_1.pdf",
+    "reportTitle": "荣盛石化:2025年年度报告"
+  },
+  "卫星化学": {
+    "issuer": "卫星化学",
+    "stocks": [
+      "SZ:002648"
+    ],
+    "cninfo": "9900021886",
+    "full": "卫星化学股份有限公司",
+    "web": "https://www.stl-chem.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603231820705785_1.pdf",
+    "reportTitle": "卫星化学:2025年年度报告"
+  },
+  "万华化学": {
+    "issuer": "万华化学",
+    "stocks": [
+      "SH:600309"
+    ],
+    "cninfo": "gssh0600309",
+    "full": "万华化学集团股份有限公司",
+    "web": "https://www.whchem.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821348358_1.pdf",
+    "reportTitle": "万华化学:万华化学2025年年度报告"
+  },
+  "东华能源": {
+    "issuer": "东华能源",
+    "stocks": [
+      "SZ:002221"
+    ],
+    "cninfo": "9900004342",
+    "full": "东华能源股份有限公司",
+    "web": "https://www.chinadhe.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821689826_1.pdf",
+    "reportTitle": "东华能源:2025年年度报告"
+  },
+  "云天化": {
+    "issuer": "云天化",
+    "stocks": [
+      "SH:600096"
+    ],
+    "cninfo": "gssh0600096",
+    "full": "云南云天化股份有限公司",
+    "web": "https://www.yyth.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603231820704703_1.pdf",
+    "reportTitle": "云天化:云天化2025年年度报告"
+  },
+  "兴发集团": {
+    "issuer": "兴发集团",
+    "stocks": [
+      "SH:600141"
+    ],
+    "cninfo": "gssh0600141",
+    "full": "湖北兴发化工集团股份有限公司",
+    "web": "https://www.xingfagroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604031821016039_1.pdf",
+    "reportTitle": "兴发集团:湖北兴发化工集团股份有限公司2025年年度报告"
+  },
+  "藏格矿业": {
+    "issuer": "藏格矿业",
+    "stocks": [
+      "SZ:000408"
+    ],
+    "cninfo": "gssz0000408",
+    "full": "藏格矿业股份有限公司",
+    "web": "https://www.zanggekuangye.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603131820555025_1.pdf",
+    "reportTitle": "藏格矿业:2025年年度报告"
+  },
+  "华鲁恒升": {
+    "issuer": "华鲁恒升",
+    "stocks": [
+      "SH:600426"
+    ],
+    "cninfo": "gssh0600426",
+    "full": "山东华鲁恒升化工股份有限公司",
+    "web": "https://www.hl-hengsheng.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820859589_1.pdf",
+    "reportTitle": "华鲁恒升:华鲁恒升2025年年度报告"
+  },
+  "亚钾国际": {
+    "issuer": "亚钾国际",
+    "stocks": [
+      "SZ:000893"
+    ],
+    "cninfo": "gssz0000893",
+    "full": "亚钾国际投资(广州)股份有限公司",
+    "web": "https://www.asia-potash.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821635482_1.pdf",
+    "reportTitle": "亚钾国际:2025年年度报告"
+  },
+  "阳煤化工": {
+    "issuer": "潞化科技",
+    "stocks": [
+      "SH:600691"
+    ],
+    "cninfo": "gssh0600691",
+    "note": "图中使用历史名称，业务范围可能已有变更",
+    "full": "山西潞安化工科技股份有限公司",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821302943_1.pdf",
+    "reportTitle": "潞化科技:山西潞安化工科技股份有限公司2025年年度报告",
+    "web": "https://www.luanhn.com/"
+  },
+  "新洋丰": {
+    "issuer": "新洋丰",
+    "stocks": [
+      "SZ:000902"
+    ],
+    "cninfo": "gssz0000902",
+    "full": "新洋丰农业科技股份有限公司",
+    "web": "https://www.yonfer.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821607558_1.pdf",
+    "reportTitle": "新洋丰:2025年年度报告"
+  },
+  "史丹利": {
+    "issuer": "史丹利",
+    "stocks": [
+      "SZ:002588"
+    ],
+    "cninfo": "9900020088",
+    "full": "史丹利农业集团股份有限公司",
+    "web": "https://www.shidanli.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821387899_1.pdf",
+    "reportTitle": "史丹利:2025年年度报告"
+  },
+  "雪天盐业": {
+    "issuer": "雪天盐业",
+    "stocks": [
+      "SH:600929"
+    ],
+    "cninfo": "9900033912",
+    "full": "雪天盐业集团股份有限公司",
+    "web": "https://www.snowskysalt.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821348302_1.pdf",
+    "reportTitle": "雪天盐业:2025年年度报告"
+  },
+  "中盐化工": {
+    "issuer": "中盐化工",
+    "stocks": [
+      "SH:600328"
+    ],
+    "cninfo": "gssh0600328",
+    "full": "中盐内蒙古化工股份有限公司",
+    "web": "https://www.chinasaltchemical.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821769463_1.pdf",
+    "reportTitle": "中盐化工:中盐化工2025年年度报告"
+  },
+  "山东海化": {
+    "issuer": "山东海化",
+    "stocks": [
+      "SZ:000822"
+    ],
+    "cninfo": "gssz0000822",
+    "full": "山东海化股份有限公司",
+    "web": "https://www.chinahaihua.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603201820673362_1.pdf",
+    "reportTitle": "山东海化:2025年年度报告"
+  },
+  "新疆天业": {
+    "issuer": "新疆天业",
+    "stocks": [
+      "SH:600075"
+    ],
+    "cninfo": "gssh0600075",
+    "full": "新疆天业股份有限公司",
+    "web": "https://www.xj-tianye.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604091821092474_1.pdf",
+    "reportTitle": "新疆天业:新疆天业股份有限公司2025年度报告"
+  },
+  "氯碱化工": {
+    "issuer": "氯碱化工",
+    "stocks": [
+      "SH:600618"
+    ],
+    "cninfo": "gssh0600618",
+    "full": "上海氯碱化工股份有限公司",
+    "web": "https://www.scacc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821336021_1.pdf",
+    "reportTitle": "氯碱化工:氯碱化工2025年年度报告"
+  },
+  "中泰化学": {
+    "issuer": "中泰化学",
+    "stocks": [
+      "SZ:002092"
+    ],
+    "cninfo": "9900001463",
+    "full": "新疆中泰化学股份有限公司",
+    "web": "https://www.zthx.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603251820751857_1.pdf",
+    "reportTitle": "中泰化学:2025年年度报告"
+  },
+  "金石资源": {
+    "issuer": "金石资源",
+    "stocks": [
+      "SH:603505"
+    ],
+    "cninfo": "9900029041",
+    "full": "金石资源集团股份有限公司",
+    "web": "https://www.chinesekings.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821451392_1.pdf",
+    "reportTitle": "金石资源:金石资源集团股份有限公司2025年年度报告"
+  },
+  "多氟多": {
+    "issuer": "多氟多",
+    "stocks": [
+      "SZ:002407"
+    ],
+    "cninfo": "9900012449",
+    "full": "多氟多新材料股份有限公司",
+    "web": "https://www.dfdchem.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604151821244578_1.pdf",
+    "reportTitle": "多氟多:2025年年度报告"
+  },
+  "中欣氟材": {
+    "issuer": "中欣氟材",
+    "stocks": [
+      "SZ:002915"
+    ],
+    "cninfo": "9900033856",
+    "full": "浙江中欣氟材股份有限公司",
+    "web": "https://www.zxchemgroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821338390_1.pdf",
+    "reportTitle": "中欣氟材:2025年年度报告"
+  },
+  "北大荒": {
+    "issuer": "北大荒",
+    "stocks": [
+      "SH:600598"
+    ],
+    "cninfo": "gssh0600598",
+    "full": "黑龙江北大荒农业股份有限公司",
+    "web": "https://www.hacl.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603201820676298_1.pdf",
+    "reportTitle": "北大荒:黑龙江北大荒农业股份有限公司2025年年度报告"
+  },
+  "梅花生物": {
+    "issuer": "梅花生物",
+    "stocks": [
+      "SH:600873"
+    ],
+    "cninfo": "gssh0600873",
+    "full": "梅花生物科技集团股份有限公司",
+    "web": "https://www.meihua.group/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821392127_1.pdf",
+    "reportTitle": "梅花生物:梅花生物2025年年度报告"
+  },
+  "西王食品": {
+    "issuer": "ST西王",
+    "stocks": [
+      "SZ:000639"
+    ],
+    "cninfo": "gssz0000639",
+    "full": "西王食品股份有限公司",
+    "web": "https://www.xwsp.cc/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821712331_1.pdf",
+    "reportTitle": "西王食品:2025年年度报告"
+  },
+  "中粮科技": {
+    "issuer": "中粮科技",
+    "stocks": [
+      "SZ:000930"
+    ],
+    "cninfo": "gssz0000930",
+    "full": "中粮生物科技股份有限公司",
+    "web": "https://www.cofcotech.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821520394_1.pdf",
+    "reportTitle": "中粮科技:2025年年度报告"
+  },
+  "绿的谐波": {
+    "issuer": "绿的谐波",
+    "stocks": [
+      "SH:688017"
+    ],
+    "cninfo": "9900041602",
+    "full": "苏州绿的谐波传动科技股份有限公司",
+    "web": "https://www.leaderdrive.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456264_1.pdf",
+    "reportTitle": "绿的谐波:2025年年度报告"
+  },
+  "双环传动": {
+    "issuer": "双环传动",
+    "stocks": [
+      "SZ:002472"
+    ],
+    "cninfo": "9900014368",
+    "full": "浙江双环传动机械股份有限公司",
+    "web": "https://www.gearsnet.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821516013_1.pdf",
+    "reportTitle": "双环传动:2025年年度报告"
+  },
+  "汇川技术": {
+    "issuer": "汇川技术",
+    "stocks": [
+      "SZ:300124"
+    ],
+    "cninfo": "9900012527",
+    "full": "深圳市汇川技术股份有限公司",
+    "web": "https://www.inovance.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821630141_1.pdf",
+    "reportTitle": "汇川技术:2025年年度报告"
+  },
+  "禾川科技": {
+    "issuer": "禾川科技",
+    "stocks": [
+      "SH:688320"
+    ],
+    "cninfo": "9900041893",
+    "full": "浙江禾川科技股份有限公司",
+    "web": "https://www.hcfa.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821666992_1.pdf",
+    "reportTitle": "禾川科技:浙江禾川科技股份有限公司2025年年度报告"
+  },
+  "埃斯顿": {
+    "issuer": "埃斯顿",
+    "stocks": [
+      "SZ:002747",
+      "HK:02715"
+    ],
+    "cninfo": "9900022936",
+    "full": "南京埃斯顿自动化股份有限公司",
+    "web": "https://www.estun.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820874282_1.pdf",
+    "reportTitle": "埃斯顿:2025年年度报告"
+  },
+  "新松机器人": {
+    "issuer": "机器人",
+    "stocks": [
+      "SZ:300024"
+    ],
+    "cninfo": "9900004062",
+    "full": "沈阳新松机器人自动化股份有限公司",
+    "web": "https://www.siasun.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821515889_1.pdf",
+    "reportTitle": "机器人:2025年年度报告"
+  },
+  "科沃斯": {
+    "issuer": "科沃斯",
+    "stocks": [
+      "SH:603486"
+    ],
+    "cninfo": "GD134549",
+    "full": "科沃斯机器人股份有限公司",
+    "web": "https://www.ecovacsgroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821560113_1.pdf",
+    "reportTitle": "科沃斯:2025年年度报告"
+  },
+  "石头科技": {
+    "issuer": "石头科技",
+    "stocks": [
+      "SH:688169"
+    ],
+    "cninfo": "9900039123",
+    "full": "北京石头世纪科技股份有限公司",
+    "web": "https://www.roborock.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821451643_1.pdf",
+    "reportTitle": "石头科技:北京石头世纪科技股份有限公司2025年年度报告"
+  },
+  "中信特钢": {
+    "issuer": "中信特钢",
+    "stocks": [
+      "SZ:000708"
+    ],
+    "cninfo": "gssz0000708",
+    "full": "中信特钢集团股份有限公司",
+    "web": "https://www.citicsteel.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603161820584277_1.pdf",
+    "reportTitle": "中信特钢:2025年年度报告"
+  },
+  "抚顺特钢": {
+    "issuer": "抚顺特钢",
+    "stocks": [
+      "SH:600399"
+    ],
+    "cninfo": "gssh0600399",
+    "full": "抚顺特殊钢股份有限公司",
+    "web": "https://www.fs-ss.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820862873_1.pdf",
+    "reportTitle": "抚顺特钢:2025年年度报告"
+  },
+  "昊志机电": {
+    "issuer": "昊志机电",
+    "stocks": [
+      "SZ:300503"
+    ],
+    "cninfo": "9900023867",
+    "full": "广州市昊志机电股份有限公司",
+    "web": "https://www.haozhihs.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821348087_1.pdf",
+    "reportTitle": "昊志机电:2025年年度报告"
+  },
+  "国机精工": {
+    "issuer": "国机精工",
+    "stocks": [
+      "SZ:002046"
+    ],
+    "cninfo": "gssz0002046",
+    "full": "国机精工集团股份有限公司",
+    "web": "https://www.sinomach-pi.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604131821157921_1.pdf",
+    "reportTitle": "国机精工:2025年年度报告"
+  },
+  "海天精工": {
+    "issuer": "海天精工",
+    "stocks": [
+      "SH:601882"
+    ],
+    "cninfo": "9900024758",
+    "full": "宁波海天精工股份有限公司",
+    "web": "https://www.haitianprecision.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603231820698358_1.pdf",
+    "reportTitle": "海天精工:宁波海天精工股份有限公司2025年年度报告"
+  },
+  "科德数控": {
+    "issuer": "科德数控",
+    "stocks": [
+      "SH:688305"
+    ],
+    "cninfo": "nssc1000529",
+    "full": "科德数控股份有限公司",
+    "web": "https://www.dlkede.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821345684_1.pdf",
+    "reportTitle": "科德数控:科德数控股份有限公司2025年年度报告"
+  },
+  "精达股份": {
+    "issuer": "精达股份",
+    "stocks": [
+      "SH:600577"
+    ],
+    "cninfo": "gssh0600577",
+    "full": "铜陵精达特种电磁线股份有限公司",
+    "web": "https://www.jingda.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820868195_1.pdf",
+    "reportTitle": "精达股份:精达股份2025年年度报告"
+  },
+  "金杯电工": {
+    "issuer": "金杯电工",
+    "stocks": [
+      "SZ:002533"
+    ],
+    "cninfo": "9900016750",
+    "full": "金杯电工股份有限公司",
+    "web": "https://www.gold-cup.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820874093_1.pdf",
+    "reportTitle": "金杯电工:2025年年度报告"
+  },
+  "大洋电机": {
+    "issuer": "大洋电机",
+    "stocks": [
+      "SZ:002249"
+    ],
+    "cninfo": "9900004896",
+    "full": "中山大洋电机股份有限公司",
+    "web": "https://www.broad-ocean.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603231820706452_1.pdf",
+    "reportTitle": "大洋电机:2025年年度报告"
+  },
+  "望变电气": {
+    "issuer": "望变电气",
+    "stocks": [
+      "SH:603191"
+    ],
+    "cninfo": "gfbj0832960",
+    "full": "重庆望变电气(集团)股份有限公司",
+    "web": "https://www.cqwbdq.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604031821013202_1.pdf",
+    "reportTitle": "望变电气:2025年年度报告"
+  },
+  "特变电工": {
+    "issuer": "特变电工",
+    "stocks": [
+      "SH:600089"
+    ],
+    "cninfo": "gssh0600089",
+    "full": "特变电工股份有限公司",
+    "web": "https://www.tbea.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604151821238137_1.pdf",
+    "reportTitle": "特变电工:特变电工股份有限公司2025年年度报告"
+  },
+  "中国西电": {
+    "issuer": "中国西电",
+    "stocks": [
+      "SH:601179"
+    ],
+    "cninfo": "9900010350",
+    "full": "中国西电电气股份有限公司",
+    "web": "https://www.xdect.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821122758_1.pdf",
+    "reportTitle": "中国西电:中国西电2025年年度报告"
+  },
+  "北新建材": {
+    "issuer": "北新建材",
+    "stocks": [
+      "SZ:000786"
+    ],
+    "cninfo": "gssz0000786",
+    "full": "北新集团建材股份有限公司",
+    "web": "https://www.bnbm.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603251820748841_1.pdf",
+    "reportTitle": "北新建材:2025年年度报告"
+  },
+  "华新建材": {
+    "issuer": "华新建材",
+    "stocks": [
+      "SH:600801",
+      "HK:06655"
+    ],
+    "cninfo": "gssh0600801",
+    "full": "华新建材集团股份有限公司",
+    "web": "https://www.huaxincem.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820776544_1.pdf",
+    "reportTitle": "华新建材:2025年年度报告"
+  },
+  "西部建设": {
+    "issuer": "西部建设",
+    "stocks": [
+      "SZ:002302"
+    ],
+    "cninfo": "9900008615",
+    "full": "中建西部建设股份有限公司",
+    "web": "https://cwcg.cscec.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604021820987790_1.pdf",
+    "reportTitle": "西部建设:2025年年度报告"
+  },
+  "远大住工": {
+    "issuer": "远大住工",
+    "stocks": [
+      "HK:02163"
+    ],
+    "cninfo": "gfbj0837715",
+    "hkId": 1000013225,
+    "full": "长沙远大住宅工业集团股份有限公司",
+    "web": "https://www.bhome.com.cn/",
+    "note": "最新年度报告待核实，存在延迟披露情况。",
+    "ir": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&market=SEHK&stockId=1000013225",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0903/2025090302041_c.pdf"
+  },
+  "筑友智造": {
+    "issuer": "筑友智造科技",
+    "stocks": [
+      "HK:00726"
+    ],
+    "cninfo": "gshk0000726",
+    "hkId": 1704,
+    "full": "筑友智造科技集团有限公司",
+    "web": "https://dit.aconnect.com.hk/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0421/2026042101831_c.pdf",
+    "reportTitle": "2025年年報"
+  },
+  "旗滨集团": {
+    "issuer": "旗滨集团",
+    "stocks": [
+      "SH:601636"
+    ],
+    "cninfo": "9900021239",
+    "full": "株洲旗滨集团股份有限公司",
+    "web": "https://www.kibing-glass.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821467699_1.pdf",
+    "reportTitle": "旗滨集团:旗滨集团2025年年度报告"
+  },
+  "信义玻璃": {
+    "issuer": "信义玻璃",
+    "stocks": [
+      "HK:00868"
+    ],
+    "cninfo": "gshk0000868",
+    "hkId": 8582,
+    "full": "信义玻璃控股有限公司",
+    "web": "https://xinyiglass.todayir.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043002475.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "南玻A": {
+    "issuer": "南玻A",
+    "stocks": [
+      "SZ:000012"
+    ],
+    "cninfo": "gssz0000012",
+    "full": "中国南玻集团股份有限公司",
+    "web": "https://www.csgholding.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821625347_1.pdf",
+    "reportTitle": "南玻Ａ:2025年年度报告"
+  },
+  "西麦食品": {
+    "issuer": "西麦食品",
+    "stocks": [
+      "SZ:002956"
+    ],
+    "cninfo": "9900036485",
+    "full": "桂林西麦食品股份有限公司",
+    "web": "https://www.seamild.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821511822_1.pdf",
+    "reportTitle": "西麦食品:2025年年度报告"
+  },
+  "金龙鱼": {
+    "issuer": "金龙鱼",
+    "stocks": [
+      "SZ:300999"
+    ],
+    "cninfo": "9900039967",
+    "full": "益海嘉里金龙鱼食品集团股份有限公司",
+    "web": "https://www.yihaikerry.net.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821300352_1.pdf",
+    "reportTitle": "金龙鱼:2025年年度报告"
+  },
+  "桃李面包": {
+    "issuer": "桃李面包",
+    "stocks": [
+      "SH:603866"
+    ],
+    "cninfo": "9900024533",
+    "full": "桃李面包股份有限公司",
+    "web": "https://www.tolybread.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821674801_1.pdf",
+    "reportTitle": "桃李面包:桃李面包2025年年度报告"
+  },
+  "保龄宝": {
+    "issuer": "保龄宝",
+    "stocks": [
+      "SZ:002286"
+    ],
+    "cninfo": "9900007927",
+    "full": "保龄宝生物股份有限公司",
+    "web": "https://www.blb-cn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821541438_1.pdf",
+    "reportTitle": "保龄宝:2025年年度报告"
+  },
+  "益海嘉里": {
+    "issuer": "金龙鱼",
+    "stocks": [
+      "SZ:300999"
+    ],
+    "cninfo": "9900039967",
+    "note": "按关联上市主体列示",
+    "full": "益海嘉里金龙鱼食品集团股份有限公司",
+    "web": "https://www.yihaikerry.net.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821300352_1.pdf",
+    "reportTitle": "金龙鱼:2025年年度报告"
+  },
+  "道道全": {
+    "issuer": "道道全",
+    "stocks": [
+      "SZ:002852"
+    ],
+    "cninfo": "9900030528",
+    "full": "道道全粮油股份有限公司",
+    "web": "https://www.ddqly.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603181820626819_1.pdf",
+    "reportTitle": "道道全:2025年年度报告"
+  },
+  "新希望": {
+    "issuer": "新希望",
+    "stocks": [
+      "SZ:000876"
+    ],
+    "cninfo": "gssz0000876",
+    "full": "新希望六和股份有限公司",
+    "web": "https://www.newhopeagri.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821713458_1.pdf",
+    "reportTitle": "新希望:2025年年度报告"
+  },
+  "海大集团": {
+    "issuer": "海大集团",
+    "stocks": [
+      "SZ:002311"
+    ],
+    "cninfo": "9900009032",
+    "full": "广东海大集团股份有限公司",
+    "web": "https://www.haid.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821624479_1.pdf",
+    "reportTitle": "海大集团:2025年年度报告"
+  },
+  "牧原股份": {
+    "issuer": "牧原股份",
+    "stocks": [
+      "SZ:002714",
+      "HK:02714"
+    ],
+    "cninfo": "9900022995",
+    "full": "牧原食品集团股份有限公司",
+    "web": "https://www.muyuanfoods.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820804826_1.pdf",
+    "reportTitle": "牧原股份:2025年年度报告"
+  },
+  "温氏股份": {
+    "issuer": "温氏股份",
+    "stocks": [
+      "SZ:300498"
+    ],
+    "cninfo": "9900009247",
+    "full": "温氏食品集团股份有限公司",
+    "web": "https://www.wens.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604211821387794_1.pdf",
+    "reportTitle": "温氏股份:2025年年度报告"
+  },
+  "圣农发展": {
+    "issuer": "圣农发展",
+    "stocks": [
+      "SZ:002299"
+    ],
+    "cninfo": "9900008409",
+    "full": "福建圣农发展股份有限公司",
+    "web": "https://www.sunnercn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604121821140733_1.pdf",
+    "reportTitle": "圣农发展:2025年年度报告"
+  },
+  "福成股份": {
+    "issuer": "*ST福成",
+    "stocks": [
+      "SH:600965"
+    ],
+    "cninfo": "gssh0600965",
+    "full": "河北福成五丰食品股份有限公司",
+    "web": "https://www.fucheng.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202605271822913855_1.pdf",
+    "reportTitle": "*ST福成:福成股份:2025年年度报告(更正后)"
+  },
+  "现代牧业": {
+    "issuer": "现代牧业",
+    "stocks": [
+      "HK:01117"
+    ],
+    "cninfo": "9900016427",
+    "hkId": 55873,
+    "full": "中国现代牧业控股有限公司",
+    "web": "https://www.moderndairyir.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042302248.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "优然牧业": {
+    "issuer": "优然牧业",
+    "stocks": [
+      "HK:09858"
+    ],
+    "cninfo": "9900052296",
+    "hkId": 1000099083,
+    "full": "中国优然牧业集团有限公司",
+    "web": "https://www.yourandairy.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042402571_c.pdf",
+    "reportTitle": "2025年度報告"
+  },
+  "伊利股份": {
+    "issuer": "伊利股份",
+    "stocks": [
+      "SH:600887"
+    ],
+    "cninfo": "gssh0600887",
+    "full": "内蒙古伊利实业集团股份有限公司",
+    "web": "https://www.yili.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821755659_1.pdf",
+    "reportTitle": "伊利股份:内蒙古伊利实业集团股份有限公司2025年年度报告"
+  },
+  "蒙牛乳业": {
+    "issuer": "蒙牛乳业",
+    "stocks": [
+      "HK:02319"
+    ],
+    "cninfo": "gshk0002319",
+    "hkId": 7578,
+    "full": "中国蒙牛乳业有限公司",
+    "web": "https://www.mengniuir.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042703201_c.pdf",
+    "reportTitle": "年報2025"
+  },
+  "光明乳业": {
+    "issuer": "光明乳业",
+    "stocks": [
+      "SH:600597"
+    ],
+    "cninfo": "gssh0600597",
+    "full": "光明乳业股份有限公司",
+    "web": "https://www.brightdairy.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820860347_1.pdf",
+    "reportTitle": "光明乳业:光明乳业2025年年度报告"
+  },
+  "飞鹤乳业": {
+    "issuer": "中国飞鹤",
+    "stocks": [
+      "HK:06186"
+    ],
+    "cninfo": "9900042236",
+    "hkId": 1000013128,
+    "full": "中国飞鹤有限公司",
+    "web": "https://www.feihe.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042801676_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "妙可蓝多": {
+    "issuer": "妙可蓝多",
+    "stocks": [
+      "SH:600882"
+    ],
+    "cninfo": "gssh0600882",
+    "full": "上海妙可蓝多食品科技股份有限公司",
+    "web": "https://www.milkground.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820729449_1.pdf",
+    "reportTitle": "妙可蓝多:2025年年度报告"
+  },
+  "金健米业": {
+    "issuer": "金健米业",
+    "stocks": [
+      "SH:600127"
+    ],
+    "cninfo": "gssh0600127",
+    "full": "金健米业股份有限公司",
+    "web": "https://www.jjmy.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604081821069090_1.pdf",
+    "reportTitle": "金健米业:金健米业2025年年度报告"
+  },
+  "三全食品": {
+    "issuer": "三全食品",
+    "stocks": [
+      "SZ:002216"
+    ],
+    "cninfo": "9900004261",
+    "full": "三全食品股份有限公司",
+    "web": "https://www.sanquan.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821589163_1.pdf",
+    "reportTitle": "三全食品:2025年年度报告"
+  },
+  "国投中鲁": {
+    "issuer": "国投电子",
+    "stocks": [
+      "SH:600962"
+    ],
+    "cninfo": "gssh0600962",
+    "note": "图中使用历史名称，业务范围可能已有变更",
+    "full": "国投电子产业集团股份有限公司",
+    "web": "https://zhonglu.sdic.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811427_1.pdf",
+    "reportTitle": "国投中鲁:国投中鲁2025年年度报告"
+  },
+  "安德利": {
+    "issuer": "安德利",
+    "stocks": [
+      "SH:605198",
+      "HK:02218"
+    ],
+    "cninfo": "gshk0008259",
+    "full": "烟台北方安德利果汁股份有限公司",
+    "web": "https://www.andre.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820803865_1.pdf",
+    "reportTitle": "安德利:2025年年度报告"
+  },
+  "农夫山泉": {
+    "issuer": "农夫山泉",
+    "stocks": [
+      "HK:09633"
+    ],
+    "cninfo": "9900041931",
+    "hkId": 1000054238,
+    "full": "农夫山泉股份有限公司",
+    "web": "https://www.nongfuspring.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041701390_c.pdf",
+    "reportTitle": "2025年度報告"
+  },
+  "永顺泰": {
+    "issuer": "永顺泰",
+    "stocks": [
+      "SZ:001338"
+    ],
+    "cninfo": "9900048070",
+    "full": "粤海永顺泰集团股份有限公司",
+    "web": "https://www.supertime-malting.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821345709_1.pdf",
+    "reportTitle": "永顺泰:2025年年度报告"
+  },
+  "粤海永顺泰": {
+    "issuer": "永顺泰",
+    "stocks": [
+      "SZ:001338"
+    ],
+    "cninfo": "9900048070",
+    "full": "粤海永顺泰集团股份有限公司",
+    "web": "https://www.supertime-malting.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821345709_1.pdf",
+    "reportTitle": "永顺泰:2025年年度报告"
+  },
+  "青岛啤酒": {
+    "issuer": "青岛啤酒",
+    "stocks": [
+      "SH:600600",
+      "HK:00168"
+    ],
+    "cninfo": "gssh0600600",
+    "full": "青岛啤酒股份有限公司",
+    "web": "https://www.tsingtao.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820773211_1.pdf",
+    "reportTitle": "青岛啤酒:青岛啤酒股份有限公司2025年年度报告"
+  },
+  "燕京啤酒": {
+    "issuer": "燕京啤酒",
+    "stocks": [
+      "SZ:000729"
+    ],
+    "cninfo": "gssz0000729",
+    "full": "北京燕京啤酒股份有限公司",
+    "web": "https://www.yanjing.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604141821194230_1.pdf",
+    "reportTitle": "燕京啤酒:2025年年度报告"
+  },
+  "华润啤酒": {
+    "issuer": "华润啤酒",
+    "stocks": [
+      "HK:00291"
+    ],
+    "cninfo": "gshk0000291",
+    "hkId": 513,
+    "full": "华润啤酒(控股)有限公司",
+    "web": "https://www.crbeer.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300830.pdf",
+    "year": 2025,
+    "reportTitle": "2025 ANNUAL REPORT"
+  },
+  "新农开发": {
+    "issuer": "新农开发",
+    "stocks": [
+      "SH:600359"
+    ],
+    "cninfo": "gssh0600359",
+    "full": "新疆塔里木农业综合开发股份有限公司",
+    "web": "https://www.xnkf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604091821096838_1.pdf",
+    "reportTitle": "新农开发:新疆塔里木农业综合开发股份有限公司2025年年度报告"
+  },
+  "新赛股份": {
+    "issuer": "新赛股份",
+    "stocks": [
+      "SH:600540"
+    ],
+    "cninfo": "gssh0600540",
+    "full": "新疆赛里木现代农业股份有限公司",
+    "web": "https://www.xinsai.com.cn/",
+    "year": 2025,
+    "report": "https://static.cninfo.com.cn/finalpage/2026-04-30/1225266868.PDF",
+    "reportTitle": "新疆赛里木现代农业股份有限公司2025年年度报告"
+  },
+  "恒力石化": {
+    "issuer": "恒力石化",
+    "stocks": [
+      "SH:600346"
+    ],
+    "cninfo": "gssh0600346",
+    "full": "恒力石化股份有限公司",
+    "web": "https://www.hengli.com/invest/hlsh",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604141821185369_1.pdf",
+    "reportTitle": "恒力石化:恒力石化2025年年度报告"
+  },
+  "桐昆股份": {
+    "issuer": "桐昆股份",
+    "stocks": [
+      "SH:601233"
+    ],
+    "cninfo": "9900019547",
+    "full": "桐昆集团股份有限公司",
+    "web": "https://www.zjtkgf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821674900_1.pdf",
+    "reportTitle": "桐昆股份:桐昆集团股份有限公司2025年年度报告"
+  },
+  "百隆东方": {
+    "issuer": "百隆东方",
+    "stocks": [
+      "SH:601339"
+    ],
+    "cninfo": "9900022783",
+    "full": "百隆东方股份有限公司",
+    "web": "https://www.bros.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604151821239454_1.pdf",
+    "reportTitle": "百隆东方:百隆东方2025年度报告"
+  },
+  "华孚时尚": {
+    "issuer": "华孚时尚",
+    "stocks": [
+      "SZ:002042"
+    ],
+    "cninfo": "gssz0002042",
+    "full": "华孚时尚股份有限公司",
+    "web": "https://www.e-huafu.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821705839_1.pdf",
+    "reportTitle": "华孚时尚:2025年年度报告"
+  },
+  "鲁泰A": {
+    "issuer": "鲁泰A",
+    "stocks": [
+      "SZ:000726"
+    ],
+    "cninfo": "gssz0000726",
+    "full": "鲁泰纺织股份有限公司",
+    "web": "https://www.lttc.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821271675_1.pdf",
+    "reportTitle": "鲁泰Ａ:2025年年度报告"
+  },
+  "安踏体育": {
+    "issuer": "安踏体育",
+    "stocks": [
+      "HK:02020"
+    ],
+    "cninfo": "gshk0002020",
+    "hkId": 16111,
+    "full": "安踏体育用品有限公司",
+    "web": "https://www.anta.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900840.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "李宁": {
+    "issuer": "李宁",
+    "stocks": [
+      "HK:02331"
+    ],
+    "cninfo": "gshk0002331",
+    "hkId": 7647,
+    "full": "李宁有限公司",
+    "web": "https://www.lining.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200804.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "罗莱生活": {
+    "issuer": "罗莱生活",
+    "stocks": [
+      "SZ:002293"
+    ],
+    "cninfo": "9900008009",
+    "full": "罗莱生活科技股份有限公司",
+    "web": "https://www.luolaigroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456307_1.pdf",
+    "reportTitle": "罗莱生活:2025年年度报告"
+  },
+  "水星家纺": {
+    "issuer": "水星家纺",
+    "stocks": [
+      "SH:603365"
+    ],
+    "cninfo": "9900026420",
+    "full": "上海水星家用纺织品股份有限公司",
+    "web": "https://www.shuixing.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604231821510361_1.pdf",
+    "reportTitle": "水星家纺:2025年年度报告"
+  },
+  "申洲国际": {
+    "issuer": "申洲国际",
+    "stocks": [
+      "HK:02313"
+    ],
+    "cninfo": "gshk0002313",
+    "hkId": 10132,
+    "full": "申洲国际集团控股有限公司",
+    "web": "https://www.shenzhouintl.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042300647_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "雅戈尔": {
+    "issuer": "雅戈尔",
+    "stocks": [
+      "SH:600177"
+    ],
+    "cninfo": "gssh0600177",
+    "full": "雅戈尔时尚股份有限公司",
+    "web": "https://www.youngor.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202605151822352004_1.pdf",
+    "reportTitle": "雅戈尔:雅戈尔时尚股份有限公司2025年年度报告(图文版)"
+  },
+  "新凤鸣": {
+    "issuer": "新凤鸣",
+    "stocks": [
+      "SH:603225"
+    ],
+    "cninfo": "9900023641",
+    "full": "新凤鸣集团股份有限公司",
+    "web": "https://www.xinfengming.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821262917_1.pdf",
+    "reportTitle": "新凤鸣:2025年年度报告全文"
+  },
+  "台华新材": {
+    "issuer": "台华新材",
+    "stocks": [
+      "SH:603055"
+    ],
+    "cninfo": "9900024946",
+    "full": "浙江台华新材料集团股份有限公司",
+    "web": "https://www.textaihua.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821119483_1.pdf",
+    "reportTitle": "台华新材:浙江台华新材料集团股份有限公司2025年年度报告"
+  },
+  "太阳纸业": {
+    "issuer": "太阳纸业",
+    "stocks": [
+      "SZ:002078"
+    ],
+    "cninfo": "9900001223",
+    "full": "山东太阳纸业股份有限公司",
+    "web": "https://www.sunpapergroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821122042_1.pdf",
+    "reportTitle": "太阳纸业:2025年年度报告"
+  },
+  "玖龙纸业": {
+    "issuer": "玖龙纸业",
+    "stocks": [
+      "HK:02689"
+    ],
+    "cninfo": "gshk0002689",
+    "hkId": 10795,
+    "full": "玖龙纸业(控股)有限公司",
+    "web": "https://www.ndpaper.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700384.pdf",
+    "year": 2026,
+    "reportTitle": "2025/2026 Annual Report"
+  },
+  "山鹰国际": {
+    "issuer": "山鹰国际",
+    "stocks": [
+      "SH:600567"
+    ],
+    "cninfo": "gssh0600567",
+    "full": "山鹰国际控股股份公司",
+    "web": "https://www.shanyingintl.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821779983_1.pdf",
+    "reportTitle": "山鹰国际:2025年年度报告"
+  },
+  "合兴包装": {
+    "issuer": "合兴包装",
+    "stocks": [
+      "SZ:002228"
+    ],
+    "cninfo": "9900004545",
+    "full": "厦门合兴包装印刷股份有限公司",
+    "web": "https://www.hxpp.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821589809_1.pdf",
+    "reportTitle": "合兴包装:2025年年度报告"
+  },
+  "裕同科技": {
+    "issuer": "裕同科技",
+    "stocks": [
+      "SZ:002831"
+    ],
+    "cninfo": "9900029473",
+    "full": "深圳市裕同包装科技股份有限公司",
+    "web": "https://www.szyuto.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821694035_1.pdf",
+    "reportTitle": "裕同科技:2025年年度报告"
+  },
+  "兔宝宝": {
+    "issuer": "兔宝宝",
+    "stocks": [
+      "SZ:002043"
+    ],
+    "cninfo": "gssz0002043",
+    "full": "德华兔宝宝装饰新材股份有限公司",
+    "web": "https://www.tubaobao.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821684552_1.pdf",
+    "reportTitle": "兔宝宝:2025年年度报告"
+  },
+  "大亚圣象": {
+    "issuer": "大亚圣象",
+    "stocks": [
+      "SZ:000910"
+    ],
+    "cninfo": "gssz0000910",
+    "full": "大亚圣象家居股份有限公司",
+    "web": "https://www.dareglobal.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820866987_1.pdf",
+    "reportTitle": "大亚圣象:2025年年度报告"
+  },
+  "欧派家居": {
+    "issuer": "欧派家居",
+    "stocks": [
+      "SH:603833"
+    ],
+    "cninfo": "9900029667",
+    "full": "欧派家居集团股份有限公司",
+    "web": "https://www.oppein.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821541523_1.pdf",
+    "reportTitle": "欧派家居:欧派家居2025年年度报告"
+  },
+  "索菲亚": {
+    "issuer": "索菲亚",
+    "stocks": [
+      "SZ:002572"
+    ],
+    "cninfo": "9900019037",
+    "full": "索菲亚家居股份有限公司",
+    "web": "https://www.sfygroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821301230_1.pdf",
+    "reportTitle": "索菲亚:2025年年度报告"
+  },
+  "佛塑科技": {
+    "issuer": "佛塑科技",
+    "stocks": [
+      "SZ:000973"
+    ],
+    "cninfo": "gssz0000973",
+    "full": "佛山佛塑科技集团股份有限公司",
+    "web": "https://www.fspg.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820809281_1.pdf",
+    "reportTitle": "佛塑科技:2025年年度报告"
+  },
+  "大东南": {
+    "issuer": "大东南",
+    "stocks": [
+      "SZ:002263"
+    ],
+    "cninfo": "9900005061",
+    "full": "浙江大东南股份有限公司",
+    "web": "https://www.chinaddn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821672488_1.pdf",
+    "reportTitle": "大东南:2025年年度报告"
+  },
+  "紫江企业": {
+    "issuer": "紫江企业",
+    "stocks": [
+      "SH:600210"
+    ],
+    "cninfo": "gssh0600210",
+    "full": "上海紫江企业集团股份有限公司",
+    "web": "https://www.zijiangqy.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821666397_1.pdf",
+    "reportTitle": "紫江企业:上海紫江企业集团股份有限公司2025年年度报告"
+  },
+  "山东药玻": {
+    "issuer": "山东药玻",
+    "stocks": [
+      "SH:600529"
+    ],
+    "cninfo": "gssh0600529",
+    "full": "山东省药用玻璃股份有限公司",
+    "web": "https://www.pharmglass.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603061820349671_1.pdf",
+    "reportTitle": "山东药玻:山东省药用玻璃股份有限公司2025年年度报告"
+  },
+  "正川股份": {
+    "issuer": "正川股份",
+    "stocks": [
+      "SH:603976"
+    ],
+    "cninfo": "9900032884",
+    "full": "重庆正川医药包装材料股份有限公司",
+    "web": "https://www.cqzcjt.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821554119_1.pdf",
+    "reportTitle": "正川股份:2025年年度报告"
+  },
+  "威高股份": {
+    "issuer": "威高股份",
+    "stocks": [
+      "HK:01066"
+    ],
+    "cninfo": "gshk0008199",
+    "hkId": 50340,
+    "full": "山东威高集团医用高分子制品股份有限公司",
+    "web": "https://www.weigaogroup.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803346_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "南钢股份": {
+    "issuer": "南钢股份",
+    "stocks": [
+      "SH:600282"
+    ],
+    "cninfo": "gssh0600282",
+    "full": "南京钢铁股份有限公司",
+    "web": "https://www.600282.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603161820580783_1.pdf",
+    "reportTitle": "南钢股份:南京钢铁股份有限公司2025年年度报告"
+  },
+  "中国船舶": {
+    "issuer": "中国船舶",
+    "stocks": [
+      "SH:600150"
+    ],
+    "cninfo": "gssh0600150",
+    "full": "中国船舶工业股份有限公司",
+    "web": "https://csscholdings.cssc.net.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821761386_1.pdf",
+    "reportTitle": "中国船舶:中国船舶工业股份有限公司2025年年度报告"
+  },
+  "中远海控": {
+    "issuer": "中远海控",
+    "stocks": [
+      "SH:601919",
+      "HK:01919"
+    ],
+    "cninfo": "9900003201",
+    "full": "中远海运控股股份有限公司",
+    "web": "https://hold.coscoshipping.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603191820651973_1.pdf",
+    "reportTitle": "中远海控:中远海控2025年年度报告"
+  },
+  "中国重汽": {
+    "issuer": "中国重汽",
+    "stocks": [
+      "SZ:000951"
+    ],
+    "cninfo": "gssz0000951",
+    "full": "中国重汽集团济南卡车股份有限公司",
+    "web": "https://jnkc.sinotruk.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820809142_1.pdf",
+    "reportTitle": "中国重汽:2025年年度报告"
+  },
+  "福田汽车": {
+    "issuer": "福田汽车",
+    "stocks": [
+      "SH:600166"
+    ],
+    "cninfo": "gssh0600166",
+    "full": "北汽福田汽车股份有限公司",
+    "web": "https://www.foton.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821566796_1.pdf",
+    "reportTitle": "福田汽车:2025年年度报告"
+  },
+  "中国国航": {
+    "issuer": "中国国航",
+    "stocks": [
+      "SH:601111",
+      "HK:00753"
+    ],
+    "cninfo": "9900000441",
+    "full": "中国国际航空股份有限公司",
+    "web": "https://www.airchina.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820779058_1.pdf",
+    "reportTitle": "中国国航:中国国际航空股份有限公司2025年度报告"
+  },
+  "南方航空": {
+    "issuer": "南方航空",
+    "stocks": [
+      "SH:600029",
+      "HK:01055"
+    ],
+    "cninfo": "gssh0600029",
+    "full": "中国南方航空股份有限公司",
+    "web": "https://www.csair.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820877149_1.pdf",
+    "reportTitle": "南方航空:南方航空2025年度报告"
+  },
+  "双汇发展": {
+    "issuer": "双汇发展",
+    "stocks": [
+      "SZ:000895"
+    ],
+    "cninfo": "gssz0000895",
+    "full": "河南双汇投资发展股份有限公司",
+    "web": "https://www.shuanghui.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820725620_1.pdf",
+    "reportTitle": "双汇发展:2025年年度报告"
+  },
+  "新希望乳业": {
+    "issuer": "新乳业",
+    "stocks": [
+      "SZ:002946"
+    ],
+    "cninfo": "9900035998",
+    "full": "新希望乳业股份有限公司",
+    "web": "https://www.newhopedairy.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603221820687224_1.pdf",
+    "reportTitle": "新乳业:2025年年度报告"
+  },
+  "永辉超市": {
+    "issuer": "永辉超市",
+    "stocks": [
+      "SH:601933"
+    ],
+    "cninfo": "9900016367",
+    "full": "永辉超市股份有限公司",
+    "web": "https://www.yonghui.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821271554_1.pdf",
+    "reportTitle": "永辉超市:永辉超市股份有限公司2025年年度报告"
+  },
+  "海尔智家": {
+    "issuer": "海尔智家",
+    "stocks": [
+      "SH:600690",
+      "HK:06690"
+    ],
+    "cninfo": "gssh0600690",
+    "full": "海尔智家股份有限公司",
+    "web": "https://smart-home.haier.com/cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820776754_1.pdf",
+    "reportTitle": "海尔智家:海尔智家股份有限公司2025年年度报告"
+  },
+  "美的集团": {
+    "issuer": "美的集团",
+    "stocks": [
+      "SZ:000333",
+      "HK:00300"
+    ],
+    "cninfo": "9900005965",
+    "full": "美的集团股份有限公司",
+    "web": "https://www.midea.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820893096_1.pdf",
+    "reportTitle": "美的集团:2025年年度报告"
+  },
+  "格力电器": {
+    "issuer": "格力电器",
+    "stocks": [
+      "SZ:000651"
+    ],
+    "cninfo": "gssz0000651",
+    "full": "珠海格力电器股份有限公司",
+    "web": "https://www.gree.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821712611_1.pdf",
+    "reportTitle": "格力电器:2025年年度报告"
+  },
+  "中粮糖业": {
+    "issuer": "中粮糖业",
+    "stocks": [
+      "SH:600737"
+    ],
+    "cninfo": "gssh0600737",
+    "full": "中粮糖业控股股份有限公司",
+    "web": "https://www.cofcotunhe.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821639048_1.pdf",
+    "reportTitle": "中粮糖业:中粮糖业控股股份有限公司2025年年度报告"
+  },
+  "旺旺": {
+    "issuer": "中国旺旺",
+    "stocks": [
+      "HK:00151"
+    ],
+    "cninfo": "9900004523",
+    "hkId": 22458,
+    "note": "按关联上市主体列示",
+    "full": "中国旺旺控股有限公司",
+    "web": "https://www.want-want.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0723/2026072300407_c.pdf",
+    "reportTitle": "2025&#x2f;2026 年報"
+  },
+  "晨光生物": {
+    "issuer": "晨光生物",
+    "stocks": [
+      "SZ:300138"
+    ],
+    "cninfo": "9900014768",
+    "full": "晨光生物科技集团股份有限公司",
+    "web": "https://www.cn-cg.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820865461_1.pdf",
+    "reportTitle": "晨光生物:2025年年度报告"
+  },
+  "伊利": {
+    "issuer": "伊利股份",
+    "stocks": [
+      "SH:600887"
+    ],
+    "cninfo": "gssh0600887",
+    "full": "内蒙古伊利实业集团股份有限公司",
+    "web": "https://www.yili.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821755659_1.pdf",
+    "reportTitle": "伊利股份:内蒙古伊利实业集团股份有限公司2025年年度报告"
+  },
+  "蒙牛": {
+    "issuer": "蒙牛乳业",
+    "stocks": [
+      "HK:02319"
+    ],
+    "cninfo": "gshk0002319",
+    "hkId": 7578,
+    "full": "中国蒙牛乳业有限公司",
+    "web": "https://www.mengniuir.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042703201_c.pdf",
+    "reportTitle": "年報2025"
+  },
+  "中国燃气": {
+    "issuer": "中国燃气",
+    "stocks": [
+      "HK:00384"
+    ],
+    "cninfo": "gshk0000384",
+    "hkId": 772,
+    "full": "中国燃气控股有限公司",
+    "web": "https://www.chinagasholdings.com.hk/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0727/2026072700335_c.pdf",
+    "reportTitle": "2025&#x2f;26 年報"
+  },
+  "中国建筑": {
+    "issuer": "中国建筑",
+    "stocks": [
+      "SH:601668"
+    ],
+    "cninfo": "9900005970",
+    "full": "中国建筑股份有限公司",
+    "web": "https://www.cscec.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307537_1.pdf",
+    "reportTitle": "中国建筑:中国建筑股份有限公司2025年年度报告"
+  },
+  "上海建工": {
+    "issuer": "上海建工",
+    "stocks": [
+      "SH:600170"
+    ],
+    "cninfo": "gssh0600170",
+    "full": "上海建工集团股份有限公司",
+    "web": "https://www.scg.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604141821199812_1.pdf",
+    "reportTitle": "上海建工:上海建工2025年年度报告"
+  },
+  "万科": {
+    "issuer": "万科A",
+    "stocks": [
+      "SZ:000002",
+      "HK:02202"
+    ],
+    "cninfo": "gssz0000002",
+    "full": "万科企业股份有限公司",
+    "web": "https://www.vanke.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820923374_1.pdf",
+    "reportTitle": "万科A:2025年年度报告"
+  },
+  "保利发展": {
+    "issuer": "保利发展",
+    "stocks": [
+      "SH:600048"
+    ],
+    "cninfo": "9900000161",
+    "full": "保利发展控股集团股份有限公司",
+    "web": "https://www.polycn.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307961_1.pdf",
+    "reportTitle": "保利发展:保利发展控股集团股份有限公司2025年年度报告"
+  },
+  "杭萧钢构": {
+    "issuer": "杭萧钢构",
+    "stocks": [
+      "SH:600477"
+    ],
+    "cninfo": "gssh0600477",
+    "full": "杭萧钢构股份有限公司",
+    "web": "https://www.hxss.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604161821272482_1.pdf",
+    "reportTitle": "杭萧钢构:杭萧钢构2025年年度报告"
+  },
+  "中国交建": {
+    "issuer": "中国交建",
+    "stocks": [
+      "SH:601800",
+      "HK:01800"
+    ],
+    "cninfo": "gshk0001800",
+    "full": "中国交通建设股份有限公司",
+    "web": "https://www.ccccltd.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820874651_1.pdf",
+    "reportTitle": "中国交建:中国交建2025年年度报告"
+  },
+  "威胜集团": {
+    "issuer": "威胜控股",
+    "stocks": [
+      "HK:03393"
+    ],
+    "cninfo": "gshk0003393",
+    "hkId": 10254,
+    "note": "关联上市公司，集团与上市主体有区别",
+    "full": "威胜控股有限公司",
+    "web": "https://www.wasion.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201403.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "海兴电力": {
+    "issuer": "海兴电力",
+    "stocks": [
+      "SH:603556"
+    ],
+    "cninfo": "9900026786",
+    "full": "杭州海兴电力科技股份有限公司",
+    "web": "https://www.hxgroup.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604201821349912_1.pdf",
+    "reportTitle": "海兴电力:杭州海兴电力科技股份有限公司2025年年度报告"
+  },
+  "正泰电器": {
+    "issuer": "正泰电器",
+    "stocks": [
+      "SH:601877"
+    ],
+    "cninfo": "9900010254",
+    "full": "浙江正泰电器股份有限公司",
+    "web": "https://www.chint.net/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604151821235922_1.pdf",
+    "reportTitle": "正泰电器:正泰电器2025年年度报告"
+  },
+  "包钢股份": {
+    "issuer": "包钢股份",
+    "stocks": [
+      "SH:600010"
+    ],
+    "cninfo": "gssh0600010",
+    "full": "内蒙古包钢钢联股份有限公司",
+    "web": "https://www.baoganggf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821305263_1.pdf",
+    "reportTitle": "包钢股份:包钢股份2025年年度报告"
+  },
+  "中国中铁": {
+    "issuer": "中国中铁",
+    "stocks": [
+      "SH:601390",
+      "HK:00390"
+    ],
+    "cninfo": "9900003904",
+    "full": "中国中铁股份有限公司",
+    "web": "https://www.crec.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820866586_1.pdf",
+    "reportTitle": "中国中铁:中国中铁2025年年度报告"
+  },
+  "中国铁建": {
+    "issuer": "中国铁建",
+    "stocks": [
+      "SH:601186",
+      "HK:01186"
+    ],
+    "cninfo": "9900004347",
+    "full": "中国铁建股份有限公司",
+    "web": "https://www.crcc.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820860610_1.pdf",
+    "reportTitle": "中国铁建:中国铁建2025年年度报告"
+  },
+  "玲珑轮胎": {
+    "issuer": "玲珑轮胎",
+    "stocks": [
+      "SH:601966"
+    ],
+    "cninfo": "9900023113",
+    "full": "山东玲珑轮胎股份有限公司",
+    "web": "https://www.linglong.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821621697_1.pdf",
+    "reportTitle": "玲珑轮胎:山东玲珑轮胎股份有限公司2025年年度报告"
+  },
+  "途虎养车": {
+    "issuer": "途虎-W",
+    "stocks": [
+      "HK:09690"
+    ],
+    "cninfo": "9900059653",
+    "hkId": 1000203179,
+    "full": "途虎养车股份有限公司",
+    "web": "https://www.tuhu.cn/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301069_c.pdf",
+    "reportTitle": "2025年度報告"
+  },
+  "顺丰": {
+    "issuer": "顺丰控股",
+    "stocks": [
+      "SZ:002352",
+      "HK:06936"
+    ],
+    "cninfo": "9900010448",
+    "note": "按关联上市主体列示",
+    "full": "顺丰控股股份有限公司",
+    "web": "https://www.sf-express.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820870054_1.pdf",
+    "reportTitle": "顺丰控股:2025年年度报告"
+  },
+  "奥瑞金": {
+    "issuer": "奥瑞金",
+    "stocks": [
+      "SZ:002701"
+    ],
+    "cninfo": "9900023208",
+    "full": "奥瑞金科技股份有限公司",
+    "web": "https://www.orgtech.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821695454_1.pdf",
+    "reportTitle": "奥瑞金:2025年年度报告"
+  },
+  "宝钢包装": {
+    "issuer": "宝钢包装",
+    "stocks": [
+      "SH:601968"
+    ],
+    "cninfo": "9900024535",
+    "full": "上海宝钢包装股份有限公司",
+    "web": "https://www.baosteelpackaging.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821548849_1.pdf",
+    "reportTitle": "宝钢包装:2025年年度报告"
+  },
+  "长飞光纤": {
+    "issuer": "长飞光纤",
+    "stocks": [
+      "SH:601869",
+      "HK:06869"
+    ],
+    "cninfo": "GD100544",
+    "full": "长飞光纤光缆股份有限公司",
+    "web": "https://www.yofc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820812315_1.pdf",
+    "reportTitle": "长飞光纤:长飞光纤光缆股份有限公司2025年年度报告"
+  },
+  "中国电信": {
+    "issuer": "中国电信",
+    "stocks": [
+      "SH:601728",
+      "HK:00728"
+    ],
+    "cninfo": "gshk0000728",
+    "full": "中国电信股份有限公司",
+    "web": "https://www.chinatelecom-h.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820721508_1.pdf",
+    "reportTitle": "中国电信:中国电信股份有限公司2025年年度报告"
+  },
+  "中国联通": {
+    "issuer": "中国联通",
+    "stocks": [
+      "SH:600050"
+    ],
+    "cninfo": "gssh0600050",
+    "full": "中国联合网络通信股份有限公司",
+    "web": "https://www.chinaunicom-a.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603191820652914_1.pdf",
+    "reportTitle": "中国联通:中国联合网络通信股份有限公司2025年年度报告"
+  },
+  "浪潮信息": {
+    "issuer": "浪潮信息",
+    "stocks": [
+      "SZ:000977"
+    ],
+    "cninfo": "gssz0000977",
+    "full": "浪潮电子信息产业股份有限公司",
+    "web": "https://www.ieisystem.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604101821127298_1.pdf",
+    "reportTitle": "浪潮信息:2025年年度报告"
+  },
+  "万国数据": {
+    "issuer": "万国数据-SW",
+    "stocks": [
+      "HK:09698"
+    ],
+    "cninfo": "9900047075",
+    "hkId": 1000061808,
+    "full": "万国数据控股有限公司",
+    "web": "https://www.gds-services.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042905109_c.pdf",
+    "reportTitle": "2025 年度報告"
+  },
+  "恒宝股份": {
+    "issuer": "恒宝股份",
+    "stocks": [
+      "SZ:002104"
+    ],
+    "cninfo": "9900001841",
+    "full": "恒宝股份有限公司",
+    "web": "https://www.hengbao.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821590460_1.pdf",
+    "reportTitle": "恒宝股份:2025年年度报告"
+  },
+  "工商银行": {
+    "issuer": "工商银行",
+    "stocks": [
+      "SH:601398",
+      "HK:01398"
+    ],
+    "cninfo": "jjxt0000019",
+    "full": "中国工商银行股份有限公司",
+    "web": "https://www.icbc.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820813795_1.pdf",
+    "reportTitle": "工商银行:工商银行2025年度报告"
+  },
+  "招商银行": {
+    "issuer": "招商银行",
+    "stocks": [
+      "SH:600036",
+      "HK:03968"
+    ],
+    "cninfo": "gssh0600036",
+    "full": "招商银行股份有限公司",
+    "web": "https://www.cmbchina.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603271820811738_1.pdf",
+    "reportTitle": "招商银行:招商银行股份有限公司2025年度报告"
+  },
+  "孚日股份": {
+    "issuer": "孚日股份",
+    "stocks": [
+      "SZ:002083"
+    ],
+    "cninfo": "9900001342",
+    "full": "孚日集团股份有限公司",
+    "web": "https://www.sunvim.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604071821047486_1.pdf",
+    "reportTitle": "孚日股份:2025年年度报告"
+  },
+  "华住集团": {
+    "issuer": "华住集团-S",
+    "stocks": [
+      "HK:01179"
+    ],
+    "cninfo": "9900046577",
+    "hkId": 1000057656,
+    "full": "华住集团有限公司",
+    "web": "https://ir.hworld.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042403647_c.pdf",
+    "reportTitle": "2025年報"
+  },
+  "锦江酒店": {
+    "issuer": "锦江酒店",
+    "stocks": [
+      "SH:600754"
+    ],
+    "cninfo": "gssh0600754",
+    "full": "上海锦江国际酒店股份有限公司",
+    "web": "https://www.jinjianghotels.sh.cn/",
+    "report": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225048147.PDF",
+    "year": 2025,
+    "reportTitle": "2025 年年度报告"
+  },
+  "新东方": {
+    "issuer": "新东方-S",
+    "stocks": [
+      "HK:09901"
+    ],
+    "cninfo": "9900047176",
+    "hkId": 1000062749,
+    "full": "新东方教育科技集团",
+    "web": "https://www.neworiental.org/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092201153.pdf",
+    "year": 2026,
+    "reportTitle": "ANNUAL REPORT FOR FY2026"
+  },
+  "晨光股份": {
+    "issuer": "晨光股份",
+    "stocks": [
+      "SH:603899"
+    ],
+    "cninfo": "9900023662",
+    "full": "上海晨光文具股份有限公司",
+    "web": "https://www.mg-pen.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820929544_1.pdf",
+    "reportTitle": "晨光股份:上海晨光文具股份有限公司2025年年度报告"
+  },
+  "华测检测": {
+    "issuer": "华测检测",
+    "stocks": [
+      "SZ:300012"
+    ],
+    "cninfo": "9900008369",
+    "full": "华测检测认证集团股份有限公司",
+    "web": "https://www.cti-cert.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820862272_1.pdf",
+    "reportTitle": "华测检测:2025年年度报告"
+  },
+  "谱尼测试": {
+    "issuer": "谱尼测试",
+    "stocks": [
+      "SZ:300887"
+    ],
+    "cninfo": "9900041379",
+    "full": "谱尼测试集团股份有限公司",
+    "web": "https://www.ponytest.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821543081_1.pdf",
+    "reportTitle": "谱尼测试:2025年年度报告"
+  },
+  "豪威集团": {
+    "issuer": "豪威集团",
+    "stocks": [
+      "SH:603501",
+      "HK:00501"
+    ],
+    "cninfo": "9900030772",
+    "full": "豪威集成电路(集团)股份有限公司",
+    "web": "https://www.omnivision-group.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820863842_1.pdf",
+    "reportTitle": "豪威集团:2025年年度报告"
+  },
+  "中国电影": {
+    "issuer": "中国电影",
+    "stocks": [
+      "SH:600977"
+    ],
+    "cninfo": "9900024673",
+    "full": "中国电影产业集团股份有限公司",
+    "web": "https://www.zgdygf.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821303355_1.pdf",
+    "reportTitle": "中国电影:中国电影2025年年度报告"
+  },
+  "华策影视": {
+    "issuer": "华策影视",
+    "stocks": [
+      "SZ:300133"
+    ],
+    "cninfo": "9900013428",
+    "full": "浙江华策影视股份有限公司",
+    "web": "https://www.huacemedia.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821463139_1.pdf",
+    "reportTitle": "华策影视:2025年年度报告"
+  },
+  "共创草坪": {
+    "issuer": "共创草坪",
+    "stocks": [
+      "SH:605099"
+    ],
+    "cninfo": "9900039858",
+    "full": "江苏共创人造草坪股份有限公司",
+    "web": "https://www.ccgrass.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821685154_1.pdf",
+    "reportTitle": "共创草坪:2025年年度报告"
+  },
+  "中海油服": {
+    "issuer": "中海油服",
+    "stocks": [
+      "SH:601808",
+      "HK:02883"
+    ],
+    "cninfo": "9900003692",
+    "full": "中海油田服务股份有限公司",
+    "web": "https://www.cosl.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603241820725484_1.pdf",
+    "reportTitle": "中海油服:中海油服2025年年度报告"
+  },
+  "金正大": {
+    "issuer": "金正大",
+    "stocks": [
+      "SZ:002470"
+    ],
+    "cninfo": "9900014252",
+    "full": "金正大生态工程集团股份有限公司",
+    "web": "https://www.kingenta.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604221821454164_1.pdf",
+    "reportTitle": "金正大:2025年年度报告"
+  },
+  "安踏": {
+    "issuer": "安踏体育",
+    "stocks": [
+      "HK:02020"
+    ],
+    "cninfo": "gshk0002020",
+    "hkId": 16111,
+    "note": "按关联上市主体列示",
+    "full": "安踏体育用品有限公司",
+    "web": "https://www.anta.com/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900840.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "玉禾田": {
+    "issuer": "玉禾田",
+    "stocks": [
+      "SZ:300815"
+    ],
+    "cninfo": "gfbj0837848",
+    "full": "玉禾田环境发展集团股份有限公司",
+    "web": "https://www.eit-sz.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604281821666558_1.pdf",
+    "reportTitle": "玉禾田:2025年年度报告"
+  },
+  "海尔": {
+    "issuer": "海尔智家",
+    "stocks": [
+      "SH:600690",
+      "HK:06690"
+    ],
+    "cninfo": "gssh0600690",
+    "note": "按关联上市主体列示",
+    "full": "海尔智家股份有限公司",
+    "web": "https://smart-home.haier.com/cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820776754_1.pdf",
+    "reportTitle": "海尔智家:海尔智家股份有限公司2025年年度报告"
+  },
+  "海昌海洋公园": {
+    "issuer": "海昌海洋公园",
+    "stocks": [
+      "HK:02255"
+    ],
+    "cninfo": "9900028169",
+    "hkId": 102612,
+    "full": "海昌海洋公园控股有限公司",
+    "web": "https://www.haichangoceanpark.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042903412_c.pdf",
+    "reportTitle": "年度報告 2025"
+  },
+  "华侨城": {
+    "issuer": "华侨城A",
+    "stocks": [
+      "SZ:000069"
+    ],
+    "cninfo": "gssz0000069",
+    "note": "关联上市公司，集团与上市主体有区别",
+    "full": "深圳华侨城股份有限公司",
+    "web": "https://www.octholding.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820876202_1.pdf",
+    "reportTitle": "华侨城Ａ:2025年年度报告"
+  },
+  "中国人保财险": {
+    "issuer": "中国财险",
+    "stocks": [
+      "HK:02328"
+    ],
+    "cninfo": "gshk0002328",
+    "hkId": 6714,
+    "full": "中国人民财产保险股份有限公司",
+    "web": "https://property.picc.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0401/2026040101641_c.pdf",
+    "reportTitle": "2025年度報告"
+  },
+  "新大陆": {
+    "issuer": "新大陆",
+    "stocks": [
+      "SZ:000997"
+    ],
+    "cninfo": "gssz0000997",
+    "full": "新大陆数字技术股份有限公司",
+    "web": "https://dt.newland.com.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604241821559312_1.pdf",
+    "reportTitle": "新大陆:2025年年度报告"
+  },
+  "百富环球": {
+    "issuer": "百富环球",
+    "stocks": [
+      "HK:00327"
+    ],
+    "cninfo": "9900016910",
+    "hkId": 56792,
+    "full": "百富环球科技有限公司",
+    "web": "https://www.paxglobal.com.hk/",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0416/2026041600019.pdf",
+    "year": 2025,
+    "reportTitle": "ANNUAL REPORT 2025"
+  },
+  "中集集团": {
+    "issuer": "中集集团",
+    "stocks": [
+      "SZ:000039",
+      "HK:02039"
+    ],
+    "cninfo": "gssz0000039",
+    "full": "中国国际海运集装箱(集团)股份有限公司",
+    "web": "https://www.cimc.com/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603261820776638_1.pdf",
+    "reportTitle": "中集集团:2025年年度报告"
+  },
+  "胜狮货柜": {
+    "issuer": "胜狮货柜",
+    "stocks": [
+      "HK:00716"
+    ],
+    "cninfo": "gshk0000716",
+    "hkId": 1679,
+    "full": "胜狮货柜企业有限公司",
+    "web": "https://www.singamas.com/",
+    "year": 2025,
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401439_c.pdf",
+    "reportTitle": "2025年年報"
+  },
+  "分众传媒": {
+    "issuer": "分众传媒",
+    "stocks": [
+      "SZ:002027"
+    ],
+    "cninfo": "gssz0002027",
+    "full": "分众传媒信息技术股份有限公司",
+    "web": "https://www.focusmedia.cn/",
+    "year": 2025,
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604291821715431_1.pdf",
+    "reportTitle": "分众传媒:2025年年度报告"
+  },
+  "雅保": {
+    "issuer": "Albemarle",
+    "stocks": [
+      "NYSE:ALB"
+    ],
+    "web": "https://www.albemarle.com/",
+    "ir": "https://investors.albemarle.com/financials/annual-reports/default.aspx"
+  },
+  "淡水河谷": {
+    "issuer": "Vale",
+    "stocks": [
+      "NYSE:VALE",
+      "B3:VALE3"
+    ],
+    "web": "https://vale.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://vale.com/documents/d/guest/form-20-f-2025-en"
+  },
+  "青山控股": {
+    "issuer": "青山控股",
+    "stocks": [],
+    "web": "https://www.tssgroup.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "嘉能可": {
+    "issuer": "Glencore",
+    "stocks": [
+      "LSE:GLEN"
+    ],
+    "web": "https://www.glencore.com/",
+    "ir": "https://www.glencore.com/publications"
+  },
+  "海辰储能": {
+    "issuer": "海辰储能",
+    "stocks": [],
+    "web": "https://www.hithium.com/",
+    "note": "未确认独立上市代码"
+  },
+  "ATL": {
+    "issuer": "TDK",
+    "stocks": [
+      "TSE:6762"
+    ],
+    "web": "https://www.atlbattery.com/",
+    "note": "关联上市主体，代码属于TDK",
+    "ir": "https://www.tdk.com/en/ir/ir_library/annual/index.html"
+  },
+  "力拓": {
+    "issuer": "Rio Tinto",
+    "stocks": [
+      "LSE:RIO",
+      "NYSE:RIO"
+    ],
+    "web": "https://www.riotinto.com/",
+    "ir": "https://www.riotinto.com/invest/financial-news-performance"
+  },
+  "必和必拓": {
+    "issuer": "BHP",
+    "stocks": [
+      "ASX:BHP",
+      "NYSE:BHP"
+    ],
+    "web": "https://www.bhp.com/",
+    "ir": "https://www.bhp.com/investor-centre/reports-and-presentations/investor-resources"
+  },
+  "哈电集团": {
+    "issuer": "哈电集团",
+    "stocks": [],
+    "web": "https://www.harbin-electric.com/",
+    "note": "未确认独立上市代码"
+  },
+  "林德": {
+    "issuer": "Linde",
+    "stocks": [
+      "NASDAQ:LIN"
+    ],
+    "web": "https://www.linde.com/",
+    "ir": "https://www.linde.com/investors/financial-reports"
+  },
+  "环球晶圆": {
+    "issuer": "环球晶圆",
+    "stocks": [
+      "TPEX:6488"
+    ],
+    "web": "https://www.sas-globalwafers.com/",
+    "ir": "https://www.sas-globalwafers.com/en/investor/shareholder-service_en/"
+  },
+  "台积电": {
+    "issuer": "台积电",
+    "stocks": [
+      "TWSE:2330",
+      "NYSE:TSM"
+    ],
+    "web": "https://www.tsmc.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf"
+  },
+  "千住金属": {
+    "issuer": "千住金属",
+    "stocks": [],
+    "web": "https://www.senju.com/",
+    "note": "未确认独立上市代码"
+  },
+  "招金贵金属": {
+    "issuer": "烟台招金励福贵金属",
+    "stocks": [],
+    "web": "https://www.zjlifu.com/",
+    "note": "主体或上市状态待核实"
+  },
+  "田中贵金属": {
+    "issuer": "田中贵金属",
+    "stocks": [],
+    "web": "https://www.tanaka.co.jp/",
+    "note": "未确认独立上市代码"
+  },
+  "华为": {
+    "issuer": "华为",
+    "stocks": [],
+    "web": "https://www.huawei.com/",
+    "note": "未确认独立上市代码",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.huawei.com/cn/annual-report/2025"
+  },
+  "Apple": {
+    "issuer": "Apple Inc.",
+    "stocks": [
+      "NASDAQ:AAPL"
+    ],
+    "web": "https://www.apple.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+  },
+  "惠普": {
+    "issuer": "HP Inc.",
+    "stocks": [
+      "NYSE:HPQ"
+    ],
+    "web": "https://www.hp.com/",
+    "ir": "https://investor.hp.com/financials/annual-reports-proxies/default.aspx"
+  },
+  "一汽集团": {
+    "issuer": "一汽集团",
+    "stocks": [],
+    "web": "https://www.faw.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "凤铝铝业": {
+    "issuer": "凤铝铝业",
+    "stocks": [],
+    "web": "https://www.fenglu-alu.com/",
+    "note": "未确认独立上市代码"
+  },
+  "株洲钻石": {
+    "issuer": "中钨高新",
+    "stocks": [
+      "SZ:000657"
+    ],
+    "web": "https://www.zccct.com/",
+    "note": "关联上市主体，代码属于中钨高新",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821588866_1.pdf",
+    "year": 2025,
+    "reportTitle": "中钨高新:2025年年度报告"
+  },
+  "South32": {
+    "issuer": "South32",
+    "stocks": [
+      "ASX:S32",
+      "LSE:S32"
+    ],
+    "web": "https://www.south32.net/",
+    "year": 2023,
+    "reportTitle": "2023 财年报告",
+    "report": "https://www.annualreports.com/HostedData/AnnualReportArchive/s/LSE_S32_2023.pdf"
+  },
+  "Lhoist": {
+    "issuer": "Lhoist",
+    "stocks": [],
+    "web": "https://www.lhoist.com/",
+    "note": "未确认独立上市代码"
+  },
+  "Carmeuse": {
+    "issuer": "Carmeuse",
+    "stocks": [],
+    "web": "https://www.carmeuse.com/",
+    "note": "未确认独立上市代码"
+  },
+  "国家电网": {
+    "issuer": "国家电网",
+    "stocks": [],
+    "web": "https://www.sgcc.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "南方电网": {
+    "issuer": "南方电网",
+    "stocks": [],
+    "web": "https://www.csg.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "壳牌": {
+    "issuer": "Shell",
+    "stocks": [
+      "LSE:SHEL",
+      "NYSE:SHEL"
+    ],
+    "web": "https://www.shell.com/",
+    "ir": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-plc-publishes-2025-annual-report-and-accounts.html"
+  },
+  "国家管网": {
+    "issuer": "国家管网",
+    "stocks": [],
+    "web": "https://www.pipechina.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "西门子能源": {
+    "issuer": "西门子能源",
+    "stocks": [
+      "XETRA:ENR"
+    ],
+    "web": "https://www.siemens-energy.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://assets.siemens-energy.com/dam/32b27e9a-af91-4915-8b51-b3af012d0d98/A-Siemens_Energy_Annual_Report_2025-pdf_Original%20file.pdf"
+  },
+  "国家电投": {
+    "issuer": "国家电投",
+    "stocks": [],
+    "web": "https://www.spic.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "沙特阿美": {
+    "issuer": "沙特阿美",
+    "stocks": [
+      "TADAWUL:2222"
+    ],
+    "web": "https://www.aramco.com/",
+    "ir": "https://www.aramco.com/en/investors/reports-and-presentations"
+  },
+  "丰田汽车": {
+    "issuer": "丰田汽车",
+    "stocks": [
+      "TSE:7203",
+      "NYSE:TM"
+    ],
+    "web": "https://global.toyota/",
+    "ir": "https://global.toyota/en/ir/library/annual/archives/"
+  },
+  "陶氏": {
+    "issuer": "Dow Inc.",
+    "stocks": [
+      "NYSE:DOW"
+    ],
+    "web": "https://www.dow.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.sec.gov/Archives/edgar/data/29915/000175178826000018/dow-20251231.htm"
+  },
+  "利安德巴赛尔": {
+    "issuer": "LyondellBasell",
+    "stocks": [
+      "NYSE:LYB"
+    ],
+    "web": "https://www.lyondellbasell.com/",
+    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/"
+  },
+  "中萤集团": {
+    "issuer": "中萤集团",
+    "stocks": [],
+    "note": "主体或上市状态待核实"
+  },
+  "湖南有色": {
+    "issuer": "湖南有色",
+    "stocks": [],
+    "web": "https://hng.minmetals.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "中粮集团": {
+    "issuer": "中粮集团",
+    "stocks": [],
+    "web": "https://www.cofco.com/",
+    "note": "未确认独立上市代码"
+  },
+  "吉林燃料乙醇": {
+    "issuer": "吉林燃料乙醇",
+    "stocks": [],
+    "note": "主体或上市状态待核实"
+  },
+  "斯凯孚": {
+    "issuer": "SKF",
+    "stocks": [
+      "STO:SKF-B"
+    ],
+    "web": "https://www.skf.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://cdn.skfmediahub.skf.com/api/public/096ee325b273e74a/pdf_preview_medium/SKF_ASR_2025_ENG_locked_pdf_preview_medium.pdf"
+  },
+  "人本集团": {
+    "issuer": "人本集团",
+    "stocks": [],
+    "web": "https://www.cugroup.com/",
+    "note": "未确认独立上市代码"
+  },
+  "圣戈班": {
+    "issuer": "Saint-Gobain",
+    "stocks": [
+      "EPA:SGO"
+    ],
+    "web": "https://www.saint-gobain.com/",
+    "ir": "https://www.saint-gobain.com/en/finance/regulated-information/universal-registration-document-including-annual-financial-report"
+  },
+  "远兴能源": {
+    "issuer": "博源化工",
+    "stocks": [
+      "SZ:000683"
+    ],
+    "full": "内蒙古博源化工股份有限公司",
+    "cninfo": "gssz0000683",
+    "note": "图中使用历史名称",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225131777.PDF",
+    "web": "https://www.berunchem.com/"
+  },
+  "桂格": {
+    "issuer": "百事公司",
+    "stocks": [
+      "NASDAQ:PEP"
+    ],
+    "web": "https://www.quakeroats.com/",
+    "note": "关联上市主体，代码属于百事公司",
+    "ir": "https://www.pepsico.com/en/investors/annual-reports-proxy-information"
+  },
+  "五得利": {
+    "issuer": "五得利",
+    "stocks": [],
+    "web": "https://www.wudeli.com/",
+    "note": "未确认独立上市代码"
+  },
+  "宾堡": {
+    "issuer": "Grupo Bimbo",
+    "stocks": [
+      "BMV:BIMBOA"
+    ],
+    "web": "https://www.grupobimbo.com/",
+    "ir": "https://www.grupobimbo.com/index.php/en/investors"
+  },
+  "鲁洲生物": {
+    "issuer": "鲁洲生物",
+    "stocks": [],
+    "note": "主体或上市状态待核实",
+    "web": "https://www.luzhoufood.com/en"
+  },
+  "雀巢": {
+    "issuer": "Nestlé",
+    "stocks": [
+      "SIX:NESN"
+    ],
+    "web": "https://www.nestle.com/",
+    "ir": "https://www.nestle.com/about/documents-reports"
+  },
+  "达利食品": {
+    "issuer": "达利食品",
+    "stocks": [],
+    "web": "https://www.dali-group.com/",
+    "note": "曾在香港上市，已退市"
+  },
+  "九三集团": {
+    "issuer": "九三集团",
+    "stocks": [],
+    "web": "https://www.93.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "鲁花集团": {
+    "issuer": "鲁花集团",
+    "stocks": [],
+    "web": "https://www.luhua.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "胡姬花": {
+    "issuer": "金龙鱼",
+    "stocks": [
+      "SZ:300999"
+    ],
+    "web": "https://www.yihaikerry.net.cn/",
+    "note": "关联上市主体，代码属于金龙鱼",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821300352_1.pdf",
+    "year": 2025,
+    "reportTitle": "金龙鱼:2025年年度报告"
+  },
+  "恒都农业": {
+    "issuer": "恒都农业",
+    "stocks": [],
+    "web": "https://www.hdnychina.com/",
+    "note": "未确认独立上市代码"
+  },
+  "安佳": {
+    "issuer": "安佳",
+    "stocks": [],
+    "web": "https://www.anchorfoodprofessionals.com/",
+    "note": "恒天然旗下品牌，未列独立股票代码"
+  },
+  "恒天然": {
+    "issuer": "Fonterra",
+    "stocks": [
+      "NZX:FCG"
+    ],
+    "web": "https://www.fonterra.com/",
+    "note": "合作社股份，交易资格受限",
+    "ir": "https://www.fonterra.com/nz/en/investors/financial-reports-and-farmgate-milk-price.html"
+  },
+  "桂林三养": {
+    "issuer": "桂林三养",
+    "stocks": [],
+    "note": "主体或上市状态待核实",
+    "source": "https://www.zaotun.com/idsanyang666/"
+  },
+  "思念食品": {
+    "issuer": "思念食品",
+    "stocks": [],
+    "web": "https://www.synear.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "汇源": {
+    "issuer": "汇源",
+    "stocks": [],
+    "web": "https://www.huiyuan.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "澳粮集团": {
+    "issuer": "GrainCorp",
+    "stocks": [
+      "ASX:GNC"
+    ],
+    "web": "https://www.graincorp.com.au/",
+    "year": 2026,
+    "reportTitle": "2026 财年报告",
+    "report": "https://www.graincorp.com.au/wp-content/uploads/2026/11/GrainCorp-FY26-Annual-Report.pdf"
+  },
+  "后谷咖啡": {
+    "issuer": "后谷咖啡",
+    "stocks": [],
+    "web": "https://www.hogoodcoffee.com/",
+    "note": "未确认独立上市代码"
+  },
+  "星巴克": {
+    "issuer": "Starbucks",
+    "stocks": [
+      "NASDAQ:SBUX"
+    ],
+    "web": "https://www.starbucks.com/",
+    "ir": "https://investor.starbucks.com/financials/annual-reports/default.aspx"
+  },
+  "瑞幸咖啡": {
+    "issuer": "Luckin Coffee",
+    "stocks": [
+      "OTC:LKNCY"
+    ],
+    "web": "https://www.luckincoffee.com/",
+    "ir": "https://investor.luckincoffee.com/financial-information/annual-reports"
+  },
+  "麦斯威尔": {
+    "issuer": "Kraft Heinz",
+    "stocks": [
+      "NASDAQ:KHC"
+    ],
+    "note": "按美国品牌所属上市公司列示，各市场品牌权属可能不同",
+    "web": "https://www.kraftheinz.com/maxwell-house",
+    "ir": "https://ir.kraftheinzcompany.com/"
+  },
+  "魏桥纺织": {
+    "issuer": "魏桥纺织",
+    "stocks": [],
+    "web": "https://www.wqfz.com/",
+    "note": "曾在香港上市，已退市"
+  },
+  "芬林集团": {
+    "issuer": "芬林集团",
+    "stocks": [],
+    "web": "https://www.metsagroup.com/",
+    "note": "未确认独立上市代码",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.metsagroup.com/globalassets/metsa-group/documents/investors/financial-reporting/annual-reports/2025/metsa-group-annual-review-2025.pdf"
+  },
+  "斯道拉恩索": {
+    "issuer": "Stora Enso",
+    "stocks": [
+      "HEL:STERV"
+    ],
+    "web": "https://www.storaenso.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.storaenso.com/-/media/documents/download-center/documents/annual-reports/2025/storaenso_annual_report_2025.pdf"
+  },
+  "Suzano": {
+    "issuer": "Suzano",
+    "stocks": [
+      "B3:SUZB3",
+      "NYSE:SUZ"
+    ],
+    "web": "https://www.suzano.com.br/",
+    "ir": "https://ir.suzano.com.br/Portuguese/Arquivamentos/Documentos-entregues-a-SEC/default.aspx"
+  },
+  "千年舟": {
+    "issuer": "千年舟",
+    "stocks": [],
+    "web": "https://www.treezogroup.com/",
+    "note": "未确认独立上市代码"
+  },
+  "安姆科": {
+    "issuer": "Amcor",
+    "stocks": [
+      "NYSE:AMCR"
+    ],
+    "web": "https://www.amcor.com/",
+    "ir": "https://www.amcor.com/investors/financial-information"
+  },
+  "康宁": {
+    "issuer": "Corning",
+    "stocks": [
+      "NYSE:GLW"
+    ],
+    "web": "https://www.corning.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.corning.com/media/worldwide/global/documents/corning_10-k_2025.pdf"
+  },
+  "肖特": {
+    "issuer": "肖特",
+    "stocks": [],
+    "web": "https://www.schott.com/",
+    "note": "未确认独立上市代码",
+    "ir": "https://www.schott.com/en-us/about-us/company/annual-report"
+  },
+  "沧州四星": {
+    "issuer": "沧州四星",
+    "stocks": [],
+    "web": "https://www.czsx.com/",
+    "note": "主体或上市状态待核实"
+  },
+  "巴塞尔": {
+    "issuer": "利安德巴赛尔",
+    "stocks": [
+      "NYSE:LYB"
+    ],
+    "web": "https://www.lyondellbasell.com/",
+    "note": "关联上市主体，代码属于利安德巴赛尔",
+    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/"
+  },
+  "BD": {
+    "issuer": "Becton Dickinson",
+    "stocks": [
+      "NYSE:BDX"
+    ],
+    "web": "https://www.bd.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.sec.gov/Archives/edgar/data/10795/000001079525000099/bdx-20250930.htm"
+  },
+  "扬子江船业": {
+    "issuer": "扬子江船业",
+    "stocks": [
+      "SGX:BS6"
+    ],
+    "web": "https://www.yzjship.com/",
+    "ir": "https://www.yzjship.com/en/inv.html"
+  },
+  "马士基": {
+    "issuer": "A.P. Moller–Maersk",
+    "stocks": [
+      "CPH:MAERSK-B"
+    ],
+    "web": "https://www.maersk.com/",
+    "ir": "https://investor.maersk.com/financials/financial-reports"
+  },
+  "中国商飞": {
+    "issuer": "中国商飞",
+    "stocks": [],
+    "web": "https://www.comac.cc/",
+    "note": "未确认独立上市代码"
+  },
+  "空客": {
+    "issuer": "Airbus",
+    "stocks": [
+      "EPA:AIR"
+    ],
+    "web": "https://www.airbus.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.airbus.com/sites/default/files/2026-02/airbus_fy_2025_financial_statements_1.pdf"
+  },
+  "顺丰冷运": {
+    "issuer": "顺丰控股",
+    "stocks": [
+      "SZ:002352"
+    ],
+    "web": "https://www.sf-express.com/",
+    "note": "关联上市主体，代码属于顺丰控股",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820870054_1.pdf",
+    "year": 2025,
+    "reportTitle": "顺丰控股:2025年年度报告"
+  },
+  "盒马": {
+    "issuer": "阿里巴巴",
+    "stocks": [
+      "HK:09988",
+      "NYSE:BABA"
+    ],
+    "web": "https://www.freshippo.com/",
+    "note": "关联上市主体，代码属于阿里巴巴",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800844.pdf",
+    "year": 2026,
+    "reportTitle": "FISCAL YEAR 2026 ANNUAL REPORT"
+  },
+  "小天鹅": {
+    "issuer": "美的集团",
+    "stocks": [
+      "SZ:000333"
+    ],
+    "web": "https://www.littleswan.com/",
+    "note": "关联上市主体，代码属于美的集团",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820893096_1.pdf",
+    "year": 2025,
+    "reportTitle": "美的集团:2025年年度报告"
+  },
+  "艾美特": {
+    "issuer": "艾美特",
+    "stocks": [],
+    "web": "https://www.airmate-china.com/",
+    "note": "未确认独立上市代码"
+  },
+  "Pelagia": {
+    "issuer": "Pelagia",
+    "stocks": [],
+    "web": "https://www.pelagia.com/",
+    "note": "未确认独立上市代码"
+  },
+  "丰益国际": {
+    "issuer": "Wilmar International",
+    "stocks": [
+      "SGX:F34"
+    ],
+    "web": "https://www.wilmar-international.com/",
+    "ir": "https://ir-media.wilmar-international.com/shareholders-meetings"
+  },
+  "金光集团": {
+    "issuer": "金光集团",
+    "stocks": [],
+    "web": "https://www.sinarmas.com/",
+    "note": "未确认独立上市代码"
+  },
+  "Kernel": {
+    "issuer": "Kernel Holding",
+    "stocks": [
+      "WSE:KER"
+    ],
+    "web": "https://www.kernel.ua/",
+    "year": 2024,
+    "reportTitle": "2024 财年报告",
+    "report": "https://www.kernel.ua/wp-content/uploads/2024/10/FY2024_Kernel_Annual_Report.pdf"
+  },
+  "南德糖业": {
+    "issuer": "Südzucker",
+    "stocks": [
+      "XETRA:SZU"
+    ],
+    "web": "https://www.suedzucker.de/",
+    "year": 2023,
+    "reportTitle": "2023 财年报告",
+    "report": "https://www.annualreports.com/HostedData/AnnualReportArchive/S/Suedzucker-ag_2023.pdf"
+  },
+  "徐福记": {
+    "issuer": "雀巢",
+    "stocks": [
+      "SIX:NESN"
+    ],
+    "web": "https://www.hsufuchifoods.com/",
+    "note": "关联上市主体，代码属于雀巢",
+    "ir": "https://www.nestle.com/about/documents-reports"
+  },
+  "北京自来水集团": {
+    "issuer": "北京自来水集团",
+    "stocks": [],
+    "web": "https://www.bjwatergroup.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "上海城投水务": {
+    "issuer": "上海城投水务",
+    "stocks": [],
+    "web": "https://www.shanghaiwater.com/",
+    "note": "未确认独立上市代码"
+  },
+  "宝武集团": {
+    "issuer": "宝武集团",
+    "stocks": [],
+    "web": "https://www.baowugroup.com/",
+    "note": "未确认独立上市代码"
+  },
+  "沙钢集团": {
+    "issuer": "沙钢集团",
+    "stocks": [],
+    "web": "https://www.sha-steel.com/",
+    "note": "未确认独立上市代码"
+  },
+  "中建科工": {
+    "issuer": "中国建筑",
+    "stocks": [
+      "SH:601668"
+    ],
+    "web": "https://sstr.cscec.com/",
+    "note": "关联上市主体，代码属于中国建筑",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307537_1.pdf",
+    "year": 2025,
+    "reportTitle": "中国建筑:中国建筑股份有限公司2025年年度报告"
+  },
+  "中铁大桥局": {
+    "issuer": "中国中铁",
+    "stocks": [
+      "SH:601390"
+    ],
+    "web": "https://www.ztmbec.com/",
+    "note": "关联上市主体，代码属于中国中铁",
+    "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820866586_1.pdf",
+    "year": 2025,
+    "reportTitle": "中国中铁:中国中铁2025年年度报告"
+  },
+  "施耐德电气": {
+    "issuer": "Schneider Electric",
+    "stocks": [
+      "EPA:SU"
+    ],
+    "web": "https://www.se.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.se.com/us/en/download/document/2025-URD/"
+  },
+  "攀钢": {
+    "issuer": "攀钢",
+    "stocks": [],
+    "web": "https://www.pzsteel.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "中国国家铁路集团": {
+    "issuer": "中国国家铁路集团",
+    "stocks": [],
+    "web": "https://www.china-railway.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "贝卡尔特": {
+    "issuer": "Bekaert",
+    "stocks": [
+      "EBR:BEKB"
+    ],
+    "web": "https://www.bekaert.com/",
+    "ir": "https://www.bekaert.com/en/investors"
+  },
+  "江苏兴达": {
+    "issuer": "兴达国际",
+    "stocks": [
+      "HK:01899"
+    ],
+    "web": "https://www.xingda.com.cn/",
+    "note": "关联上市主体，代码属于兴达国际",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042900694.pdf",
+    "year": 2025,
+    "reportTitle": "Annual Report 2025"
+  },
+  "米其林": {
+    "issuer": "Michelin",
+    "stocks": [
+      "EPA:ML"
+    ],
+    "web": "https://www.michelin.com/",
+    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales"
+  },
+  "驰加": {
+    "issuer": "米其林",
+    "stocks": [
+      "EPA:ML"
+    ],
+    "web": "https://www.michelin.com.cn/",
+    "note": "关联上市主体，代码属于米其林",
+    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales"
+  },
+  "中国邮政": {
+    "issuer": "中国邮政",
+    "stocks": [],
+    "web": "https://www.chinapost.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "诺贝丽斯": {
+    "issuer": "Hindalco",
+    "stocks": [
+      "NSE:HINDALCO"
+    ],
+    "web": "https://www.novelis.com/",
+    "note": "代码属于母公司 Hindalco，财报为 Novelis 自身文件",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://investors.novelis.com/sec-filings/all-sec-filings/content/0001304280-25-000023/0001304280-25-000023.pdf"
+  },
+  "喜利得": {
+    "issuer": "喜利得",
+    "stocks": [],
+    "web": "https://www.hilti.com/",
+    "note": "未确认独立上市代码",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://reports.hilti.group/2025/financial-performance"
+  },
+  "博世": {
+    "issuer": "博世",
+    "stocks": [],
+    "web": "https://www.bosch.com/",
+    "note": "未确认独立上市代码",
+    "ir": "https://www.bosch.com/company/investor-relations/"
+  },
+  "阿里云": {
+    "issuer": "阿里巴巴",
+    "stocks": [
+      "HK:09988",
+      "NYSE:BABA"
+    ],
+    "web": "https://www.aliyun.com/",
+    "note": "关联上市主体，代码属于阿里巴巴",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800844.pdf",
+    "year": 2026,
+    "reportTitle": "FISCAL YEAR 2026 ANNUAL REPORT"
+  },
+  "亚马逊云科技": {
+    "issuer": "Amazon",
+    "stocks": [
+      "NASDAQ:AMZN"
+    ],
+    "web": "https://aws.amazon.com/",
+    "note": "关联上市主体，代码属于Amazon",
+    "ir": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000004-index.html"
+  },
+  "世纪互联": {
+    "issuer": "世纪互联",
+    "stocks": [
+      "NASDAQ:VNET"
+    ],
+    "web": "https://www.vnet.com/",
+    "ir": "https://ir.vnet.com/financial-information/annual-reports"
+  },
+  "捷德": {
+    "issuer": "捷德",
+    "stocks": [],
+    "web": "https://www.gi-de.com/",
+    "note": "未确认独立上市代码"
+  },
+  "洁丽雅": {
+    "issuer": "洁丽雅",
+    "stocks": [],
+    "web": "https://www.gracechina.com/",
+    "note": "未确认独立上市代码"
+  },
+  "UPM": {
+    "issuer": "UPM-Kymmene",
+    "stocks": [
+      "HEL:UPM"
+    ],
+    "web": "https://www.upm.com/",
+    "ir": "https://www.upm.com/investors/reports-and-presentations/"
+  },
+  "人民教育出版社": {
+    "issuer": "人民教育出版社",
+    "stocks": [],
+    "web": "https://www.pep.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "人民文学出版社": {
+    "issuer": "人民文学出版社",
+    "stocks": [],
+    "note": "未确认独立上市代码",
+    "source": "https://www.nppa.gov.cn/data/tsyx/202406/t20240621_852712.html"
+  },
+  "得力集团": {
+    "issuer": "得力集团",
+    "stocks": [],
+    "web": "https://www.deliworld.com/",
+    "note": "未确认独立上市代码"
+  },
+  "联合国儿童基金会": {
+    "issuer": "联合国儿童基金会",
+    "stocks": [],
+    "web": "https://www.unicef.org/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "亚太森博": {
+    "issuer": "亚太森博",
+    "stocks": [],
+    "web": "https://www.asiasymbol.com/",
+    "note": "未确认独立上市代码"
+  },
+  "中央国家机关政府采购中心": {
+    "issuer": "中央国家机关政府采购中心",
+    "stocks": [],
+    "web": "https://www.zycg.gov.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "平顶山市委编办": {
+    "issuer": "平顶山市委编办",
+    "stocks": [],
+    "note": "机构或组织，未列股票代码",
+    "source": "https://czj.pds.gov.cn/upload/files/2026/3/2026%E5%B9%B4%E4%B8%AD%E5%85%B1%E5%B9%B3%E9%A1%B6%E5%B1%B1%E5%B8%82%E5%A7%94%E6%9C%BA%E6%9E%84%E7%BC%96%E5%88%B6%E5%A7%94%E5%91%98%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4%EF%BC%88%E6%9C%AC%E7%BA%A7%EF%BC%89%E5%8D%95%E4%BD%8D%E9%A2%84%E7%AE%97.pdf#page=26"
+  },
+  "河北省政协": {
+    "issuer": "河北省政协",
+    "stocks": [],
+    "web": "https://www.hebzx.gov.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "平顶山市社会保险中心": {
+    "issuer": "平顶山市社会保险中心",
+    "stocks": [],
+    "note": "机构或组织，未列股票代码",
+    "source": "https://czj.pds.gov.cn/upload/files/2025/3/2025%E5%B9%B4%E5%B9%B3%E9%A1%B6%E5%B1%B1%E5%B8%82%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%92%8C%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E5%B1%80%E9%83%A8%E9%97%A8%E9%A2%84%E7%AE%97.pdf#page=40"
+  },
+  "蜀牛": {
+    "issuer": "蜀牛",
+    "stocks": [],
+    "web": "https://www.scshubo.com/",
+    "note": "未确认独立上市代码"
+  },
+  "和睦家医疗": {
+    "issuer": "和睦家医疗",
+    "stocks": [],
+    "web": "https://www.ufh.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "索尼": {
+    "issuer": "Sony Group",
+    "stocks": [
+      "TSE:6758",
+      "NYSE:SONY"
+    ],
+    "web": "https://www.sony.com/",
+    "ir": "https://www.sony.com/en/SonyInfo/IR/library/corporatereport/"
+  },
+  "佳能": {
+    "issuer": "Canon",
+    "stocks": [
+      "TSE:7751"
+    ],
+    "web": "https://global.canon/",
+    "ir": "https://global.canon/en/ir/library/"
+  },
+  "FieldTurf": {
+    "issuer": "FieldTurf",
+    "stocks": [],
+    "web": "https://fieldturf.com/",
+    "note": "未确认独立上市代码"
+  },
+  "SLB": {
+    "issuer": "SLB",
+    "stocks": [
+      "NYSE:SLB"
+    ],
+    "web": "https://www.slb.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm"
+  },
+  "依云": {
+    "issuer": "达能",
+    "stocks": [
+      "EPA:BN"
+    ],
+    "web": "https://www.evian.com/",
+    "note": "关联上市主体，代码属于达能",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/urd2025.pdf"
+  },
+  "北京排水集团": {
+    "issuer": "北京排水集团",
+    "stocks": [],
+    "web": "https://www.bdc.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "大疆创新": {
+    "issuer": "大疆创新",
+    "stocks": [],
+    "web": "https://www.dji.com/",
+    "note": "未确认独立上市代码"
+  },
+  "湖北省自然资源厅": {
+    "issuer": "湖北省自然资源厅",
+    "stocks": [],
+    "web": "https://zrzyt.hubei.gov.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "全国农技推广中心": {
+    "issuer": "全国农技推广中心",
+    "stocks": [],
+    "web": "https://www.natesc.org.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "SWM": {
+    "issuer": "SWM",
+    "stocks": [],
+    "web": "https://www.swmintl.com/",
+    "note": "主体或上市状态待核实"
+  },
+  "上海烟草集团": {
+    "issuer": "上海烟草集团",
+    "stocks": [],
+    "note": "上海烟草集团，未确认独立股票代码",
+    "web": "https://www.sh.tobacco.gov.cn/"
+  },
+  "阿迪达斯": {
+    "issuer": "adidas",
+    "stocks": [
+      "XETRA:ADS"
+    ],
+    "web": "https://www.adidas-group.com/",
+    "year": 2025,
+    "reportTitle": "2025 财年报告",
+    "report": "https://www.report.adidas-group.com/2025/en/services/downloads.html"
+  },
+  "杜邦": {
+    "issuer": "DuPont",
+    "stocks": [
+      "NYSE:DD"
+    ],
+    "web": "https://www.dupont.com/",
+    "ir": "https://www.investors.dupont.com/investors/dupont-investors/filings-and-reports/"
+  },
+  "卡赫": {
+    "issuer": "卡赫",
+    "stocks": [],
+    "web": "https://www.kaercher.com/",
+    "note": "未确认独立上市代码"
+  },
+  "伊莱克斯": {
+    "issuer": "Electrolux",
+    "stocks": [
+      "STO:ELUX-B"
+    ],
+    "web": "https://www.electroluxgroup.com/",
+    "ir": "https://www.electroluxgroup.com/en/category/investor-relations/"
+  },
+  "福奈特": {
+    "issuer": "福奈特",
+    "stocks": [],
+    "web": "https://www.fornet.com.cn/",
+    "note": "未确认独立上市代码"
+  },
+  "新蔡县中心敬老院": {
+    "issuer": "新蔡县中心敬老院",
+    "stocks": [],
+    "note": "机构或组织，未列股票代码",
+    "source": "https://pdsyx.zfcg.henan.gov.cn/cmsweb81e27e/xincai/rootfiles/2025/08/28/d315d48e5fa1432faa651a11c1ce91e8.pdf#page=14"
+  },
+  "上海期货交易所": {
+    "issuer": "上海期货交易所",
+    "stocks": [],
+    "web": "https://www.shfe.com.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "平安产险": {
+    "issuer": "中国平安",
+    "stocks": [
+      "SH:601318",
+      "HK:02318"
+    ],
+    "web": "https://property.pingan.com/",
+    "note": "关联上市主体，代码属于中国平安",
+    "ir": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=601318&orgId=9900002221"
+  },
+  "银联商务": {
+    "issuer": "银联商务",
+    "stocks": [],
+    "web": "https://www.chinaums.com/",
+    "note": "未确认独立上市代码"
+  },
+  "Stripe": {
+    "issuer": "Stripe",
+    "stocks": [],
+    "web": "https://stripe.com/",
+    "note": "未确认独立上市代码"
+  },
+  "中远海运": {
+    "issuer": "中远海运",
+    "stocks": [],
+    "web": "https://www.coscoshipping.com/",
+    "note": "未确认独立上市代码"
+  },
+  "雅昌文化": {
+    "issuer": "雅昌文化",
+    "stocks": [],
+    "web": "https://www.artron.net/",
+    "note": "未确认独立上市代码"
+  },
+  "沈阳师范大学图书馆": {
+    "issuer": "沈阳师范大学图书馆",
+    "stocks": [],
+    "web": "https://lib.synu.edu.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "石家庄暖阳被服有限公司": {
+    "issuer": "石家庄暖阳被服有限公司",
+    "stocks": [],
+    "note": "主体或上市状态待核实",
+    "source": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261030_27591044.htm"
+  },
+  "中国红十字会总会机关服务中心": {
+    "issuer": "中国红十字会总会机关服务中心",
+    "stocks": [],
+    "web": "https://www.redcross.org.cn/",
+    "note": "机构或组织，未列股票代码"
+  },
+  "茨竹乡五四村村民委员会": {
+    "issuer": "茨竹乡五四村村民委员会",
+    "stocks": [],
+    "note": "机构或组织，未列股票代码",
+    "source": "https://www.muchuan.gov.cn/mcx/gggs/870055600267397.html"
+  },
+  "鸡西龙鑫碳素": {
+    "issuer": "鸡西龙鑫碳素有限公司",
+    "stocks": [],
+    "note": "未确认独立上市代码",
+    "source": "https://cn.hljyunexpo.com/index.php?homepage=xth56"
+  }
+}
