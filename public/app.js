@@ -23,7 +23,7 @@ function sample(name){
   const {tile}=materials[name]
   if(isNaN(+tile))return '<span class="sample symbol">'+ic(tile,31)+'</span>'
   const size=tile<16?4:5, i=tile<16?+tile:+tile-16
-  return `<span class="sample" style="background-image:url(./assets/${size===4?'materials':'industries'}.png);background-size:${size*100}%;background-position:${(i%size)*100/(size-1)}% ${Math.floor(i/size)*100/(size-1)}%"></span>`
+  return `<span class="sample" style="background-image:url(./assets/${size===4?'materials':'industries'}.webp);background-size:${size*100}%;background-position:${(i%size)*100/(size-1)}% ${Math.floor(i/size)*100/(size-1)}%"></span>`
 }
 const $main=$('main'),modal=$('dialog')
 let data,stats={},chain=chains[0],selected=chain.focus,active=0,view='graph',zoom=1,full=false,expanded=new Set([0])
