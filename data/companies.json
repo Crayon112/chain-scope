@@ -1605,7 +1605,9 @@
     "year": 2025,
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821302943_1.pdf",
     "reportTitle": "潞化科技:山西潞安化工科技股份有限公司2025年年度报告",
-    "web": "https://www.luanhn.com/"
+    "web": "https://www.ymhg.com.cn/",
+    "webLabel": "历史披露网址",
+    "source": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600691"
   },
   "新洋丰": {
     "issuer": "新洋丰",
@@ -1894,7 +1896,9 @@
     "web": "https://www.citicsteel.com/",
     "year": 2025,
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202603161820584277_1.pdf",
-    "reportTitle": "中信特钢:2025年年度报告"
+    "reportTitle": "中信特钢:2025年年度报告",
+    "webLabel": "年报披露网址",
+    "note": "按年报记录网址，检查时网页显示同集团贸易公司名称。"
   },
   "抚顺特钢": {
     "issuer": "抚顺特钢",
@@ -2074,9 +2078,12 @@
     "hkId": 1000013225,
     "full": "长沙远大住宅工业集团股份有限公司",
     "web": "https://www.bhome.com.cn/",
-    "note": "最新年度报告待核实，存在延迟披露情况。",
+    "note": "收录 2023 年历史报告。后续披露及交易状态须查看港交所公告。",
     "ir": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh&market=SEHK&stockId=1000013225",
-    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0903/2025090302041_c.pdf"
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0903/2025090302041_c.pdf",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0328/2024032800615.pdf",
+    "year": 2023,
+    "reportTitle": "远大住工 · 2023 年度报告"
   },
   "筑友智造": {
     "issuer": "筑友智造科技",
@@ -2494,10 +2501,10 @@
     ],
     "cninfo": "gssh0600359",
     "full": "新疆塔里木农业综合开发股份有限公司",
-    "web": "https://www.xnkf.com/",
     "year": 2025,
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604091821096838_1.pdf",
-    "reportTitle": "新农开发:新疆塔里木农业综合开发股份有限公司2025年年度报告"
+    "reportTitle": "新农开发:新疆塔里木农业综合开发股份有限公司2025年年度报告",
+    "note": "2025 年报中公司网址列为不适用，以下提供发行人公告入口。"
   },
   "新赛股份": {
     "issuer": "新赛股份",
@@ -3023,7 +3030,8 @@
     "web": "https://www.cofcotunhe.com/",
     "year": 2025,
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604271821639048_1.pdf",
-    "reportTitle": "中粮糖业:中粮糖业控股股份有限公司2025年年度报告"
+    "reportTitle": "中粮糖业:中粮糖业控股股份有限公司2025年年度报告",
+    "source": "https://www.cofco.com/cn/investors/cofcotunhe/"
   },
   "旺旺": {
     "issuer": "中国旺旺",
@@ -3711,7 +3719,10 @@
       "NYSE:ALB"
     ],
     "web": "https://www.albemarle.com/",
-    "ir": "https://investors.albemarle.com/financials/annual-reports/default.aspx"
+    "ir": "https://investors.albemarle.com/financials/annual-reports/default.aspx",
+    "report": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+    "year": 2025,
+    "reportTitle": "Albemarle · 2025 Form 10-K"
   },
   "淡水河谷": {
     "issuer": "Vale",
@@ -3736,7 +3747,10 @@
       "LSE:GLEN"
     ],
     "web": "https://www.glencore.com/",
-    "ir": "https://www.glencore.com/publications"
+    "ir": "https://www.glencore.com/publications",
+    "report": "https://www.glencore.com/.rest/api/v1/documents/static/9b103e11-72e7-40bf-ae7c-eabe57361522/GLEN-2025-Annual-Report.pdf",
+    "year": 2025,
+    "reportTitle": "Glencore · 2025 年度报告"
   },
   "海辰储能": {
     "issuer": "海辰储能",
@@ -3751,7 +3765,10 @@
     ],
     "web": "https://www.atlbattery.com/",
     "note": "关联上市主体，代码属于TDK",
-    "ir": "https://www.tdk.com/en/ir/ir_library/annual/index.html"
+    "ir": "https://www.tdk.com/en/ir/ir_library/annual/index.html",
+    "report": "https://www.tdk.com/system/files/integrated_report_pdf_2025_en.pdf",
+    "year": 2025,
+    "reportTitle": "TDK · 2025 综合报告"
   },
   "力拓": {
     "issuer": "Rio Tinto",
@@ -3760,7 +3777,10 @@
       "NYSE:RIO"
     ],
     "web": "https://www.riotinto.com/",
-    "ir": "https://www.riotinto.com/invest/financial-news-performance"
+    "ir": "https://www.riotinto.com/invest/financial-news-performance",
+    "report": "https://www.riotinto.com/-/media/content/documents/invest/reports/annual-reports/2025-annual-report.pdf",
+    "year": 2025,
+    "reportTitle": "Rio Tinto · 2025 年度报告"
   },
   "必和必拓": {
     "issuer": "BHP",
@@ -3769,7 +3789,10 @@
       "NYSE:BHP"
     ],
     "web": "https://www.bhp.com/",
-    "ir": "https://www.bhp.com/investor-centre/reports-and-presentations/investor-resources"
+    "ir": "https://www.bhp.com/investor-centre/reports-and-presentations/investor-resources",
+    "report": "https://www.bhp.com/-/media/documents/investors/annual-reports/2026/260818_bhpannualreport2026.pdf",
+    "year": 2026,
+    "reportTitle": "BHP · 2026 年度报告"
   },
   "哈电集团": {
     "issuer": "哈电集团",
@@ -3783,7 +3806,10 @@
       "NASDAQ:LIN"
     ],
     "web": "https://www.linde.com/",
-    "ir": "https://www.linde.com/investors/financial-reports"
+    "ir": "https://www.linde.com/investors/financial-reports",
+    "report": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lin-20251231.htm",
+    "year": 2025,
+    "reportTitle": "Linde · 2025 Form 10-K"
   },
   "环球晶圆": {
     "issuer": "环球晶圆",
@@ -3791,7 +3817,10 @@
       "TPEX:6488"
     ],
     "web": "https://www.sas-globalwafers.com/",
-    "ir": "https://www.sas-globalwafers.com/en/investor/shareholder-service_en/"
+    "ir": "https://www.sas-globalwafers.com/en/investor/shareholder-service_en/",
+    "report": "https://www.sas-globalwafers.com/wp-content/uploads/2026/04/GlobalWafers_2025-Annual-Report-EN.pdf",
+    "year": 2025,
+    "reportTitle": "环球晶圆 · 2025 年度报告"
   },
   "台积电": {
     "issuer": "台积电",
@@ -3847,7 +3876,10 @@
       "NYSE:HPQ"
     ],
     "web": "https://www.hp.com/",
-    "ir": "https://investor.hp.com/financials/annual-reports-proxies/default.aspx"
+    "ir": "https://investor.hp.com/financials/annual-reports-proxies/default.aspx",
+    "report": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/hpq-20251031.htm",
+    "year": 2025,
+    "reportTitle": "HP Inc. · 2025 Form 10-K"
   },
   "一汽集团": {
     "issuer": "一汽集团",
@@ -3870,7 +3902,8 @@
     "note": "关联上市主体，代码属于中钨高新",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604261821588866_1.pdf",
     "year": 2025,
-    "reportTitle": "中钨高新:2025年年度报告"
+    "reportTitle": "中钨高新:2025年年度报告",
+    "cninfo": "gssz0000657"
   },
   "South32": {
     "issuer": "South32",
@@ -3899,13 +3932,19 @@
     "issuer": "国家电网",
     "stocks": [],
     "web": "https://www.sgcc.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3334231.html",
+    "year": 2025,
+    "reportTitle": "国家电网 · 2025 年度报告（中国货币网附件）"
   },
   "南方电网": {
     "issuer": "南方电网",
     "stocks": [],
     "web": "https://www.csg.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3336481.html",
+    "year": 2025,
+    "reportTitle": "南方电网 · 2025 年度报告（中国货币网附件）"
   },
   "壳牌": {
     "issuer": "Shell",
@@ -3914,13 +3953,19 @@
       "NYSE:SHEL"
     ],
     "web": "https://www.shell.com/",
-    "ir": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-plc-publishes-2025-annual-report-and-accounts.html"
+    "ir": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-plc-publishes-2025-annual-report-and-accounts.html",
+    "report": "https://www.shell.com/investors/results-and-reporting/annual-report",
+    "year": 2025,
+    "reportTitle": "Shell · 2025 年报专题"
   },
   "国家管网": {
     "issuer": "国家管网",
     "stocks": [],
     "web": "https://www.pipechina.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3335378.html",
+    "year": 2025,
+    "reportTitle": "国家管网 · 2025 年度报告（中国货币网附件）"
   },
   "西门子能源": {
     "issuer": "西门子能源",
@@ -3936,7 +3981,10 @@
     "issuer": "国家电投",
     "stocks": [],
     "web": "https://www.spic.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3332604.html",
+    "year": 2025,
+    "reportTitle": "国家电投 · 2025 年度报告（中国货币网附件）"
   },
   "沙特阿美": {
     "issuer": "沙特阿美",
@@ -3944,7 +3992,10 @@
       "TADAWUL:2222"
     ],
     "web": "https://www.aramco.com/",
-    "ir": "https://www.aramco.com/en/investors/reports-and-presentations"
+    "ir": "https://www.aramco.com/en/investors/reports-and-presentations",
+    "report": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+    "year": 2025,
+    "reportTitle": "沙特阿美 · 2025 年度报告"
   },
   "丰田汽车": {
     "issuer": "丰田汽车",
@@ -3953,7 +4004,10 @@
       "NYSE:TM"
     ],
     "web": "https://global.toyota/",
-    "ir": "https://global.toyota/en/ir/library/annual/archives/"
+    "ir": "https://global.toyota/en/ir/library/annual/archives/",
+    "report": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526264811/d101983d20f.htm",
+    "year": 2026,
+    "reportTitle": "丰田汽车 · 2026 Form 20-F"
   },
   "陶氏": {
     "issuer": "Dow Inc.",
@@ -3971,29 +4025,42 @@
       "NYSE:LYB"
     ],
     "web": "https://www.lyondellbasell.com/",
-    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/"
+    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/",
+    "report": "https://www.sec.gov/Archives/edgar/data/1489393/000148939326000012/lyb-20251231.htm",
+    "year": 2025,
+    "reportTitle": "LyondellBasell · 2025 Form 10-K"
   },
   "中萤集团": {
-    "issuer": "中萤集团",
+    "issuer": "中萤集团有限公司",
     "stocks": [],
-    "note": "主体或上市状态待核实"
+    "note": "主体或上市状态待核实",
+    "source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3588/site/attach/0/95f5e69c6d4b4ed4a1df1d6afe64ea0b.pdf"
   },
   "湖南有色": {
     "issuer": "湖南有色",
     "stocks": [],
     "web": "https://hng.minmetals.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "列示所属集团公开报告，未收录独立年报。",
+    "year": 2024,
+    "reportTitle": "中国五矿集团有限公司 · 2024 年年度报告",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20250430/3104442.html",
+    "reportKind": "集团年报",
+    "source": "https://hng.minmetals.com.cn/gywm/"
   },
   "中粮集团": {
     "issuer": "中粮集团",
     "stocks": [],
     "web": "https://www.cofco.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3330730.html",
+    "year": 2025,
+    "reportTitle": "中粮集团 · 2025 年度报告（中国货币网附件）"
   },
   "吉林燃料乙醇": {
-    "issuer": "吉林燃料乙醇",
+    "issuer": "吉林燃料乙醇有限责任公司",
     "stocks": [],
-    "note": "主体或上市状态待核实"
+    "note": "吉林经开区披露由三家央企共同出资，未确认独立上市代码。",
+    "source": "https://www.jleda.gov.cn/zdqy/202511/t20251104_1293663.html"
   },
   "斯凯孚": {
     "issuer": "SKF",
@@ -4017,7 +4084,10 @@
       "EPA:SGO"
     ],
     "web": "https://www.saint-gobain.com/",
-    "ir": "https://www.saint-gobain.com/en/finance/regulated-information/universal-registration-document-including-annual-financial-report"
+    "ir": "https://www.saint-gobain.com/en/finance/regulated-information/universal-registration-document-including-annual-financial-report",
+    "report": "https://www.saint-gobain.com/sites/saint-gobain.com/files/media/document/Saint-Gobain_2025_DEU_VA.pdf",
+    "year": 2025,
+    "reportTitle": "Saint-Gobain · 2025 年度报告"
   },
   "远兴能源": {
     "issuer": "博源化工",
@@ -4039,7 +4109,10 @@
     ],
     "web": "https://www.quakeroats.com/",
     "note": "关联上市主体，代码属于百事公司",
-    "ir": "https://www.pepsico.com/en/investors/annual-reports-proxy-information"
+    "ir": "https://www.pepsico.com/en/investors/annual-reports-proxy-information",
+    "report": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+    "year": 2025,
+    "reportTitle": "百事公司 · 2025 Form 10-K"
   },
   "五得利": {
     "issuer": "五得利",
@@ -4053,7 +4126,10 @@
       "BMV:BIMBOA"
     ],
     "web": "https://www.grupobimbo.com/",
-    "ir": "https://www.grupobimbo.com/index.php/en/investors"
+    "ir": "https://www.grupobimbo.com/index.php/en/investors",
+    "report": "https://d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/IA25_GB_Celebramos_ESP_101226.pdf?VersionId=1n0VZWbzVR3vfVSTfmL2185QUXLLdcnt",
+    "year": 2025,
+    "reportTitle": "Grupo Bimbo · 2025 年度报告"
   },
   "鲁洲生物": {
     "issuer": "鲁洲生物",
@@ -4067,13 +4143,19 @@
       "SIX:NESN"
     ],
     "web": "https://www.nestle.com/",
-    "ir": "https://www.nestle.com/about/documents-reports"
+    "ir": "https://www.nestle.com/about/documents-reports",
+    "report": "https://www.nestle.com/investors/annual-report",
+    "year": 2025,
+    "reportTitle": "Nestlé · 2025 年度报告（披露页）"
   },
   "达利食品": {
     "issuer": "达利食品",
     "stocks": [],
     "web": "https://www.dali-group.com/",
-    "note": "曾在香港上市，已退市"
+    "note": "曾在香港上市，已退市",
+    "report": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0424/2023042400685.pdf",
+    "year": 2022,
+    "reportTitle": "达利食品 · 2022 年度报告"
   },
   "九三集团": {
     "issuer": "九三集团",
@@ -4096,7 +4178,8 @@
     "note": "关联上市主体，代码属于金龙鱼",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821300352_1.pdf",
     "year": 2025,
-    "reportTitle": "金龙鱼:2025年年度报告"
+    "reportTitle": "金龙鱼:2025年年度报告",
+    "cninfo": "9900039967"
   },
   "恒都农业": {
     "issuer": "恒都农业",
@@ -4108,7 +4191,8 @@
     "issuer": "安佳",
     "stocks": [],
     "web": "https://www.anchorfoodprofessionals.com/",
-    "note": "恒天然旗下品牌，未列独立股票代码"
+    "note": "品牌，无独立股票代码。消费业务与餐饮服务业务的归属请分开核实。",
+    "source": "https://www.fonterra.com/eu/en/our-stories/media/fonterra-completes-sale-of-mainland-group-to-lactalis.html"
   },
   "恒天然": {
     "issuer": "Fonterra",
@@ -4117,10 +4201,13 @@
     ],
     "web": "https://www.fonterra.com/",
     "note": "合作社股份，交易资格受限",
-    "ir": "https://www.fonterra.com/nz/en/investors/financial-reports-and-farmgate-milk-price.html"
+    "ir": "https://www.fonterra.com/nz/en/investors/financial-reports-and-farmgate-milk-price.html",
+    "report": "https://view.publitas.com/fonterra/annual-report-2026",
+    "year": 2026,
+    "reportTitle": "Fonterra · 2026 年度报告"
   },
   "桂林三养": {
-    "issuer": "桂林三养",
+    "issuer": "桂林三养胶麦生态食疗产业有限责任公司",
     "stocks": [],
     "note": "主体或上市状态待核实",
     "source": "https://www.zaotun.com/idsanyang666/"
@@ -4159,7 +4246,10 @@
       "NASDAQ:SBUX"
     ],
     "web": "https://www.starbucks.com/",
-    "ir": "https://investor.starbucks.com/financials/annual-reports/default.aspx"
+    "ir": "https://investor.starbucks.com/financials/annual-reports/default.aspx",
+    "report": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+    "year": 2026,
+    "reportTitle": "Starbucks · 2026 Form 10-K"
   },
   "瑞幸咖啡": {
     "issuer": "Luckin Coffee",
@@ -4167,22 +4257,32 @@
       "OTC:LKNCY"
     ],
     "web": "https://www.luckincoffee.com/",
-    "ir": "https://investor.luckincoffee.com/financial-information/annual-reports"
+    "ir": "https://investor.luckincoffee.com/financial-information/annual-reports",
+    "report": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+    "year": 2025,
+    "reportTitle": "Luckin Coffee · 2025 Form 20-F"
   },
   "麦斯威尔": {
     "issuer": "Kraft Heinz",
     "stocks": [
-      "NASDAQ:KHC"
+      "NYSE:KHC"
     ],
     "note": "按美国品牌所属上市公司列示，各市场品牌权属可能不同",
     "web": "https://www.kraftheinz.com/maxwell-house",
-    "ir": "https://ir.kraftheinzcompany.com/"
+    "ir": "https://ir.kraftheinzcompany.com/",
+    "report": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
+    "year": 2025,
+    "reportTitle": "Kraft Heinz · 2025 Form 10-K",
+    "source": "https://ir.kraftheinzcompany.com/news/kraft-heinz-to-transfer-stock-exchange-listing-to-nyse/0f3f933b-8f7f-4c91-a860-0cb6457f9d6f"
   },
   "魏桥纺织": {
     "issuer": "魏桥纺织",
     "stocks": [],
     "web": "https://www.wqfz.com/",
-    "note": "曾在香港上市，已退市"
+    "note": "曾在香港上市，已退市",
+    "report": "https://www.hkexnews.hk/listedco/listconews/sehk/2023/0414/2023041400274_c.pdf",
+    "year": 2022,
+    "reportTitle": "魏桥纺织 · 2022 年度报告"
   },
   "芬林集团": {
     "issuer": "芬林集团",
@@ -4210,7 +4310,10 @@
       "NYSE:SUZ"
     ],
     "web": "https://www.suzano.com.br/",
-    "ir": "https://ir.suzano.com.br/Portuguese/Arquivamentos/Documentos-entregues-a-SEC/default.aspx"
+    "ir": "https://ir.suzano.com.br/Portuguese/Arquivamentos/Documentos-entregues-a-SEC/default.aspx",
+    "report": "https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm",
+    "year": 2025,
+    "reportTitle": "Suzano · 2025 Form 20-F"
   },
   "千年舟": {
     "issuer": "千年舟",
@@ -4224,7 +4327,10 @@
       "NYSE:AMCR"
     ],
     "web": "https://www.amcor.com/",
-    "ir": "https://www.amcor.com/investors/financial-information"
+    "ir": "https://www.amcor.com/investors/financial-information",
+    "report": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm",
+    "year": 2026,
+    "reportTitle": "Amcor · 2026 Form 10-K"
   },
   "康宁": {
     "issuer": "Corning",
@@ -4241,7 +4347,10 @@
     "stocks": [],
     "web": "https://www.schott.com/",
     "note": "未确认独立上市代码",
-    "ir": "https://www.schott.com/en-us/about-us/company/annual-report"
+    "ir": "https://www.schott.com/en-us/about-us/company/annual-report",
+    "report": "https://media.schott.com/api/public/content/ba5fcfd97bb045dc9e061570c53e5691?download=true&v=421dca12",
+    "year": 2025,
+    "reportTitle": "肖特 · 2025 年度报告"
   },
   "沧州四星": {
     "issuer": "沧州四星",
@@ -4256,7 +4365,10 @@
     ],
     "web": "https://www.lyondellbasell.com/",
     "note": "关联上市主体，代码属于利安德巴赛尔",
-    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/"
+    "ir": "https://investors.lyondellbasell.com/financials/sec-filings/",
+    "report": "https://www.sec.gov/Archives/edgar/data/1489393/000148939326000012/lyb-20251231.htm",
+    "year": 2025,
+    "reportTitle": "LyondellBasell · 2025 Form 10-K"
   },
   "BD": {
     "issuer": "Becton Dickinson",
@@ -4274,7 +4386,10 @@
       "SGX:BS6"
     ],
     "web": "https://www.yzjship.com/",
-    "ir": "https://www.yzjship.com/en/inv.html"
+    "ir": "https://www.yzjship.com/en/inv.html",
+    "report": "https://links.sgx.com/1.0.0/corporate-announcements/EXEMPATSYSZ0D0JI/882837_YZJ%20Shipbuilding%20-%20Annual%20Report%20FY2025.pdf",
+    "year": 2025,
+    "reportTitle": "扬子江船业 · 2025 年度报告"
   },
   "马士基": {
     "issuer": "A.P. Moller–Maersk",
@@ -4282,7 +4397,10 @@
       "CPH:MAERSK-B"
     ],
     "web": "https://www.maersk.com/",
-    "ir": "https://investor.maersk.com/financials/financial-reports"
+    "ir": "https://investor.maersk.com/financials/financial-reports",
+    "report": "https://investor.maersk.com/static-files/75fac9de-c2cc-421c-8eaf-17d5c5d86135",
+    "year": 2025,
+    "reportTitle": "A.P. Moller–Maersk · 2025 年度报告"
   },
   "中国商飞": {
     "issuer": "中国商飞",
@@ -4309,7 +4427,8 @@
     "note": "关联上市主体，代码属于顺丰控股",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820870054_1.pdf",
     "year": 2025,
-    "reportTitle": "顺丰控股:2025年年度报告"
+    "reportTitle": "顺丰控股:2025年年度报告",
+    "cninfo": "9900010448"
   },
   "盒马": {
     "issuer": "阿里巴巴",
@@ -4332,7 +4451,8 @@
     "note": "关联上市主体，代码属于美的集团",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202603311820893096_1.pdf",
     "year": 2025,
-    "reportTitle": "美的集团:2025年年度报告"
+    "reportTitle": "美的集团:2025年年度报告",
+    "cninfo": "9900005965"
   },
   "艾美特": {
     "issuer": "艾美特",
@@ -4344,7 +4464,12 @@
     "issuer": "Pelagia",
     "stocks": [],
     "web": "https://www.pelagia.com/",
-    "note": "未确认独立上市代码"
+    "note": "列示所属集团公开报告，未收录独立年报。",
+    "year": 2025,
+    "reportTitle": "Pelagia Holding AS · 2025 年度报告",
+    "report": "https://cdn.prod.website-files.com/65a0e012eb016b5e05a1d7eb/69f241804a7f837f7ba64674_Annual%20Report%202025%20Pelagia%20Holding%20AS.pdf",
+    "reportKind": "集团年报",
+    "source": "https://www.pelagia.com/info/investor"
   },
   "丰益国际": {
     "issuer": "Wilmar International",
@@ -4352,7 +4477,10 @@
       "SGX:F34"
     ],
     "web": "https://www.wilmar-international.com/",
-    "ir": "https://ir-media.wilmar-international.com/shareholders-meetings"
+    "ir": "https://ir-media.wilmar-international.com/shareholders-meetings",
+    "report": "https://www.wilmar-international.com/annualreport2025/documents/Wilmar-AR25-Full.pdf",
+    "year": 2025,
+    "reportTitle": "Wilmar International · 2025 年度报告"
   },
   "金光集团": {
     "issuer": "金光集团",
@@ -4387,7 +4515,10 @@
     ],
     "web": "https://www.hsufuchifoods.com/",
     "note": "关联上市主体，代码属于雀巢",
-    "ir": "https://www.nestle.com/about/documents-reports"
+    "ir": "https://www.nestle.com/about/documents-reports",
+    "report": "https://www.nestle.com/investors/annual-report",
+    "year": 2025,
+    "reportTitle": "雀巢 · 2025 年度报告（披露页）"
   },
   "北京自来水集团": {
     "issuer": "北京自来水集团",
@@ -4399,19 +4530,30 @@
     "issuer": "上海城投水务",
     "stocks": [],
     "web": "https://www.shanghaiwater.com/",
-    "note": "未确认独立上市代码"
+    "note": "列示所属集团公开报告，未收录独立年报。",
+    "year": 2024,
+    "reportTitle": "上海城投（集团）有限公司 · 2024 年年度报告",
+    "report": "https://www.chinamoney.com.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3105327&mode=open&priority=0",
+    "reportKind": "集团年报",
+    "source": "https://www.shanghaiwater.com/xinxigongkai/3105.html"
   },
   "宝武集团": {
     "issuer": "宝武集团",
     "stocks": [],
     "web": "https://www.baowugroup.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3331602.html",
+    "year": 2025,
+    "reportTitle": "宝武集团 · 2025 年度报告（中国货币网附件）"
   },
   "沙钢集团": {
     "issuer": "沙钢集团",
     "stocks": [],
     "web": "https://www.sha-steel.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "year": 2025,
+    "reportTitle": "江苏沙钢集团有限公司 · 2025 年度报告（中国货币网附件）",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3334492.html"
   },
   "中建科工": {
     "issuer": "中国建筑",
@@ -4422,7 +4564,8 @@
     "note": "关联上市主体，代码属于中国建筑",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202604171821307537_1.pdf",
     "year": 2025,
-    "reportTitle": "中国建筑:中国建筑股份有限公司2025年年度报告"
+    "reportTitle": "中国建筑:中国建筑股份有限公司2025年年度报告",
+    "cninfo": "9900005970"
   },
   "中铁大桥局": {
     "issuer": "中国中铁",
@@ -4433,7 +4576,8 @@
     "note": "关联上市主体，代码属于中国中铁",
     "report": "https://pdf.dfcfw.com/pdf/H2_AN202603301820866586_1.pdf",
     "year": 2025,
-    "reportTitle": "中国中铁:中国中铁2025年年度报告"
+    "reportTitle": "中国中铁:中国中铁2025年年度报告",
+    "cninfo": "9900003904"
   },
   "施耐德电气": {
     "issuer": "Schneider Electric",
@@ -4449,13 +4593,19 @@
     "issuer": "攀钢",
     "stocks": [],
     "web": "https://www.pzsteel.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "year": 2024,
+    "reportTitle": "攀钢集团有限公司 · 2024 年年度报告（中国货币网附件）",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20250429/3101749.html"
   },
   "中国国家铁路集团": {
     "issuer": "中国国家铁路集团",
     "stocks": [],
     "web": "https://www.china-railway.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3333472.html",
+    "year": 2025,
+    "reportTitle": "中国国家铁路集团 · 2025 年度报告（中国货币网附件）"
   },
   "贝卡尔特": {
     "issuer": "Bekaert",
@@ -4463,7 +4613,10 @@
       "EBR:BEKB"
     ],
     "web": "https://www.bekaert.com/",
-    "ir": "https://www.bekaert.com/en/investors"
+    "ir": "https://www.bekaert.com/en/investors",
+    "report": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+    "year": 2025,
+    "reportTitle": "Bekaert · 2025 年度报告"
   },
   "江苏兴达": {
     "issuer": "兴达国际",
@@ -4482,7 +4635,10 @@
       "EPA:ML"
     ],
     "web": "https://www.michelin.com/",
-    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales"
+    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales",
+    "report": "https://agngnconpm.cloudimg.io/v7/https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/ubjhdeo8ai65kg342bg5ebky-2025-universal-registration-document.pdf",
+    "year": 2025,
+    "reportTitle": "Michelin · 2025 年度报告"
   },
   "驰加": {
     "issuer": "米其林",
@@ -4491,13 +4647,19 @@
     ],
     "web": "https://www.michelin.com.cn/",
     "note": "关联上市主体，代码属于米其林",
-    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales"
+    "ir": "https://www.michelin.com/en/investors/presentation-events/results-sales",
+    "report": "https://agngnconpm.cloudimg.io/v7/https://dgaddcosprod.blob.core.windows.net/cxf-corporate/attachments/ubjhdeo8ai65kg342bg5ebky-2025-universal-registration-document.pdf",
+    "year": 2025,
+    "reportTitle": "米其林 · 2025 年度报告"
   },
   "中国邮政": {
     "issuer": "中国邮政",
     "stocks": [],
     "web": "https://www.chinapost.com.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3335543.html",
+    "year": 2025,
+    "reportTitle": "中国邮政 · 2025 年度报告（中国货币网附件）"
   },
   "诺贝丽斯": {
     "issuer": "Hindalco",
@@ -4524,7 +4686,10 @@
     "stocks": [],
     "web": "https://www.bosch.com/",
     "note": "未确认独立上市代码",
-    "ir": "https://www.bosch.com/company/investor-relations/"
+    "ir": "https://www.bosch.com/company/investor-relations/",
+    "report": "https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf",
+    "year": 2025,
+    "reportTitle": "博世 · 2025 年度报告"
   },
   "阿里云": {
     "issuer": "阿里巴巴",
@@ -4545,7 +4710,10 @@
     ],
     "web": "https://aws.amazon.com/",
     "note": "关联上市主体，代码属于Amazon",
-    "ir": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000004-index.html"
+    "ir": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-26-000004-index.html",
+    "report": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "year": 2025,
+    "reportTitle": "Amazon · 2025 Form 10-K"
   },
   "世纪互联": {
     "issuer": "世纪互联",
@@ -4553,13 +4721,19 @@
       "NASDAQ:VNET"
     ],
     "web": "https://www.vnet.com/",
-    "ir": "https://ir.vnet.com/financial-information/annual-reports"
+    "ir": "https://ir.vnet.com/financial-information/annual-reports",
+    "report": "https://www.sec.gov/Archives/edgar/data/1508475/000110465926044361/vnet-20251231x20f.htm",
+    "year": 2025,
+    "reportTitle": "世纪互联 · 2025 Form 20-F"
   },
   "捷德": {
     "issuer": "捷德",
     "stocks": [],
     "web": "https://www.gi-de.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.gi-de.com/corporate/Group/Downloaddokumente/Annual_reports/G_D_Annual_Report_2025_EN.pdf",
+    "year": 2025,
+    "reportTitle": "捷德 · 2025 年度报告"
   },
   "洁丽雅": {
     "issuer": "洁丽雅",
@@ -4573,7 +4747,10 @@
       "HEL:UPM"
     ],
     "web": "https://www.upm.com/",
-    "ir": "https://www.upm.com/investors/reports-and-presentations/"
+    "ir": "https://www.upm.com/investors/reports-and-presentations/",
+    "report": "https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-annual-report-2025.pdf",
+    "year": 2025,
+    "reportTitle": "UPM-Kymmene · 2025 年度报告"
   },
   "人民教育出版社": {
     "issuer": "人民教育出版社",
@@ -4582,10 +4759,20 @@
     "note": "未确认独立上市代码"
   },
   "人民文学出版社": {
-    "issuer": "人民文学出版社",
-    "stocks": [],
-    "note": "未确认独立上市代码",
-    "source": "https://www.nppa.gov.cn/data/tsyx/202406/t20240621_852712.html"
+    "issuer": "中国出版",
+    "stocks": [
+      "SH:601949"
+    ],
+    "note": "中国出版 2025 年报第 25 页列为子公司。股票代码和年报属于母公司，出版社未单独上市。",
+    "source": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225192334.PDF#page=25",
+    "web": "https://www.plph-hp.com/",
+    "webLabel": "出版社专题站",
+    "year": 2025,
+    "reportTitle": "中国出版传媒股份有限公司 · 2025 年年度报告",
+    "report": "https://static.cninfo.com.cn/finalpage/2026-04-25/1225192334.PDF",
+    "reportKind": "集团年报",
+    "full": "中国出版传媒股份有限公司",
+    "cninfo": "9900031902"
   },
   "得力集团": {
     "issuer": "得力集团",
@@ -4597,7 +4784,10 @@
     "issuer": "联合国儿童基金会",
     "stocks": [],
     "web": "https://www.unicef.org/",
-    "note": "机构或组织，未列股票代码"
+    "note": "机构或组织，未列股票代码",
+    "report": "https://www.unicef.org/media/181711/file/UNICEF%20Annual%20Report%202025.pdf",
+    "year": 2025,
+    "reportTitle": "联合国儿童基金会 · 2025 年度报告"
   },
   "亚太森博": {
     "issuer": "亚太森博",
@@ -4621,7 +4811,11 @@
     "issuer": "河北省政协",
     "stocks": [],
     "web": "https://www.hebzx.gov.cn/",
-    "note": "机构或组织，未列股票代码"
+    "note": "机构或组织，未列股票代码",
+    "year": 2025,
+    "reportTitle": "河北省政协办公厅 · 2025 年度部门决算公开文本",
+    "report": "https://www.hebzx.gov.cn/system/2026/08/06/030391657.shtml",
+    "reportKind": "部门决算"
   },
   "平顶山市社会保险中心": {
     "issuer": "平顶山市社会保险中心",
@@ -4648,7 +4842,10 @@
       "NYSE:SONY"
     ],
     "web": "https://www.sony.com/",
-    "ir": "https://www.sony.com/en/SonyInfo/IR/library/corporatereport/"
+    "ir": "https://www.sony.com/en/SonyInfo/IR/library/corporatereport/",
+    "report": "https://www.sec.gov/Archives/edgar/data/313838/000119312526274893/d28719d20f.htm",
+    "year": 2026,
+    "reportTitle": "Sony Group · 2026 Form 20-F"
   },
   "佳能": {
     "issuer": "Canon",
@@ -4656,13 +4853,21 @@
       "TSE:7751"
     ],
     "web": "https://global.canon/",
-    "ir": "https://global.canon/en/ir/library/"
+    "ir": "https://global.canon/en/ir/library/",
+    "report": "https://global.canon/en/ir/annual/canon-annual-report-2025.pdf",
+    "year": 2025,
+    "reportTitle": "Canon · 2025 年度报告"
   },
   "FieldTurf": {
     "issuer": "FieldTurf",
     "stocks": [],
     "web": "https://fieldturf.com/",
-    "note": "未确认独立上市代码"
+    "note": "列示所属集团公开报告，未收录独立年报。",
+    "year": 2024,
+    "reportTitle": "Tarkett · 2024 年度注册文件",
+    "report": "https://www.tarkett-group.com/app/uploads/2025/03/02132956/tarkett-urd-2024-english.pdf",
+    "reportKind": "集团年报",
+    "source": "https://fieldturf.com/en/"
   },
   "SLB": {
     "issuer": "SLB",
@@ -4689,7 +4894,10 @@
     "issuer": "北京排水集团",
     "stocks": [],
     "web": "https://www.bdc.cn/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260429/3328770.html",
+    "year": 2025,
+    "reportTitle": "北京排水集团 · 2025 年度报告（中国货币网附件）"
   },
   "大疆创新": {
     "issuer": "大疆创新",
@@ -4701,7 +4909,11 @@
     "issuer": "湖北省自然资源厅",
     "stocks": [],
     "web": "https://zrzyt.hubei.gov.cn/",
-    "note": "机构或组织，未列股票代码"
+    "note": "机构或组织，未列股票代码",
+    "year": 2025,
+    "reportTitle": "湖北省自然资源厅 · 2025 年政府信息公开工作年度报告",
+    "report": "https://zrzyt.hubei.gov.cn/fbjd/xxgknb/202601/t20260127_5864134.shtml",
+    "reportKind": "信息公开年报"
   },
   "全国农技推广中心": {
     "issuer": "全国农技推广中心",
@@ -4737,7 +4949,10 @@
       "NYSE:DD"
     ],
     "web": "https://www.dupont.com/",
-    "ir": "https://www.investors.dupont.com/investors/dupont-investors/filings-and-reports/"
+    "ir": "https://www.investors.dupont.com/investors/dupont-investors/filings-and-reports/",
+    "report": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000013/dd-20251231.htm",
+    "year": 2025,
+    "reportTitle": "DuPont · 2025 Form 10-K"
   },
   "卡赫": {
     "issuer": "卡赫",
@@ -4751,7 +4966,10 @@
       "STO:ELUX-B"
     ],
     "web": "https://www.electroluxgroup.com/",
-    "ir": "https://www.electroluxgroup.com/en/category/investor-relations/"
+    "ir": "https://www.electroluxgroup.com/en/category/investor-relations/",
+    "report": "https://www.electroluxgroup.com/wp-content/uploads/sites/2/2026/02/Annual-Report-2025.pdf",
+    "year": 2025,
+    "reportTitle": "Electrolux · 2025 年度报告"
   },
   "福奈特": {
     "issuer": "福奈特",
@@ -4769,7 +4987,11 @@
     "issuer": "上海期货交易所",
     "stocks": [],
     "web": "https://www.shfe.com.cn/",
-    "note": "机构或组织，未列股票代码"
+    "note": "机构或组织，未列股票代码",
+    "year": 2023,
+    "reportTitle": "上海期货交易所 · 2023 年度报告",
+    "report": "https://www.shfe.com.cn/about/introduce/reports_annual/202407/t20240701_801925.html",
+    "ir": "https://www.shfe.com.cn/about/introduce/reports_annual/"
   },
   "平安产险": {
     "issuer": "中国平安",
@@ -4779,7 +5001,11 @@
     ],
     "web": "https://property.pingan.com/",
     "note": "关联上市主体，代码属于中国平安",
-    "ir": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=601318&orgId=9900002221"
+    "ir": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=601318&orgId=9900002221",
+    "report": "https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-ar25-report.pdf",
+    "year": 2025,
+    "reportTitle": "中国平安 · 2025 年度报告",
+    "cninfo": "9900002221"
   },
   "银联商务": {
     "issuer": "银联商务",
@@ -4791,13 +5017,17 @@
     "issuer": "Stripe",
     "stocks": [],
     "web": "https://stripe.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立代码。另附 2025 年度公开信，未计入财务年报。",
+    "source": "https://stripe.com/annual-updates/2025"
   },
   "中远海运": {
     "issuer": "中远海运",
     "stocks": [],
     "web": "https://www.coscoshipping.com/",
-    "note": "未确认独立上市代码"
+    "note": "未确认独立上市代码",
+    "report": "https://www.chinamoney.com.cn/chinese/cwbg/20260430/3334774.html",
+    "year": 2025,
+    "reportTitle": "中远海运 · 2025 年度报告（中国货币网附件）"
   },
   "雅昌文化": {
     "issuer": "雅昌文化",

@@ -1,0 +1,317 @@
+{
+  "NYSE:ALB": {
+    "issuer": "Albemarle",
+    "msn": "美国雅保",
+    "ths": "美国雅保"
+  },
+  "NYSE:VALE": {
+    "issuer": "Vale",
+    "msn": "淡水河谷",
+    "ths": "淡水河谷"
+  },
+  "B3:VALE3": {
+    "issuer": "Vale",
+    "url": "https://vale.com/check-out-our-company",
+    "msn": "淡水河谷"
+  },
+  "LSE:GLEN": {
+    "issuer": "Glencore",
+    "url": "https://www.londonstockexchange.com/en/quote/equity/GLEN/glencore-plc",
+    "msn": "嘉能可",
+    "ths": "Glencore"
+  },
+  "TSE:6762": {
+    "issuer": "TDK",
+    "url": "https://www.tdk.com/en/ir/stock_and_corporate_bonds/stock/index.html",
+    "msn": "TDK电子"
+  },
+  "LSE:RIO": {
+    "issuer": "Rio Tinto",
+    "url": "https://www.londonstockexchange.com/en/quote/equity/RIO/rio-tinto-group",
+    "msn": "RIO TINTO PLC"
+  },
+  "NYSE:RIO": {
+    "issuer": "Rio Tinto",
+    "msn": "力拓",
+    "ths": "力拓"
+  },
+  "ASX:BHP": {
+    "issuer": "BHP",
+    "url": "https://www.bhp.com/-/media/documents/investors/annual-reports/2025/bhpform20f2025.pdf#page=243",
+    "msn": "BHP GROUP LIMITED"
+  },
+  "NYSE:BHP": {
+    "issuer": "BHP",
+    "msn": "必和必拓",
+    "ths": "必和必拓"
+  },
+  "NASDAQ:LIN": {
+    "issuer": "Linde",
+    "msn": "Linde PLC",
+    "ths": "Linde"
+  },
+  "TPEX:6488": {
+    "issuer": "环球晶圆",
+    "url": "https://www.sas-globalwafers.com/en/corporate-en/"
+  },
+  "TWSE:2330": {
+    "issuer": "台积电",
+    "url": "https://investor.tsmc.com/english/faq",
+    "msn": "台积电"
+  },
+  "NYSE:TSM": {
+    "issuer": "台积电",
+    "msn": "台积电",
+    "ths": "台积电"
+  },
+  "NASDAQ:AAPL": {
+    "issuer": "Apple Inc.",
+    "msn": "苹果",
+    "ths": "苹果"
+  },
+  "NYSE:HPQ": {
+    "issuer": "HP Inc.",
+    "msn": "惠普",
+    "ths": "惠普"
+  },
+  "ASX:S32": {
+    "issuer": "South32",
+    "url": "https://www.south32.net/docs/default-source/exchange-releases/change-of-registered-office-0x29986aa74a5f4348.pdf?sfvrsn=758d037_0#page=1",
+    "msn": "SOUTH32 LIMITED"
+  },
+  "LSE:S32": {
+    "issuer": "South32",
+    "url": "https://www.londonstockexchange.com/en/quote/equity/S32/south32-limited",
+    "msn": "SOUTH32 LIMITED"
+  },
+  "LSE:SHEL": {
+    "issuer": "Shell",
+    "url": "https://www.shell.com/investors/results-and-reporting/annual-report/_jcr_content/root/main/section_2113846431/link_list/links/item0.stream/1774544186011/5727c329a58b5eb7a54442c0a03f562a5aef1159/shell-annual-report-2025-interactive.pdf#page=429",
+    "msn": "SHELL PLC"
+  },
+  "NYSE:SHEL": {
+    "issuer": "Shell",
+    "msn": "壳牌",
+    "ths": "壳牌"
+  },
+  "XETRA:ENR": {
+    "issuer": "西门子能源",
+    "url": "https://assets.siemens-energy.com/dam/5541f622-e17e-4bd0-8cde-b0290183dade/2020-08-28--Boersendebuet-fuer-Siemens-Energy-pdf_Original%20file.pdf#page=2",
+    "msn": "Siemens Energy AG"
+  },
+  "TADAWUL:2222": {
+    "issuer": "沙特阿美",
+    "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/hidden/company-profile-main/%21ut/p/z1/hZJLc4IwEMc_Sw8eyy4oSHvDV6yFIviESydgRqkBMjUtYz99Q51Oa62aSx772-zufxdiWEJc0PdsTWVWFpSrexRbz6ZjoTG00ScDo4_B4K4T9PpEx8cWLI4B2yMWBk9O4BttE8kcIT4yD4dt5f_4YD-EI8Rx868_TsamAsZe08UQCVrH_ufi45nl4DX_OcQQ7yRE6p_2D-h7QRctbIUza97TcdSESQ0m-8k-T0oOka7bRv2S09ctk9O9YN0NS7cQeSql-GLVrnUCnKp2DPwjyxdwqe5_AAc7odFpIhLfuALYJzn80Y60YcIKmCrol24477aUbn6LeK6tE9OEEcRrXiaHWdpIKe4b2EBJV7R64w0VJS1zQYtvYZeGWudQXqaUM1iquId-ncnecY1Dv2hazzFEldhponyVnMmdxrNiWxvrnQqRrSBSOWhZkmuV0Ogqzwptw7g6CqFVjCsj01KZgshns1lhiven223YD4fVi8sWtzT5cG5uPgE0gBRe/"
+  },
+  "TSE:7203": {
+    "issuer": "丰田汽车",
+    "url": "https://global.toyota/en/faq/?padid=ag478_from_footer",
+    "msn": "丰田汽车"
+  },
+  "NYSE:TM": {
+    "issuer": "丰田汽车",
+    "msn": "丰田汽车",
+    "ths": "丰田汽车"
+  },
+  "NYSE:DOW": {
+    "issuer": "Dow Inc.",
+    "msn": "陶氏",
+    "ths": "陶氏"
+  },
+  "NYSE:LYB": {
+    "issuer": "LyondellBasell",
+    "msn": "利安德巴塞尔",
+    "ths": "利安德巴塞尔"
+  },
+  "STO:SKF-B": {
+    "issuer": "SKF",
+    "url": "https://www.nordnet.se/aktier/kurser/skf-b-xsto",
+    "msn": "SKF AB"
+  },
+  "EPA:SGO": {
+    "issuer": "Saint-Gobain",
+    "url": "https://live.euronext.com/fr/product/equities/fr0000125007-xpar",
+    "msn": "Compagnie de Saint Gobain SA"
+  },
+  "NASDAQ:PEP": {
+    "issuer": "百事公司",
+    "msn": "百事可乐",
+    "ths": "百事"
+  },
+  "BMV:BIMBOA": {
+    "issuer": "Grupo Bimbo",
+    "url": "https://www.bmv.com.mx/es/Grupo_BMV/PerfilEmpresa/BIMBO-5163",
+    "msn": "Grupo Bimbo, S.A.B. de C.V."
+  },
+  "SIX:NESN": {
+    "issuer": "Nestlé",
+    "url": "https://www.nestle.com/investors/faqs",
+    "msn": "Nestle SA"
+  },
+  "NZX:FCG": {
+    "issuer": "Fonterra",
+    "url": "https://www.nzx.com/instruments/FCG",
+    "msn": "Fonterra Co-operative Group Limited"
+  },
+  "ASX:GNC": {
+    "issuer": "GrainCorp",
+    "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076j09qdks62mj.pdf#page=1",
+    "msn": "GRAINCORP LIMITED"
+  },
+  "NASDAQ:SBUX": {
+    "issuer": "Starbucks",
+    "msn": "星巴克",
+    "ths": "星巴克"
+  },
+  "OTC:LKNCY": {
+    "issuer": "Luckin Coffee",
+    "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+    "msn": "瑞幸咖啡",
+    "ths": "瑞幸咖啡"
+  },
+  "NYSE:KHC": {
+    "issuer": "Kraft Heinz",
+    "msn": "卡夫亨氏",
+    "ths": "卡夫亨氏"
+  },
+  "HEL:STERV": {
+    "issuer": "Stora Enso",
+    "url": "https://www.storaenso.com/en/investors/shares-and-shareholders",
+    "msn": "Stora Enso Oyj"
+  },
+  "B3:SUZB3": {
+    "issuer": "Suzano",
+    "url": "https://ir.suzano.com.br/English/Investors-Information/investor-faqs/default.aspx",
+    "msn": "Suzano Inc."
+  },
+  "NYSE:SUZ": {
+    "issuer": "Suzano",
+    "msn": "Suzano Inc.",
+    "ths": "Suzano"
+  },
+  "NYSE:AMCR": {
+    "issuer": "Amcor",
+    "msn": "安姆科公司",
+    "ths": "Amcor"
+  },
+  "NYSE:GLW": {
+    "issuer": "Corning",
+    "msn": "康宁",
+    "ths": "康宁"
+  },
+  "NYSE:BDX": {
+    "issuer": "Becton Dickinson",
+    "msn": "碧迪医疗",
+    "ths": "碧迪医疗"
+  },
+  "SGX:BS6": {
+    "issuer": "扬子江船业",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PYNZLGFDJBPH7T9Q/",
+    "msn": "扬子江船业"
+  },
+  "CPH:MAERSK-B": {
+    "issuer": "A.P. Moller–Maersk",
+    "url": "https://maersk.gcs-web.com/ir-resources/faqs",
+    "msn": "AP Moeller - Maersk A/S"
+  },
+  "EPA:AIR": {
+    "issuer": "Airbus",
+    "url": "https://live.euronext.com/en/product/equities/nl0000235190-xpar",
+    "msn": "Airbus SE"
+  },
+  "NYSE:BABA": {
+    "issuer": "阿里巴巴",
+    "msn": "阿里巴巴",
+    "ths": "阿里巴巴"
+  },
+  "SGX:F34": {
+    "issuer": "Wilmar International",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/O7NC24QQGCBVQ487/",
+    "msn": "丰益国际"
+  },
+  "WSE:KER": {
+    "issuer": "Kernel Holding",
+    "url": "https://www.kernel.ua/wp-content/uploads/2024/10/FY2024_Kernel_Annual_Report.pdf#page=145",
+    "msn": "Kernel Holding SA"
+  },
+  "XETRA:SZU": {
+    "issuer": "Südzucker",
+    "url": "https://www.suedzuckergroup.com/de/investor-relations/aktie",
+    "msn": "Suedzucker AG"
+  },
+  "EPA:SU": {
+    "issuer": "Schneider Electric",
+    "url": "https://live.euronext.com/en/product/equities/FR0000121972-xpar",
+    "msn": "Schneider Electric SE"
+  },
+  "EBR:BEKB": {
+    "issuer": "Bekaert",
+    "url": "https://live.euronext.com/en/product/equities/BE0974258874-XBRU",
+    "msn": "NV Bekaert SA"
+  },
+  "EPA:ML": {
+    "issuer": "Michelin",
+    "url": "https://live.euronext.com/de/product/equities/FR001400AJ45-XPAR",
+    "msn": "Compagnie Generale des Etablissements Michelin SCA"
+  },
+  "NSE:HINDALCO": {
+    "issuer": "Hindalco",
+    "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_211258_06112026164907_iXBRL_WEB.html",
+    "msn": "Hindalco Industries Ltd"
+  },
+  "NASDAQ:AMZN": {
+    "issuer": "Amazon",
+    "msn": "亚马逊",
+    "ths": "亚马逊"
+  },
+  "NASDAQ:VNET": {
+    "issuer": "世纪互联",
+    "msn": "世纪互联",
+    "ths": "世纪互联"
+  },
+  "HEL:UPM": {
+    "issuer": "UPM-Kymmene",
+    "url": "https://www.upm.com/investors/share-information/share-trading/",
+    "msn": "UPM-Kymmene Oyj"
+  },
+  "TSE:6758": {
+    "issuer": "Sony Group",
+    "url": "https://www.sony.com/en/SonyInfo/IR/faq/stock_general.html",
+    "msn": "索尼"
+  },
+  "NYSE:SONY": {
+    "issuer": "Sony Group",
+    "msn": "索尼",
+    "ths": "索尼"
+  },
+  "TSE:7751": {
+    "issuer": "Canon",
+    "url": "https://global.canon/en/ir/share/name.html",
+    "msn": "佳能"
+  },
+  "NYSE:SLB": {
+    "issuer": "SLB",
+    "msn": "斯伦贝谢",
+    "ths": "SLB"
+  },
+  "EPA:BN": {
+    "issuer": "达能",
+    "url": "https://live.euronext.com/en/product/equities/FR0000120644-xpar",
+    "msn": "达能集团"
+  },
+  "XETRA:ADS": {
+    "issuer": "adidas",
+    "url": "https://www.adidas-group.com/de/investoren/aktie/aktien-basisinformationen",
+    "msn": "阿迪达斯"
+  },
+  "NYSE:DD": {
+    "issuer": "DuPont",
+    "msn": "杜邦",
+    "ths": "杜邦"
+  },
+  "STO:ELUX-B": {
+    "issuer": "Electrolux",
+    "url": "https://www.fi.se/sv/vara-register/fis-marknadsregister/prospekt/register/GetFile?id=26-12826#page=9",
+    "msn": "Electrolux AB"
+  }
+}

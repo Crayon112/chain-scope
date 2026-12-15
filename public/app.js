@@ -574,7 +574,8 @@ async function poll(){
 $$('[data-icon]').forEach(el=>el.innerHTML=ic(el.dataset.icon,el.dataset.icon==='Search'?17:19))
 function openLocation(){
   const page=location.hash.slice(1)
-  if(page==='companies')navigate(4)
+  if(/^catalog\/\d{4}$/.test(page))navigate(3,'catalog',page.slice(-4))
+  else if(page==='companies')navigate(4)
   else if(Object.hasOwn(pages,page))navigate(3,page)
   else navigate(0)
 }

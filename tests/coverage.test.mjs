@@ -4,6 +4,8 @@ import {readFileSync} from 'node:fs'
 import {chains,materials} from '../public/catalog.js'
 import {illustrations,hierarchy} from '../public/mapping.js'
 import {quotes} from '../public/firms.js'
+import {routes,upstream} from '../public/routes.js'
+import {refs,firmRefs} from '../public/sources.js'
 import {codes,parseTrade} from '../scripts/trade.mjs'
 const read=id=>JSON.parse(readFileSync(new URL('../data/'+id+'.json',import.meta.url)))
 const https=url=>assert.equal(new URL(url).protocol,'https:',url)
@@ -69,17 +71,43 @@ test('Trade agreements with totals, no duplicate partners, no truncated previews
 })
 test('All diagram names resolve to profiles, including brands and public bodies',()=>{
   const directory=read('companies')
+  const {stocks,links}=read('audit')
+  const keys=new Set(Object.values(directory).flatMap(c=>c.stocks))
+  assert.deepEqual(new Set(Object.keys(stocks)),keys)
+  const urls=new Set()
+  for(const stock of keys){
+    const {ths,msn,checked}=quotes(stock,stocks)
+    assert.ok(checked.name&&checked.publisher,stock)
+    https(checked.source)
+    for(const item of [checked.ths,checked.msn]){
+      assert.match(item.date,/^\d{4}-\d{2}-\d{2}$/)
+      if(item.url)assert.ok(item.label&&!item.reason,stock)
+      else assert.ok(item.reason&&!item.label,stock)
+    }
+    if(ths)assert.equal(new URL(ths).hostname,'stockpage.10jqka.com.cn')
+    if(msn){
+      assert.match(msn,/^https:\/\/www\.msn\.com\/zh-cn\/money\/stockdetails\/fi-[a-z0-9]+$/i)
+      assert.ok(!urls.has(msn),stock)
+      urls.add(msn)
+    }
+  }
+  assert.ok(urls.size>=406)
+  assert.ok(Object.values(stocks).filter(v=>v.ths.url).length>=374)
+  assert.equal(directory.人民文学出版社.stocks[0],'SH:601949')
+  assert.equal(directory.麦斯威尔.stocks[0],'NYSE:KHC')
+  assert.equal(quotes('ASX:BHP',stocks).ths,undefined)
+  assert.equal(quotes('NYSE:UNKNOWN',stocks).msn,undefined)
   const names=new Set(chains.flatMap(c=>c.nodes.flatMap(n=>materials[n].companies)))
   assert.deepEqual(names,new Set(Object.keys(directory)))
   for(const [name,c] of Object.entries(directory)){
     assert.ok(c.issuer&&Array.isArray(c.stocks),name)
     for(const url of [c.web,c.report,c.ir,c.source].filter(Boolean))https(url)
     if(c.report)assert.ok(c.reportTitle&&c.year>=2000&&!/半年|中期|季度|摘要|interim/i.test(c.reportTitle),name)
-    if(c.stocks.length)assert.ok(c.web&&(c.report||c.ir),name)
+    if(c.stocks.length)assert.ok((c.web||c.cninfo&&c.note)&&c.report,name)
+    for(const url of [c.web,c.report].filter(Boolean))assert.ok(links[url]?.date&&links[url].status,url)
     for(const stock of c.stocks){
       assert.match(stock,/^[A-Z0-9]+:[A-Z0-9.-]+$/)
-      const {ths,msn}=quotes(stock)
-      assert.ok(ths||msn,name)
+      const {ths,msn}=quotes(stock,stocks)
       if(ths)https(ths)
       if(msn)https(msn)
     }
@@ -87,4 +115,29 @@ test('All diagram names resolve to profiles, including brands and public bodies'
   assert.deepEqual(directory.天齐锂业.stocks,['SZ:002466','HK:09696'])
   assert.equal(directory.华为.stocks.length,0)
   assert.equal(directory.阿里云.issuer,'阿里巴巴')
+})
+test('All subclasses have a continuous upstream path, company profiles and source links',()=>{
+  const paths=read('paths'),classes=read('industries'),examples=read('examples')
+  const leaves=classes.filter(([k])=>k.length===4).map(([k])=>k)
+  assert.deepEqual(new Set(Object.keys(paths)),new Set(leaves))
+  for(const [k,labels] of Object.entries(examples))assert.ok(paths[k]&&labels.length&&labels.length<=3,k)
+  const id=x=>String(x)
+  const ui=routes({paths,classes,examples,feeds:read('snapshot').feeds,esc:id,ic:id,external:id,chainBtn:id,links:id,source:id})
+  for(const k of leaves){
+    const [input,use,downstream]=paths[k]
+    assert.ok(input&&use&&downstream,k)
+    const {nodes,steps}=upstream(input)
+    assert.equal(nodes.at(-1),input)
+    assert.equal(nodes.length,steps.length+1)
+    assert.ok(nodes.every(n=>materials[n].companies.length))
+    https(firmRefs[nodes[0]])
+    steps.forEach((s,i)=>{
+      assert.equal(s.from,nodes[i])
+      assert.equal(s.to,nodes[i+1])
+      https(refs[s.ref][1])
+    })
+    assert.equal(ui.fields(k).length,11)
+    const html=ui.render(k)
+    assert.ok(html.includes('用途推定')&&html.includes('data-firm')&&!html.includes('undefined'),k)
+  }
 })

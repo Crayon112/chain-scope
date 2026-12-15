@@ -16,8 +16,8 @@ for(const name of names){
 }
 const files=new Map(['index.html','app.js','style.css','sources.js','catalog.js','assets/materials.png','assets/industries.png','assets/mark.svg'].map(name=>['/'+name,name]))
 files.set('/','index.html')
-for(const name of ['hub.js','hub.css','mapping.js','firms.js'])files.set('/'+name,name)
-const datasets=new Map(['industries','china-io','world-usda','world-energy','companies'].map(key=>['/api/'+key,new URL('./data/'+key+'.json',import.meta.url)]))
+for(const name of ['hub.js','hub.css','mapping.js','firms.js','routes.js'])files.set('/'+name,name)
+const datasets=new Map(['industries','china-io','world-usda','world-energy','companies','paths','examples','audit'].map(key=>['/api/'+key,new URL('./data/'+key+'.json',import.meta.url)]))
 const types={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',png:'image/png',svg:'image/svg+xml'}
 const state=await readSnapshot()
 const trade=await readTrade()

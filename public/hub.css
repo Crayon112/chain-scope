@@ -152,3 +152,36 @@
  .firm-buttons{gap:4px}
 }
 @media(max-width:350px){nav button{font-size:11.5px}}
+
+.gb-group>div{min-width:0}
+.lane-toggle{font:inherit;color:inherit;text-align:left;padding:4px 0}
+.lane-toggle i{color:var(--blue);font-style:normal;font-size:12px;white-space:nowrap}
+.lane-toggle[aria-expanded=true]{font-weight:650;color:var(--blue)}
+.lane-toggle[aria-expanded=true] svg{transform:rotate(90deg)}
+.lane{scroll-margin-top:86px;grid-column:1/-1;min-width:0;background:#f7faff;border:1px solid #dce8f9;padding:14px 18px;border-radius:12px;overflow-wrap:anywhere}
+.lane .lane-head,.gb-group .lane div{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:0}
+.lane .lane-head strong{font-size:15px}
+.lane [data-hide-lane]{margin-left:auto}
+.lane p{margin:6px 0;color:#586b85;font-size:12px;line-height:1.85}
+.lane ol{list-style:none;margin:13px 0;padding:0 0 0 13px;border-left:2px solid #96bdfc}
+.lane li{position:relative;margin-bottom:8px}
+.lane li:before{position:absolute;content:"";top:10px;left:-19px;border-radius:50%;width:6px;height:6px;background:var(--blue);border:2px solid #f7faff}
+.lane .lane-node{font-size:14px;color:var(--blue);font-weight:650;display:flex;align-items:center}
+.lane-use{border:1px dashed #d9b874;background:#fffbef;color:#715320;border-radius:8px;padding:10px;line-height:1.7}
+.lane .external{font-size:12px}
+
+
+.audit-doc{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;max-width:100%;overflow-wrap:anywhere}
+.audit-doc small,.ticker small{font-size:11px;line-height:1.65}
+.audit-warn{color:#895416}
+.audit-ok{color:#297360}
+.audit-line{flex-basis:100%;color:#51617b;overflow-wrap:anywhere}
+.firm-docs .audit-doc small{font-size:13px}
+.firm-docs .external{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.firms .ticker{gap:3px 8px}
+.firms .ticker .external,.firms .audit-doc .external{font-size:12px}
+.firms .ticker b{min-width:0}
+.firms .ticker a svg,.firms .audit-doc a svg{width:11px;height:11px}
+.firms .firm-urls{gap:3px 8px}
+
+.lane-record{margin-top:9px;background:#e7f6f2;color:#23685b;border-left:3px solid #39a992;padding:10px;line-height:1.7;border-radius:4px}

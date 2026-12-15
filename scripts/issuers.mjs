@@ -42,9 +42,14 @@ for(const [isHK,list] of [[false,mainland],[true,hk]]){
         const site=row.ORG_WEB?.split(/[,;；，、\s]/)[0]
         if(site&&site.includes('.')){
           const u=new URL(/^https?:\/\//i.test(site)?site:'https://'+site)
-          if(!u.username&&!u.password&&/^https?:$/.test(u.protocol))c.web=u.href
+          if(!u.username&&!u.password&&/^https?:$/.test(u.protocol)){
+            if(c.web&&c.web!==u.href)console.warn('保留已核对网址，待复核候选地址',id,u.hostname)
+            else if(!c.web&&!c.note)c.web=u.href
+          }
         }
-        if(row.STR_CODEH?.match(/^\d{5}\.HK$/))c.stocks=[id,'HK:'+row.STR_CODEH.slice(0,5)]
+        if(row.STR_CODEH?.match(/^\d{5}\.HK$/)&&!c.stocks.includes('HK:'+row.STR_CODEH.slice(0,5))){
+          console.warn('待复核关联港股',id,row.STR_CODEH)
+        }
       }
     }
   })

@@ -1,4 +1,5 @@
 import {chains} from './catalog.js'
+import {routes} from './routes.js'
 import {hierarchy,gbURL,illustrations} from './mapping.js'
 export const api=path=>fetch('./api/'+path+(document.documentElement.hasAttribute('data-pages')?'.json':''),{cache:'no-store'})
 export const pages={catalog:'行业目录',flows:'投入产出',world:'全球供需',trade:'中国贸易'}
@@ -15,6 +16,7 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
   const s={page:'catalog',q:'',sector:'',gap:'',io:8,product:'大豆',year:'',region:'',area:'',sort:1,hs:'283691',partner:''}
   let io,classes,sections,global,trade,version=0,exportRows=[],outName,globalVersion,tradeVersion
   const data=()=>readData()
+  let paths,examples,lanes
   const commodityHS=name=>aliasHS[name]||Object.keys(data().trade.codes).find(k=>data().trade.codes[k]===name)
   const allProducts=()=>Object.values(data().world).flatMap(x=>x.names)
   const menu=(key,id='',label=pages[key])=>`<button class="hub-link" data-hub="${key}" data-value="${esc(id)}">${esc(label)} ${ic('ArrowUpRight',14)}</button>`
@@ -50,6 +52,11 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
         io??=await fetchJSON('china-io')
         classes??=await fetchJSON('industries')
         sections??=hierarchy(classes)
+        if(page==='catalog'){
+          paths??=await fetchJSON('paths')
+          examples??=await fetchJSON('examples')
+          lanes=routes({paths,examples,classes,feeds:data().feeds,esc,ic,source,external,chainBtn,links})
+        }
       }
       if(page==='world'&&globalVersion!==data().revision){
         const sets=await Promise.all(['usda','energy'].map(async key=>[key,await fetchJSON('world-'+key)]))
@@ -59,6 +66,7 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
       if(page==='trade'&&tradeVersion!==data().revision){trade=await fetchJSON('trade');tradeVersion=data().revision}
       if(current!==version||!main.querySelector('#hub-body'))return
       render()
+      if(page==='catalog'&&/^\d{4}$/.test(value))main.querySelector('[data-lane="'+value+'"]')?.click()
     }catch(err){
       console.error(err)
       if(current===version&&main.querySelector('#hub-body'))main.querySelector('#hub-body').innerHTML='<p class="empty">读取失败，请重新选择此页重试。</p>'
@@ -71,17 +79,18 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
     main.querySelector('[data-export-hub]').disabled=exportRows.length<=1
   }
   function catalog(){
+    if(location.hash.startsWith('#catalog/'))history.replaceState(null,'','#catalog')
     const divisions=sections.flatMap(a=>a.children),linked=divisions.filter(d=>d.links.length).length
     const stats=Object.values(data().world)
     const controls=select('sector',[['','全部门类'],...sections.map(k=>[k.code,k.code+' '+k.name])],'门类')+
-      select('gap',[['','全部小类'],['yes','有对应示例'],['no','未标注示例']],'小类')+search('q','搜索行业名称或代码')
+      select('gap',[['','全部小类'],['yes','有重点图谱'],['no','仅有参考路径']],'小类')+search('q','搜索行业、代码、投入或产品')
     const boxes=card('行业分类',fmt(classes.filter(a=>a[0].length===4).length)+' 小类',sections.length+' 门类 · '+divisions.length+' 大类 · '+classes.filter(a=>a[0].length===3).length+' 中类',source('国民经济行业分类','GB/T 4754—2017，按第 1 号修改单修订。','国家统计局',gbURL))+
-      card('材料图谱',chains.length+' 条',linked+' 个大类 · '+Object.keys(illustrations).length+' 个小类有示例')+
+      card('材料图谱',chains.length+' 条',linked+' 个大类 · '+Object.keys(illustrations).length+' 个小类有重点图谱')+
       card('跨国供需',allProducts().length+' 个品种及指标',fmt(stats.reduce((n,f)=>n+f.count,0))+' 条年度记录')+
       card('中国贸易',data().trade.available.length+' 个 HS 编码','按商品查询进口来源和出口去向')
     const result=[]
     outName='行业分类'
-    exportRows=[['门类','大类','中类','小类代码','小类','小类示例','大类关联图谱','参考投入产出部门','分类来源']]
+    exportRows=[['门类','大类','中类','小类代码','小类','小类示例','大类关联图谱','参考投入产出部门','分类来源','分类举例','上游节点','用途示例','下游示例','相关企业','节点供需','节点与路径来源','适用范围','分类注释','相关采购记录','采购记录来源']]
     const matches=n=>match(n.code+' '+n.name,s.q)
     for(const a of sections){
       if(s.sector&&a.code!==s.sector)continue
@@ -89,17 +98,17 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
       for(const d of a.children){
         const all=matches(a)||matches(d)
         const sub=d.children.map(g=>{
-          const leaves=g.children.filter(c=>(!s.gap||Boolean(illustrations[c.code])===(s.gap==='yes'))&&(all||matches(g)||matches(c)))
-          for(const c of leaves)exportRows.push([a.code+a.name,d.code+d.name,g.code+g.name,c.code,c.name,illustrations[c.code]||'',d.links.join('、'),io.labels[d.io]||'',gbURL])
+          const leaves=g.children.filter(c=>(!s.gap||Boolean(illustrations[c.code])===(s.gap==='yes'))&&(all||matches(g)||matches(c)||match(lanes.keywords(c.code),s.q)))
+          for(const c of leaves)exportRows.push([a.code+a.name,d.code+d.name,g.code+g.name,c.code,c.name,illustrations[c.code]||'',d.links.join('、'),io.labels[d.io]||'',gbURL,...lanes.fields(c.code)])
           if(!leaves.length)return ''
-          return `<div class="gb-group"><b>${g.code}　${esc(g.name)}</b><div>${leaves.map(c=>`<span ${source(c.code+' '+c.name,a.name+' › '+d.name+' › '+g.name,'国家统计局 · 分类注释',gbURL)}><em>${c.code}</em>${esc(c.name)} ${illustrations[c.code]?chainBtn(illustrations[c.code]):''}</span>`).join('')}</div></div>`
+          return `<div class="gb-group"><b>${g.code}　${esc(g.name)}</b><div>${leaves.map(c=>`<span ${source(c.code+' '+c.name,a.name+' › '+d.name+' › '+g.name,'国家统计局 · 分类注释',gbURL)}><button class="lane-toggle" data-lane="${c.code}" aria-expanded="false"><em>${c.code}</em>${esc(c.name)} <i>路径 ${ic('ChevronRight',12)}</i></button> ${illustrations[c.code]?chainBtn(illustrations[c.code]):''}</span>`).join('')}</div></div>`
         }).join('')
         if(!sub)continue
         rows.push(`<article class="division"><details ${s.q?'open':''}><summary>${ic('ChevronRight',15)}<em>${d.code}</em> ${esc(d.name)} <small>${d.children.length} 中类</small></summary>${sub}</details><div class="hub-tags">${d.links.map(n=>chainBtn(n)).join('')||'<small>图谱待补充</small>'}${d.io===-1?'<small>无对应国内部门</small>':menu('flows',d.io,'参考 · '+io.short[d.io])}</div></article>`)
       }
       if(rows.length)result.push(`<section class="hub-card gb"><h2><b>${a.code}</b>${esc(a.name)} <small>${rows.length} 大类</small></h2>${rows.join('')}</section>`)
     }
-    return `<div class="hub-stats">${boxes}</div><div class="hub-filter">${controls}<small>匹配 ${fmt(exportRows.length-1)} 个小类</small></div><p class="hub-note">${external('国家统计局 · 行业分类',gbURL)}　展开大类查看中类和小类。图谱按大类中的代表业务关联，不能推及全部小类。投入产出金额仅适用于表内合并部门。</p>${result.join('')||'<p class="empty">无匹配项，请调整分类或关键词。</p>'}`
+    return `<div class="hub-stats">${boxes}</div><div class="hub-filter">${controls}<small>匹配 ${fmt(exportRows.length-1)} 个小类</small></div><p class="hub-note">${external('国家统计局 · 行业分类',gbURL)}　全部 ${fmt(Object.keys(paths).length)} 个小类可展开参考路径。点击小类查看上游、企业及用途推定，重点图谱另列。投入产出金额仅适用于合并部门。</p>${result.join('')||'<p class="empty">无匹配项，请调整分类或关键词。</p>'}`
   }
   function flows(){
     const n=s.io
@@ -208,6 +217,26 @@ export function createHub({ic,esc,external,main,readData,go,tell}){
     field.focus({preventScroll:true});field.setSelectionRange(pos,pos)
   })
   document.addEventListener('click',e=>{
+    const lane=e.target.closest('[data-lane],[data-hide-lane]')
+    if(lane){
+      const group=lane.closest('.gb-group')
+      const open=group.querySelector('[aria-expanded=true]')
+      group.querySelector('.lane')?.remove()
+      open?.setAttribute('aria-expanded','false')
+      if(lane.dataset.lane&&lane!==open){
+        const panel=document.createElement('section')
+        panel.className='lane'
+        panel.innerHTML=lanes.render(lane.dataset.lane)
+        lane.setAttribute('aria-expanded','true')
+        group.append(panel)
+        history.replaceState(null,'','#catalog/'+lane.dataset.lane)
+        panel.scrollIntoView({block:'nearest'})
+      }else{
+        history.replaceState(null,'','#catalog')
+        open?.focus()
+      }
+      return
+    }
     const btn=e.target.closest('[data-hub],[data-area],[data-export-hub]')
     if(!btn)return
     if(btn.dataset.hub)return go(btn.dataset.hub,btn.dataset.value)
