@@ -1,0 +1,86 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const base=process.env.BASE_URL||'http://127.0.0.1:4173'
+fs.mkdirSync('.cache',{recursive:true})
+const browser=await chromium.launch({channel:'chrome',headless:true})
+const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true})
+const errors=[]
+page.on('pageerror',e=>errors.push(e.message))
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
+page.setDefaultTimeout(5500)
+const capture=name=>page.screenshot({path:'.cache/'+name+'.png'})
+const click=selector=>page.locator(selector).first().click()
+async function open(hub){
+  await click('.hub-nav [data-hub="'+hub+'"]')
+  await page.waitForSelector('#hub-body .hub-filter')
+}
+const text=s=>page.locator(s).first().innerText()
+const check=async selector=>{
+  await page.locator(selector).first().hover()
+  await page.waitForSelector('#tip.visible a')
+  assert.ok((await page.locator('#tip a').first().getAttribute('href')).startsWith('https://'))
+  await page.mouse.move(15,3)
+  await page.waitForSelector('#tip',{state:'hidden'})
+}
+try{
+  await page.goto(base+'/#catalog')
+  await page.waitForSelector('.division')
+  assert.equal(await page.locator('.division').count(),97)
+  assert.equal(await page.locator('.gb-group span').count(),1382)
+  await capture('catalog')
+  await page.fill('[data-query=q]','0111')
+  assert.equal(await page.locator('.gb-group span').count(),1)
+  await check('.gb-group span')
+  await page.fill('[data-query=q]','')
+  await page.selectOption('[data-field=gap]','no')
+  assert.match(await text('.hub-filter'),/匹配/)
+  await click('.division [data-hub=flows]')
+  await page.waitForSelector('.io-matrix')
+  assert.equal(await page.locator('.io-matrix button').count(),400)
+  await page.selectOption('[data-field=io]','16')
+  await check('.hub-rank button')
+  await capture('flows')
+  await click('.io-matrix button[data-value="0"]')
+  await page.waitForSelector('.hub-rank')
+  assert.equal(await page.locator('[data-field=io]').inputValue(),'0')
+  await open('world')
+  assert.ok(await page.locator('[data-field=product] option').count()>=75)
+  await page.selectOption('[data-field=product]','玉米')
+  await capture('world')
+  await check('.hub-table tbody tr')
+  await page.fill('[data-query=region]','中国')
+  await click('.hub-name')
+  assert.ok(await page.locator('.hub-card').count()===2)
+  await page.selectOption('[data-field=product]','电力')
+  assert.ok((await text('tbody')).includes('全球'))
+  await open('trade')
+  await page.selectOption('[data-field=hs]','283691')
+  await capture('trade')
+  await check('.hub-table tbody tr')
+  await page.fill('[data-query=partner]','智利')
+  assert.match(await text('tbody'),/智利/)
+  const save=page.waitForEvent('download')
+  await click('[data-export-hub]')
+  assert.ok(fs.readFileSync(await (await save).path(),'utf8').includes('comtradeapi.un.org'))
+  await click('.hub-tags [data-chain="锂电池"]')
+  await page.dblclick('[data-node="碳酸锂"]')
+  await click('dialog [data-hub=trade]')
+  assert.equal(await page.locator('[data-field=hs]').inputValue(),'283691')
+  await click('[data-act=search]')
+  await page.fill('#query','教育')
+  await click('dialog [data-hub=catalog]')
+  assert.ok((await text('.gb')).includes('教育'))
+  await page.fill('[data-query=q]','')
+  for(const width of [1440,1100,951,768,390,320]){
+    await page.setViewportSize({width,height:844})
+    for(const name of ['catalog','flows','world','trade']){
+      await open(name)
+      if(width===390)await capture(name+'Mobile')
+      assert.equal(await page.evaluate(()=>document.body.scrollWidth),width,name+' layout '+width)
+    }
+  }
+  assert.deepEqual(errors,[])
+  console.log('PASS: directory, IO, world, trade, hover, download, search, graph integration and 6 widths')
+} catch(e){console.log(errors);await capture('hub-failed');throw e}
+finally{await browser.close()}

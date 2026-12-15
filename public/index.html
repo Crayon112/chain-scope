@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>链观 ChainScope · 产业图谱</title>
+<link rel="icon" href="./assets/mark.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./hub.css">
+</head>
+<body>
+<header>
+ <button class="icon mobile" data-act="menu" aria-label="行业分类" data-icon="Menu"></button>
+ <button class="brand" data-act="home"><img src="./assets/mark.svg" width="36" height="36" alt="">链观 <b>ChainScope</b></button>
+ <nav id="sections"></nav>
+ <button class="search" data-act="search"><i data-icon="Search"></i><span>搜索材料、企业或行业</span><kbd>/</kbd></button>
+ <div class="top-tools"><button class="icon" data-act="help" aria-label="使用说明" title="使用说明" data-icon="CircleHelp"></button></div>
+</header>
+<div class="layout">
+ <div id="shade" data-act="menu"></div>
+ <aside>
+  <div class="side-title"><span>行业分类</span><button class="icon" data-act="collapse" data-icon="PanelLeftClose" title="收起行业栏" aria-label="切换行业栏"></button></div>
+  <div id="industries"></div>
+  <section id="health"></section>
+ </aside>
+ <main id="main"><div class="loading">正在读取产业图谱…</div></main>
+</div>
+<div id="tip" role="tooltip"></div>
+<dialog></dialog>
+<div id="toast" role="status"></div>
+<noscript>请启用 JavaScript 以浏览交互图谱。</noscript>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

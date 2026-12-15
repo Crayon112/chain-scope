@@ -1,0 +1,3552 @@
+{
+  "feeds": {
+    "energy": {
+      "title": "OWID · 世界能源数据",
+      "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+      "hash": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76",
+      "etag": "W/\"1cebf72a4d52a9d72b5c6a9d9ef22e158651663365513ec49adde4f6332a1105\"",
+      "modified": null,
+      "items": {
+        "石油": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能量折算的产量与消费量，统计范围可能不同。",
+          "rows": [
+            [
+              "2015",
+              50735.289,
+              51294.031
+            ],
+            [
+              "2016",
+              50937.781,
+              52314.516
+            ],
+            [
+              "2017",
+              51008.156,
+              53263.332
+            ],
+            [
+              "2018",
+              52229.098,
+              53792.789
+            ],
+            [
+              "2019",
+              52156.902,
+              53997.266
+            ],
+            [
+              "2020",
+              48711.66,
+              49101.246
+            ],
+            [
+              "2021",
+              49280.457,
+              51846.82
+            ],
+            [
+              "2022",
+              51482.996,
+              53562.109
+            ],
+            [
+              "2023",
+              52501.914,
+              54838.684
+            ],
+            [
+              "2024",
+              52831.051,
+              55292.082
+            ]
+          ],
+          "compare": false
+        },
+        "天然气": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能量折算的产量与消费量，统计范围可能不同。",
+          "rows": [
+            [
+              "2015",
+              35151.949,
+              34780.043
+            ],
+            [
+              "2016",
+              35535.949,
+              35583.984
+            ],
+            [
+              "2017",
+              36843.316,
+              36603.055
+            ],
+            [
+              "2018",
+              38559.543,
+              38317.059
+            ],
+            [
+              "2019",
+              39725.438,
+              39053.18
+            ],
+            [
+              "2020",
+              38669.66,
+              38704.047
+            ],
+            [
+              "2021",
+              40465.746,
+              40225.734
+            ],
+            [
+              "2022",
+              40503.566,
+              40059.652
+            ],
+            [
+              "2023",
+              40642.184,
+              40151.219
+            ],
+            [
+              "2024",
+              41244.516,
+              41278.27
+            ]
+          ],
+          "compare": false
+        },
+        "煤炭": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按能量折算的产量与消费量，统计范围可能不同。",
+          "rows": [
+            [
+              "2015",
+              44567.742,
+              43695.344
+            ],
+            [
+              "2016",
+              42191.59,
+              42767.824
+            ],
+            [
+              "2017",
+              43193.328,
+              43226.34
+            ],
+            [
+              "2018",
+              45150.984,
+              43897.328
+            ],
+            [
+              "2019",
+              45802.574,
+              43627.613
+            ],
+            [
+              "2020",
+              43486.125,
+              42316.324
+            ],
+            [
+              "2021",
+              45359.484,
+              44642.164
+            ],
+            [
+              "2022",
+              48548.547,
+              44926.926
+            ],
+            [
+              "2023",
+              50074.297,
+              45319.086
+            ],
+            [
+              "2024",
+              50618.328,
+              45850.543
+            ]
+          ],
+          "compare": false
+        },
+        "光伏电力": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按发电量统计，电力需求按发电量及净进口计算。",
+          "rows": [
+            [
+              "2016",
+              327.47,
+              null
+            ],
+            [
+              "2017",
+              444.65,
+              null
+            ],
+            [
+              "2018",
+              575.16,
+              null
+            ],
+            [
+              "2019",
+              697.94,
+              null
+            ],
+            [
+              "2020",
+              853.39,
+              null
+            ],
+            [
+              "2021",
+              1053.99,
+              null
+            ],
+            [
+              "2022",
+              1333.12,
+              null
+            ],
+            [
+              "2023",
+              1664.14,
+              null
+            ],
+            [
+              "2024",
+              2142.65,
+              null
+            ],
+            [
+              "2025",
+              2778.64,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "风电": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按发电量统计，电力需求按发电量及净进口计算。",
+          "rows": [
+            [
+              "2016",
+              960.3,
+              null
+            ],
+            [
+              "2017",
+              1139.44,
+              null
+            ],
+            [
+              "2018",
+              1268.14,
+              null
+            ],
+            [
+              "2019",
+              1420.96,
+              null
+            ],
+            [
+              "2020",
+              1591.47,
+              null
+            ],
+            [
+              "2021",
+              1856.94,
+              null
+            ],
+            [
+              "2022",
+              2107.66,
+              null
+            ],
+            [
+              "2023",
+              2319.18,
+              null
+            ],
+            [
+              "2024",
+              2509.5,
+              null
+            ],
+            [
+              "2025",
+              2713.14,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "水电": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按发电量统计，电力需求按发电量及净进口计算。",
+          "rows": [
+            [
+              "2016",
+              4014.75,
+              null
+            ],
+            [
+              "2017",
+              4054.03,
+              null
+            ],
+            [
+              "2018",
+              4176.84,
+              null
+            ],
+            [
+              "2019",
+              4227.76,
+              null
+            ],
+            [
+              "2020",
+              4347.02,
+              null
+            ],
+            [
+              "2021",
+              4288.7,
+              null
+            ],
+            [
+              "2022",
+              4324.07,
+              null
+            ],
+            [
+              "2023",
+              4240.11,
+              null
+            ],
+            [
+              "2024",
+              4433.65,
+              null
+            ],
+            [
+              "2025",
+              4434.97,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "电力": {
+          "area": "全球",
+          "unit": "TWh",
+          "note": "按发电量统计，电力需求按发电量及净进口计算。",
+          "rows": [
+            [
+              "2016",
+              24694.51,
+              24694.51
+            ],
+            [
+              "2017",
+              25441.039,
+              25441.039
+            ],
+            [
+              "2018",
+              26464.49,
+              26464.49
+            ],
+            [
+              "2019",
+              26832.42,
+              26832.42
+            ],
+            [
+              "2020",
+              26723.369,
+              26723.369
+            ],
+            [
+              "2021",
+              28259.07,
+              28259.07
+            ],
+            [
+              "2022",
+              28917.76,
+              28917.76
+            ],
+            [
+              "2023",
+              29665.34,
+              29665.34
+            ],
+            [
+              "2024",
+              30930.23,
+              30930.23
+            ],
+            [
+              "2025",
+              31772.35,
+              31772.35
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:37.820Z",
+      "checked": "2026-12-15T05:55:23.239Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:23.239Z"
+    },
+    "lithium": {
+      "title": "USGS · 锂矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+      "hash": "53f92ea45c367c36f05919151f7784feda5776095afaf3a25aec795a27be106f",
+      "etag": "\"21cb6-64a1c504c95c0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:47 GMT",
+      "items": {
+        "锂矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "锂含量，产量不含美国，消费为全球估计。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              22.2,
+              22
+            ],
+            [
+              "2025",
+              29,
+              26.3
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:39.315Z",
+      "checked": "2026-12-15T05:55:24.660Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:24.660Z"
+    },
+    "nickel": {
+      "title": "USGS · 镍矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+      "hash": "70aab7644bc8b43fb9eef4d3a3e007186a9be6958dd476e3747a96e3c9d5de3c",
+      "etag": "\"22cc1-64a1c505bd800\"",
+      "modified": "Thu, 05 Feb 2026 23:48:48 GMT",
+      "items": {
+        "镍矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "镍含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              371,
+              null
+            ],
+            [
+              "2025",
+              390,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:39.871Z",
+      "checked": "2026-12-15T05:55:25.589Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:25.589Z"
+    },
+    "east": {
+      "title": "东亚期货 · 碳酸锂周报",
+      "url": "https://www.eafutures.com/storage/file/20261212/38906f24e631c05f790cf833b423c47d.pdf",
+      "hash": "606294c61853ed10a5a97c27a2a567e7ef551accad2718b58045833d5b7b0026",
+      "etag": "\"6b1cce02-45af79\"",
+      "modified": "Sat, 12 Dec 2026 04:30:58 GMT",
+      "origin": "https://www.eafutures.com/preview?id=12167&cid=41",
+      "items": {
+        "碳酸锂": {
+          "area": "中国",
+          "unit": "吨",
+          "note": "东亚期货 2026年12月11日碳酸锂周报。供给含净进口，最新月为预估。",
+          "rows": [
+            [
+              "2026-11",
+              153230,
+              173298
+            ],
+            [
+              "2026-12",
+              156150,
+              170869
+            ]
+          ],
+          "compare": true
+        }
+      },
+      "updated": "2026-12-15T05:32:39.957Z",
+      "checked": "2026-12-15T05:55:24.635Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:24.635Z"
+    },
+    "cobalt": {
+      "title": "USGS · 钴矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+      "hash": "cdfe86c808872800d8877b8af4a16d67822939a995b73960b419b2ceedb39fb3",
+      "etag": "\"223a9-64a1c501ecf00\"",
+      "modified": "Thu, 05 Feb 2026 23:48:44 GMT",
+      "items": {
+        "钴矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "钴含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              30.2,
+              null
+            ],
+            [
+              "2025",
+              31,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:40.629Z",
+      "checked": "2026-12-15T05:55:25.589Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:25.589Z"
+    },
+    "graphite": {
+      "title": "USGS · 天然石墨",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+      "hash": "09ec621ed6400162e7f0b09b1e0ae8260a976d968c1936d69592fe5347f8df38",
+      "etag": "\"2871f-64a1c503d5380\"",
+      "modified": "Thu, 05 Feb 2026 23:48:46 GMT",
+      "items": {
+        "天然石墨": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              155,
+              null
+            ],
+            [
+              "2025",
+              180,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:41.187Z",
+      "checked": "2026-12-15T05:55:25.589Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:25.589Z"
+    },
+    "copper": {
+      "title": "USGS · 铜矿、精炼铜",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "hash": "c4971f7edfa38feefc51952c5f24889c46f468d936c6620d388233313ae8ae85",
+      "etag": "\"22922-64a1c501ecf00\"",
+      "modified": "Thu, 05 Feb 2026 23:48:44 GMT",
+      "items": {
+        "铜矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "铜含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              2300,
+              null
+            ],
+            [
+              "2025",
+              2300,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "精炼铜": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "精炼产量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              2760,
+              null
+            ],
+            [
+              "2025",
+              2900,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:41.292Z",
+      "checked": "2026-12-15T05:55:25.590Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:25.590Z"
+    },
+    "aluminum": {
+      "title": "USGS · 原铝",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
+      "hash": "2995b3e9e412eed53a9b565743dd8696a7fc0ae10e7f2d95266511a10b1fee30",
+      "etag": "\"281af-64a1c50004a80\"",
+      "modified": "Thu, 05 Feb 2026 23:48:42 GMT",
+      "items": {
+        "原铝": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "原铝冶炼量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              7280,
+              null
+            ],
+            [
+              "2025",
+              7400,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:42.056Z",
+      "checked": "2026-12-15T05:55:26.340Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:26.340Z"
+    },
+    "bauxite-alumina": {
+      "title": "USGS · 氧化铝、铝土矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+      "hash": "ffc39426bfd2b1da97aa98080316cff077fda202ba004b9584301ee76cda1b5d",
+      "etag": "\"226bb-64a1c500f8cc0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:43 GMT",
+      "items": {
+        "氧化铝": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              14200,
+              null
+            ],
+            [
+              "2025",
+              15000,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "铝土矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "干吨，不含美国。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              42800,
+              null
+            ],
+            [
+              "2025",
+              44000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:42.240Z",
+      "checked": "2026-12-15T05:55:26.291Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:26.291Z"
+    },
+    "iron-ore": {
+      "title": "USGS · 铁矿石",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "hash": "d7f2919c4f003e101e2dddbec321904fd60c8e460adb0f2ac9013afc306045aa",
+      "etag": "\"1d95e-64a1c504c95c0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:47 GMT",
+      "items": {
+        "铁矿石": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "可用矿石。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              260000,
+              null
+            ],
+            [
+              "2025",
+              260000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:42.881Z",
+      "checked": "2026-12-15T05:55:26.706Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:26.706Z"
+    },
+    "iron-steel": {
+      "title": "USGS · 生铁、粗钢",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel.pdf",
+      "hash": "99875e4897c8f39150fdd46961277be6806b22bef9e8facef78296c0e005657e",
+      "etag": "\"22e92-64a1c503d5380\"",
+      "modified": "Thu, 05 Feb 2026 23:48:46 GMT",
+      "items": {
+        "生铁": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              128000,
+              null
+            ],
+            [
+              "2025",
+              130000,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "粗钢": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              188000,
+              null
+            ],
+            [
+              "2025",
+              190000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:43.496Z",
+      "checked": "2026-12-15T05:55:26.705Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:26.705Z"
+    },
+    "silicon": {
+      "title": "USGS · 工业硅",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      "hash": "985d56cd7c66234380753f75b75b753aca9d7f2f133483ce80a4699ef8ac2dcd",
+      "etag": "\"21e78-64a1c50899ec0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:51 GMT",
+      "items": {
+        "工业硅": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "金属硅，按硅含量计，不含美国。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              550,
+              null
+            ],
+            [
+              "2025",
+              460,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:43.544Z",
+      "checked": "2026-12-15T05:55:27.090Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:27.090Z"
+    },
+    "silver": {
+      "title": "USGS · 银矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+      "hash": "f0dfe407304855a51f7647fc711f6c32081188a86269d011cd45e297aa673855",
+      "etag": "\"21e08-64a1c50899ec0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:51 GMT",
+      "items": {
+        "银矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "银含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              2.53,
+              null
+            ],
+            [
+              "2025",
+              2.6,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:44.488Z",
+      "checked": "2026-12-15T05:55:27.221Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:27.221Z"
+    },
+    "gold": {
+      "title": "USGS · 金矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf",
+      "hash": "c2fef62f665d3334302b8b9bd32e2da6f40b3f8136d1ae00ffa102e196943627",
+      "etag": "\"21e70-64a1c503d5380\"",
+      "modified": "Thu, 05 Feb 2026 23:48:46 GMT",
+      "items": {
+        "金矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "金含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              0.328,
+              null
+            ],
+            [
+              "2025",
+              0.33,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:45.324Z",
+      "checked": "2026-12-15T05:55:28.105Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.105Z"
+    },
+    "phosphate": {
+      "title": "USGS · 磷矿石",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "hash": "6aec496668eb9d9e5483a2ce23caa28f94a1201b64b75453965c35879200a4fc",
+      "etag": "\"212df-64a1c506b1a40\"",
+      "modified": "Thu, 05 Feb 2026 23:48:49 GMT",
+      "items": {
+        "磷矿石": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              23900,
+              null
+            ],
+            [
+              "2025",
+              25000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:46.391Z",
+      "checked": "2026-12-15T05:55:28.105Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.105Z"
+    },
+    "potash": {
+      "title": "USGS · 钾盐",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "hash": "c2e6605e30ef764f50d400f609e6424da7e46f5d8751f6bf8b62ab58d5ad809b",
+      "etag": "\"2148b-64a1c506b1a40\"",
+      "modified": "Thu, 05 Feb 2026 23:48:49 GMT",
+      "items": {
+        "钾盐": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "氧化钾当量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              4670,
+              null
+            ],
+            [
+              "2025",
+              4900,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:47.559Z",
+      "checked": "2026-12-15T05:55:28.105Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.105Z"
+    },
+    "nitrogen": {
+      "title": "USGS · 合成氨",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "hash": "5d405858aadef2982f6de705059dfd7f9dc0cd408088113f0e8cef7445edac58",
+      "etag": "\"20f9c-64a1c506b1a40\"",
+      "modified": "Thu, 05 Feb 2026 23:48:49 GMT",
+      "items": {
+        "合成氨": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "按氮含量计。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              15600,
+              null
+            ],
+            [
+              "2025",
+              16000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:48.045Z",
+      "checked": "2026-12-15T05:55:28.268Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.268Z"
+    },
+    "rare-earths": {
+      "title": "USGS · 稀土矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+      "hash": "0116a192336fec41c38d8e11dad553bb7703308c1fbd1f97dc14b75c7e7d9900",
+      "etag": "\"9c3f0-652bd3a9e1880\"",
+      "modified": "Tue, 26 May 2026 19:09:06 GMT",
+      "items": {
+        "稀土矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "稀土氧化物当量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              38,
+              null
+            ],
+            [
+              "2025",
+              39,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:48.259Z",
+      "checked": "2026-12-15T05:55:27.444Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:27.444Z"
+    },
+    "sulfur": {
+      "title": "USGS · 硫磺",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-sulfur.pdf",
+      "hash": "35c2d48058a47ebe0b31c88ef8a6dd5bed5a42de337bfbf07fca4de4e6c8b061",
+      "etag": "\"21bfd-64a1c5098e100\"",
+      "modified": "Thu, 05 Feb 2026 23:48:52 GMT",
+      "items": {
+        "硫磺": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "硫含量，含回收硫。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              8390,
+              null
+            ],
+            [
+              "2025",
+              8400,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:49.128Z",
+      "checked": "2026-12-15T05:55:28.823Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.823Z"
+    },
+    "salt": {
+      "title": "USGS · 原盐",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-salt.pdf",
+      "hash": "eb75608168f69761dd27cbcafbc6bcbf131855ad7c1ec108c5f6f20fff72838d",
+      "etag": "\"21f6b-64a1c507a5c80\"",
+      "modified": "Thu, 05 Feb 2026 23:48:50 GMT",
+      "items": {
+        "原盐": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              27500,
+              null
+            ],
+            [
+              "2025",
+              27000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:49.676Z",
+      "checked": "2026-12-15T05:55:28.914Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.914Z"
+    },
+    "gypsum": {
+      "title": "USGS · 石膏",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gypsum.pdf",
+      "hash": "7519f016a1cacd09843fa4950a1a154c65864c46eb1f88118bfda25c8e0795b8",
+      "etag": "\"26a18-64a1c503d5380\"",
+      "modified": "Thu, 05 Feb 2026 23:48:46 GMT",
+      "items": {
+        "石膏": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              16200,
+              null
+            ],
+            [
+              "2025",
+              16000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:50.216Z",
+      "checked": "2026-12-15T05:55:28.898Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.898Z"
+    },
+    "cement": {
+      "title": "USGS · 水泥",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cement.pdf",
+      "hash": "b5412ccc0b314b48d31ae7aa4e6ee9521d38ff99fe15f38815de1a6ae8e3f98d",
+      "etag": "\"22b87-64a1c501ecf00\"",
+      "modified": "Thu, 05 Feb 2026 23:48:44 GMT",
+      "items": {
+        "水泥": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              390000,
+              null
+            ],
+            [
+              "2025",
+              380000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:50.608Z",
+      "checked": "2026-12-15T05:55:28.961Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:28.961Z"
+    },
+    "lime": {
+      "title": "USGS · 石灰",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf",
+      "hash": "814dabf93efa65cff92d5a1cb3d1cfcbc8667c01a0caff70de8b112009ddde28",
+      "etag": "\"206b5-64a1c504c95c0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:47 GMT",
+      "items": {
+        "石灰": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              42100,
+              null
+            ],
+            [
+              "2025",
+              42000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:50.911Z",
+      "checked": "2026-12-15T05:55:29.664Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:29.664Z"
+    },
+    "zinc": {
+      "title": "USGS · 锌矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zinc.pdf",
+      "hash": "81f42c706a239392df03b26134cfffbafaaecc81193d7f3b1071f3eb68d40eca",
+      "etag": "\"1cee1-64a1c50b76580\"",
+      "modified": "Thu, 05 Feb 2026 23:48:54 GMT",
+      "items": {
+        "锌矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "锌含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              1190,
+              null
+            ],
+            [
+              "2025",
+              1300,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:51.413Z",
+      "checked": "2026-12-15T05:55:29.668Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:29.668Z"
+    },
+    "tin": {
+      "title": "USGS · 锡矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf",
+      "hash": "659ee022301fcd3eda08f4ac22c8f33030c11ed0dca9851306e18c745d29a017",
+      "etag": "\"21bdf-64a1c50a82340\"",
+      "modified": "Thu, 05 Feb 2026 23:48:53 GMT",
+      "items": {
+        "锡矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "锡含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              29.4,
+              null
+            ],
+            [
+              "2025",
+              29,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:52.356Z",
+      "checked": "2026-12-15T05:55:29.608Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:29.608Z"
+    },
+    "lead": {
+      "title": "USGS · 铅矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lead.pdf",
+      "hash": "7abd4936108c47b9f240e7282579a917a052c72624b3ddf62ac8746926c2c46c",
+      "etag": "\"1bdc5-64a1c504c95c0\"",
+      "modified": "Thu, 05 Feb 2026 23:48:47 GMT",
+      "items": {
+        "铅矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "铅含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              460,
+              null
+            ],
+            [
+              "2025",
+              450,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:52.714Z",
+      "checked": "2026-12-15T05:55:29.750Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:29.750Z"
+    },
+    "fluorspar": {
+      "title": "USGS · 萤石",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-fluorspar.pdf",
+      "hash": "7cb5aa4a162fadf72f77aa60ec9f2adb38e83e548d797ad6393e9c015c6822eb",
+      "etag": "\"216a3-64a1c502e1140\"",
+      "modified": "Thu, 05 Feb 2026 23:48:45 GMT",
+      "items": {
+        "萤石": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              1030,
+              null
+            ],
+            [
+              "2025",
+              1000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:52.948Z",
+      "checked": "2026-12-15T05:55:30.401Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:30.401Z"
+    },
+    "manganese": {
+      "title": "USGS · 锰矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-manganese.pdf",
+      "hash": "05e4fc710af04302a9cfecb2802d926943940c7421c419b5c6501fba0ff34ff5",
+      "etag": "\"22683-64a1c505bd800\"",
+      "modified": "Thu, 05 Feb 2026 23:48:48 GMT",
+      "items": {
+        "锰矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "锰含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              1870,
+              null
+            ],
+            [
+              "2025",
+              2000,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:53.629Z",
+      "checked": "2026-12-15T05:55:30.403Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:30.403Z"
+    },
+    "tungsten": {
+      "title": "USGS · 钨矿",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tungsten.pdf",
+      "hash": "c33271f3529cc546707c05c7d02c34c9cd321772dbcbb3e787c7715dcb889847",
+      "etag": "\"22d48-64a1c50a82340\"",
+      "modified": "Thu, 05 Feb 2026 23:48:53 GMT",
+      "items": {
+        "钨矿": {
+          "area": "全球",
+          "unit": "万吨",
+          "note": "钨含量。矿产年报，末年为估计值",
+          "rows": [
+            [
+              "2024",
+              8.2,
+              null
+            ],
+            [
+              "2025",
+              8.5,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:32:54.035Z",
+      "checked": "2026-12-15T05:55:30.431Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:30.431Z"
+    },
+    "usda": {
+      "title": "USDA · 农产品供需数据库",
+      "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip",
+      "items": {
+        "苹果": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2016",
+              4039.3,
+              3908.8
+            ],
+            [
+              "2017",
+              4139,
+              4017.2
+            ],
+            [
+              "2018",
+              3300,
+              3227.51
+            ],
+            [
+              "2019",
+              4242.5,
+              4148.71
+            ],
+            [
+              "2020",
+              4406.6,
+              4303.27
+            ],
+            [
+              "2021",
+              4597.34,
+              4505.09
+            ],
+            [
+              "2022",
+              4450,
+              4382.09
+            ],
+            [
+              "2023",
+              4650,
+              4567.7
+            ],
+            [
+              "2024",
+              4930,
+              4845.23
+            ],
+            [
+              "2025",
+              4700,
+              4619
+            ]
+          ],
+          "compare": true
+        },
+        "大麦": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              108.5,
+              930
+            ],
+            [
+              "2018",
+              95.7,
+              610
+            ],
+            [
+              "2019",
+              201.1,
+              800
+            ],
+            [
+              "2020",
+              203.6,
+              1260
+            ],
+            [
+              "2021",
+              213.4,
+              1160
+            ],
+            [
+              "2022",
+              219.2,
+              1100
+            ],
+            [
+              "2023",
+              200,
+              1640
+            ],
+            [
+              "2024",
+              200,
+              1340
+            ],
+            [
+              "2025",
+              230,
+              1640
+            ],
+            [
+              "2026",
+              230,
+              1590
+            ]
+          ],
+          "compare": true
+        },
+        "咖啡生豆": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              11.55,
+              16.29
+            ],
+            [
+              "2018",
+              11.55,
+              17.49
+            ],
+            [
+              "2019",
+              12,
+              22.23
+            ],
+            [
+              "2020",
+              11.4,
+              26.88
+            ],
+            [
+              "2021",
+              10.8,
+              29.52
+            ],
+            [
+              "2022",
+              10.8,
+              31.68
+            ],
+            [
+              "2023",
+              10.8,
+              34.59
+            ],
+            [
+              "2024",
+              11.4,
+              35.358
+            ],
+            [
+              "2025",
+              11.4,
+              38.52
+            ],
+            [
+              "2026",
+              11.4,
+              40.5
+            ]
+          ],
+          "compare": true
+        },
+        "玉米": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              25907.1,
+              26300
+            ],
+            [
+              "2018",
+              25717.4,
+              27400
+            ],
+            [
+              "2019",
+              26077.9,
+              27800
+            ],
+            [
+              "2020",
+              26067,
+              28500
+            ],
+            [
+              "2021",
+              27255.2,
+              29100
+            ],
+            [
+              "2022",
+              27720,
+              29900
+            ],
+            [
+              "2023",
+              28884.2,
+              30700
+            ],
+            [
+              "2024",
+              29491.7,
+              31600
+            ],
+            [
+              "2025",
+              30124,
+              32000
+            ],
+            [
+              "2026",
+              30700,
+              32100
+            ]
+          ],
+          "compare": true
+        },
+        "棉花": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              587.8557,
+              892.6698
+            ],
+            [
+              "2018",
+              593.2988,
+              851.3022
+            ],
+            [
+              "2019",
+              585.6785,
+              740.2627
+            ],
+            [
+              "2020",
+              637.9323,
+              901.3788
+            ],
+            [
+              "2021",
+              581.324,
+              727.1993
+            ],
+            [
+              "2022",
+              669.5023,
+              820.8208
+            ],
+            [
+              "2023",
+              595.4761,
+              846.9477
+            ],
+            [
+              "2024",
+              696.7179,
+              849.1249
+            ],
+            [
+              "2025",
+              779.4531,
+              905.7332
+            ],
+            [
+              "2026",
+              740.2627,
+              914.4422
+            ]
+          ],
+          "compare": true
+        },
+        "黄油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              9.9,
+              19.5
+            ],
+            [
+              "2018",
+              10.8,
+              22.6
+            ],
+            [
+              "2019",
+              11,
+              19.8
+            ],
+            [
+              "2020",
+              10.8,
+              23
+            ],
+            [
+              "2021",
+              10.9,
+              24.6
+            ],
+            [
+              "2022",
+              10.9,
+              26
+            ],
+            [
+              "2023",
+              11,
+              24.8
+            ],
+            [
+              "2024",
+              11.5,
+              25.3
+            ],
+            [
+              "2025",
+              12.5,
+              27.5
+            ],
+            [
+              "2026",
+              13,
+              29.5
+            ]
+          ],
+          "compare": true
+        },
+        "奶酪": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              0.8,
+              11.6
+            ],
+            [
+              "2018",
+              0.8,
+              11.6
+            ],
+            [
+              "2019",
+              1.2,
+              12.7
+            ],
+            [
+              "2020",
+              1.4,
+              14.3
+            ],
+            [
+              "2021",
+              1.8,
+              19.4
+            ],
+            [
+              "2022",
+              2,
+              16.5
+            ],
+            [
+              "2023",
+              2.5,
+              20.3
+            ],
+            [
+              "2024",
+              2.8,
+              20
+            ],
+            [
+              "2025",
+              3.2,
+              22.8
+            ],
+            [
+              "2026",
+              3.6,
+              26.5
+            ]
+          ],
+          "compare": true
+        },
+        "全脂奶粉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              108,
+              159.8
+            ],
+            [
+              "2018",
+              96.5,
+              153.4
+            ],
+            [
+              "2019",
+              105.2,
+              172.2
+            ],
+            [
+              "2020",
+              99.2,
+              158.5
+            ],
+            [
+              "2021",
+              101,
+              180.7
+            ],
+            [
+              "2022",
+              105,
+              174.6
+            ],
+            [
+              "2023",
+              120,
+              159.4
+            ],
+            [
+              "2024",
+              117,
+              158.8
+            ],
+            [
+              "2025",
+              115,
+              153.4
+            ],
+            [
+              "2026",
+              113.5,
+              150
+            ]
+          ],
+          "compare": true
+        },
+        "原料奶": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              3188.6,
+              3253.1
+            ],
+            [
+              "2018",
+              3225,
+              3289.6
+            ],
+            [
+              "2019",
+              3297.6,
+              3384.2
+            ],
+            [
+              "2020",
+              3550,
+              3651.5
+            ],
+            [
+              "2021",
+              3795,
+              3919.5
+            ],
+            [
+              "2022",
+              4035,
+              4130.3
+            ],
+            [
+              "2023",
+              4290,
+              4368.9
+            ],
+            [
+              "2024",
+              4163,
+              4230.5
+            ],
+            [
+              "2025",
+              4181,
+              4240.8
+            ],
+            [
+              "2026",
+              4181,
+              4241
+            ]
+          ],
+          "compare": true
+        },
+        "脱脂奶粉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              3,
+              27.6
+            ],
+            [
+              "2018",
+              2,
+              29.9
+            ],
+            [
+              "2019",
+              1.5,
+              35.8
+            ],
+            [
+              "2020",
+              2,
+              35.5
+            ],
+            [
+              "2021",
+              2.2,
+              44.6
+            ],
+            [
+              "2022",
+              2.5,
+              35.9
+            ],
+            [
+              "2023",
+              3,
+              37.1
+            ],
+            [
+              "2024",
+              5.1,
+              27.8
+            ],
+            [
+              "2025",
+              6.3,
+              26.1
+            ],
+            [
+              "2026",
+              7.5,
+              25.5
+            ]
+          ],
+          "compare": true
+        },
+        "棉籽粕": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              325,
+              325.4
+            ],
+            [
+              "2018",
+              325,
+              327.5
+            ],
+            [
+              "2019",
+              325,
+              327.8
+            ],
+            [
+              "2020",
+              325,
+              326
+            ],
+            [
+              "2021",
+              325,
+              325.5
+            ],
+            [
+              "2022",
+              346.6,
+              348.4
+            ],
+            [
+              "2023",
+              346.6,
+              349.3
+            ],
+            [
+              "2024",
+              346.6,
+              346.8
+            ],
+            [
+              "2025",
+              346.6,
+              346.7
+            ],
+            [
+              "2026",
+              346.6,
+              348.6
+            ]
+          ],
+          "compare": true
+        },
+        "鱼粉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2016",
+              43.6,
+              201.5
+            ],
+            [
+              "2017",
+              40,
+              186.7
+            ],
+            [
+              "2018",
+              36.4,
+              178.8
+            ],
+            [
+              "2019",
+              35,
+              177.7
+            ],
+            [
+              "2020",
+              35,
+              218.5
+            ],
+            [
+              "2021",
+              36.5,
+              218.2
+            ],
+            [
+              "2022",
+              40,
+              204.6
+            ],
+            [
+              "2023",
+              43,
+              239.5
+            ],
+            [
+              "2024",
+              44,
+              250.5
+            ],
+            [
+              "2025",
+              46.5,
+              256.5
+            ]
+          ],
+          "compare": true
+        },
+        "菜籽粕": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              1020.9,
+              1145.3
+            ],
+            [
+              "2018",
+              973.7,
+              1116.3
+            ],
+            [
+              "2019",
+              914.7,
+              1104.3
+            ],
+            [
+              "2020",
+              944.2,
+              1140.4
+            ],
+            [
+              "2021",
+              973.7,
+              1195.1
+            ],
+            [
+              "2022",
+              1150.7,
+              1351.2
+            ],
+            [
+              "2023",
+              1168.4,
+              1451.9
+            ],
+            [
+              "2024",
+              1186.1,
+              1463.9
+            ],
+            [
+              "2025",
+              1144.8,
+              1420.2
+            ],
+            [
+              "2026",
+              1180.2,
+              1480.2
+            ]
+          ],
+          "compare": true
+        },
+        "豆粕": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              7128,
+              6990
+            ],
+            [
+              "2018",
+              6732,
+              6657.5
+            ],
+            [
+              "2019",
+              7246.8,
+              7111.5
+            ],
+            [
+              "2020",
+              7524,
+              7442.5
+            ],
+            [
+              "2021",
+              7128,
+              7110
+            ],
+            [
+              "2022",
+              7603.2,
+              7505
+            ],
+            [
+              "2023",
+              7840.8,
+              7715
+            ],
+            [
+              "2024",
+              8197.2,
+              8085
+            ],
+            [
+              "2025",
+              8567.4,
+              8455
+            ],
+            [
+              "2026",
+              8791.2,
+              8685
+            ]
+          ],
+          "compare": true
+        },
+        "葵花籽粕": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              98.1,
+              116.7
+            ],
+            [
+              "2018",
+              70.9,
+              197.1
+            ],
+            [
+              "2019",
+              65.4,
+              269.2
+            ],
+            [
+              "2020",
+              65.4,
+              288.2
+            ],
+            [
+              "2021",
+              68.1,
+              262.4
+            ],
+            [
+              "2022",
+              38.2,
+              333.3
+            ],
+            [
+              "2023",
+              32.7,
+              347.5
+            ],
+            [
+              "2024",
+              28.6,
+              223.3
+            ],
+            [
+              "2025",
+              38.1,
+              340.8
+            ],
+            [
+              "2026",
+              40.1,
+              284.1
+            ]
+          ],
+          "compare": true
+        },
+        "牛肉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。胴体重当量。",
+          "rows": [
+            [
+              "2018",
+              644,
+              780.8
+            ],
+            [
+              "2019",
+              667,
+              882.6
+            ],
+            [
+              "2020",
+              672,
+              948.5
+            ],
+            [
+              "2021",
+              698,
+              998.7
+            ],
+            [
+              "2022",
+              718,
+              1066.1
+            ],
+            [
+              "2023",
+              753,
+              1108.9
+            ],
+            [
+              "2024",
+              779,
+              1151.5
+            ],
+            [
+              "2025",
+              801,
+              1164.3
+            ],
+            [
+              "2026",
+              678,
+              1035.4
+            ],
+            [
+              "2027",
+              675,
+              1037.4
+            ]
+          ],
+          "compare": true
+        },
+        "鸡肉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2018",
+              1170,
+              1159.5
+            ],
+            [
+              "2019",
+              1380,
+              1395.2
+            ],
+            [
+              "2020",
+              1460,
+              1521.1
+            ],
+            [
+              "2021",
+              1470,
+              1503.1
+            ],
+            [
+              "2022",
+              1430,
+              1440.1
+            ],
+            [
+              "2023",
+              1480,
+              1500.2
+            ],
+            [
+              "2024",
+              1535,
+              1505.7
+            ],
+            [
+              "2025",
+              1650,
+              1571.2
+            ],
+            [
+              "2026",
+              1800,
+              1684.5
+            ],
+            [
+              "2027",
+              1900,
+              1747.5
+            ]
+          ],
+          "compare": true
+        },
+        "猪肉": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。胴体重当量。",
+          "rows": [
+            [
+              "2018",
+              5404,
+              5528.5
+            ],
+            [
+              "2019",
+              4255,
+              4486.5
+            ],
+            [
+              "2020",
+              3634,
+              4151.7
+            ],
+            [
+              "2021",
+              4750,
+              5172.4
+            ],
+            [
+              "2022",
+              5541,
+              5743.4
+            ],
+            [
+              "2023",
+              5794,
+              5974.1
+            ],
+            [
+              "2024",
+              5706,
+              5826.9
+            ],
+            [
+              "2025",
+              5938,
+              6044.3
+            ],
+            [
+              "2026",
+              5968,
+              6035.5
+            ],
+            [
+              "2027",
+              5835,
+              5897
+            ]
+          ],
+          "compare": true
+        },
+        "燕麦": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              50,
+              80
+            ],
+            [
+              "2018",
+              40,
+              71
+            ],
+            [
+              "2019",
+              62,
+              89
+            ],
+            [
+              "2020",
+              76,
+              102.5
+            ],
+            [
+              "2021",
+              78,
+              112.5
+            ],
+            [
+              "2022",
+              79,
+              125
+            ],
+            [
+              "2023",
+              84,
+              130
+            ],
+            [
+              "2024",
+              85,
+              147.5
+            ],
+            [
+              "2025",
+              85,
+              175
+            ],
+            [
+              "2026",
+              85,
+              180
+            ]
+          ],
+          "compare": true
+        },
+        "棉籽油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              109.1,
+              109.1
+            ],
+            [
+              "2018",
+              109.1,
+              108.7
+            ],
+            [
+              "2019",
+              109.1,
+              108.9
+            ],
+            [
+              "2020",
+              109.1,
+              108.8
+            ],
+            [
+              "2021",
+              109.1,
+              108.6
+            ],
+            [
+              "2022",
+              116.4,
+              115.7
+            ],
+            [
+              "2023",
+              116.4,
+              115.8
+            ],
+            [
+              "2024",
+              116.4,
+              115.6
+            ],
+            [
+              "2025",
+              116.4,
+              114.3
+            ],
+            [
+              "2026",
+              116.4,
+              115.7
+            ]
+          ],
+          "compare": true
+        },
+        "棕榈油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              0,
+              510
+            ],
+            [
+              "2018",
+              0,
+              685
+            ],
+            [
+              "2019",
+              0,
+              620
+            ],
+            [
+              "2020",
+              0,
+              655
+            ],
+            [
+              "2021",
+              0,
+              510
+            ],
+            [
+              "2022",
+              0,
+              540
+            ],
+            [
+              "2023",
+              0,
+              500
+            ],
+            [
+              "2024",
+              0,
+              330
+            ],
+            [
+              "2025",
+              0,
+              377.5
+            ],
+            [
+              "2026",
+              0,
+              367.5
+            ]
+          ],
+          "compare": true
+        },
+        "棕榈仁油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              0,
+              70.1
+            ],
+            [
+              "2018",
+              0,
+              89
+            ],
+            [
+              "2019",
+              0,
+              78.3
+            ],
+            [
+              "2020",
+              0,
+              63.8
+            ],
+            [
+              "2021",
+              0,
+              52.3
+            ],
+            [
+              "2022",
+              0,
+              74.7
+            ],
+            [
+              "2023",
+              0,
+              68.2
+            ],
+            [
+              "2024",
+              0,
+              75.4
+            ],
+            [
+              "2025",
+              0,
+              75.8
+            ],
+            [
+              "2026",
+              0,
+              70
+            ]
+          ],
+          "compare": true
+        },
+        "花生油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              286.4,
+              296.6
+            ],
+            [
+              "2018",
+              292.8,
+              309.1
+            ],
+            [
+              "2019",
+              316.8,
+              338.2
+            ],
+            [
+              "2020",
+              323.2,
+              356.7
+            ],
+            [
+              "2021",
+              316.8,
+              332.3
+            ],
+            [
+              "2022",
+              313.6,
+              341.8
+            ],
+            [
+              "2023",
+              313.6,
+              337.3
+            ],
+            [
+              "2024",
+              310.4,
+              344
+            ],
+            [
+              "2025",
+              306.2,
+              339.7
+            ],
+            [
+              "2026",
+              313.6,
+              339.6
+            ]
+          ],
+          "compare": true
+        },
+        "菜籽油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              674.7,
+              860
+            ],
+            [
+              "2018",
+              643.5,
+              830
+            ],
+            [
+              "2019",
+              604.5,
+              800
+            ],
+            [
+              "2020",
+              624,
+              800
+            ],
+            [
+              "2021",
+              643.5,
+              850
+            ],
+            [
+              "2022",
+              760.5,
+              880
+            ],
+            [
+              "2023",
+              772.2,
+              970
+            ],
+            [
+              "2024",
+              783.9,
+              1035
+            ],
+            [
+              "2025",
+              756.6,
+              970
+            ],
+            [
+              "2026",
+              780,
+              990
+            ]
+          ],
+          "compare": true
+        },
+        "豆油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              1612.8,
+              1650
+            ],
+            [
+              "2018",
+              1523.2,
+              1585
+            ],
+            [
+              "2019",
+              1639.7,
+              1710
+            ],
+            [
+              "2020",
+              1702.4,
+              1780
+            ],
+            [
+              "2021",
+              1612.8,
+              1710
+            ],
+            [
+              "2022",
+              1824,
+              1790
+            ],
+            [
+              "2023",
+              1881,
+              1890
+            ],
+            [
+              "2024",
+              2010,
+              2050
+            ],
+            [
+              "2025",
+              2180,
+              2080
+            ],
+            [
+              "2026",
+              2155.6,
+              2070
+            ]
+          ],
+          "compare": true
+        },
+        "葵花籽油": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              64.5,
+              142.8
+            ],
+            [
+              "2018",
+              46.6,
+              149.6
+            ],
+            [
+              "2019",
+              43,
+              217.6
+            ],
+            [
+              "2020",
+              43,
+              206.7
+            ],
+            [
+              "2021",
+              44.8,
+              95.5
+            ],
+            [
+              "2022",
+              25.1,
+              180.3
+            ],
+            [
+              "2023",
+              21.5,
+              141.9
+            ],
+            [
+              "2024",
+              18.8,
+              71.7
+            ],
+            [
+              "2025",
+              23,
+              82.5
+            ],
+            [
+              "2026",
+              26.4,
+              141.1
+            ]
+          ],
+          "compare": true
+        },
+        "棉籽": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              895.3,
+              906.9
+            ],
+            [
+              "2018",
+              903.6,
+              904.7
+            ],
+            [
+              "2019",
+              891.9,
+              892.4
+            ],
+            [
+              "2020",
+              971.5,
+              978.7
+            ],
+            [
+              "2021",
+              885.3,
+              915
+            ],
+            [
+              "2022",
+              1019.6,
+              1086.1
+            ],
+            [
+              "2023",
+              906.9,
+              975.7
+            ],
+            [
+              "2024",
+              1061.1,
+              1092.7
+            ],
+            [
+              "2025",
+              1187.1,
+              1203.2
+            ],
+            [
+              "2026",
+              1127.4,
+              1160.9
+            ]
+          ],
+          "compare": true
+        },
+        "花生": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              1709.2,
+              1667.5
+            ],
+            [
+              "2018",
+              1733.3,
+              1715.3
+            ],
+            [
+              "2019",
+              1752,
+              1831.9
+            ],
+            [
+              "2020",
+              1799.3,
+              1891
+            ],
+            [
+              "2021",
+              1830.8,
+              1863.8
+            ],
+            [
+              "2022",
+              1833,
+              1881.2
+            ],
+            [
+              "2023",
+              1923.1,
+              1937.4
+            ],
+            [
+              "2024",
+              1900,
+              1877.3
+            ],
+            [
+              "2025",
+              1840,
+              1806
+            ],
+            [
+              "2026",
+              1800,
+              1825
+            ]
+          ],
+          "compare": true
+        },
+        "油菜籽": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              1328.1,
+              1790
+            ],
+            [
+              "2018",
+              1348.5,
+              1710
+            ],
+            [
+              "2019",
+              1404.9,
+              1610
+            ],
+            [
+              "2020",
+              1471.4,
+              1665
+            ],
+            [
+              "2021",
+              1553.1,
+              1717.5
+            ],
+            [
+              "2022",
+              1631.7,
+              2032.5
+            ],
+            [
+              "2023",
+              1580,
+              2067.5
+            ],
+            [
+              "2024",
+              1580,
+              2092.5
+            ],
+            [
+              "2025",
+              1600,
+              2022.5
+            ],
+            [
+              "2026",
+              1620,
+              2082.5
+            ]
+          ],
+          "compare": true
+        },
+        "大豆": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              1528.3,
+              10680
+            ],
+            [
+              "2018",
+              1596.7,
+              10260
+            ],
+            [
+              "2019",
+              1809.2,
+              11040
+            ],
+            [
+              "2020",
+              1960.2,
+              11490
+            ],
+            [
+              "2021",
+              1639.5,
+              11030
+            ],
+            [
+              "2022",
+              2028.4,
+              11750
+            ],
+            [
+              "2023",
+              2084,
+              12180
+            ],
+            [
+              "2024",
+              2065,
+              12740
+            ],
+            [
+              "2025",
+              2090,
+              13390
+            ],
+            [
+              "2026",
+              2100,
+              13600
+            ]
+          ],
+          "compare": true
+        },
+        "葵花籽": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              314.9,
+              287.5
+            ],
+            [
+              "2018",
+              249.4,
+              230
+            ],
+            [
+              "2019",
+              266.4,
+              220
+            ],
+            [
+              "2020",
+              257,
+              220
+            ],
+            [
+              "2021",
+              215.4,
+              225
+            ],
+            [
+              "2022",
+              174.1,
+              168
+            ],
+            [
+              "2023",
+              198.3,
+              158
+            ],
+            [
+              "2024",
+              175,
+              144.5
+            ],
+            [
+              "2025",
+              220,
+              158
+            ],
+            [
+              "2026",
+              223,
+              172
+            ]
+          ],
+          "compare": true
+        },
+        "大米": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              14887.3,
+              14250.9
+            ],
+            [
+              "2018",
+              14849,
+              14292
+            ],
+            [
+              "2019",
+              14673,
+              14523
+            ],
+            [
+              "2020",
+              14830,
+              15029.3
+            ],
+            [
+              "2021",
+              14899,
+              15636
+            ],
+            [
+              "2022",
+              14594.6,
+              15499.4
+            ],
+            [
+              "2023",
+              14462,
+              14811.5
+            ],
+            [
+              "2024",
+              14527.5,
+              14495.7
+            ],
+            [
+              "2025",
+              14632.9,
+              14735.1
+            ],
+            [
+              "2026",
+              14700,
+              14680
+            ]
+          ],
+          "compare": true
+        },
+        "食糖": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。需求采用总消耗量，含非食用消耗。",
+          "rows": [
+            [
+              "2017",
+              1030,
+              1570
+            ],
+            [
+              "2018",
+              1076,
+              1580
+            ],
+            [
+              "2019",
+              1040,
+              1540
+            ],
+            [
+              "2020",
+              1060,
+              1550
+            ],
+            [
+              "2021",
+              960,
+              1499.9
+            ],
+            [
+              "2022",
+              896,
+              1554.1
+            ],
+            [
+              "2023",
+              996,
+              1550
+            ],
+            [
+              "2024",
+              1116,
+              1540
+            ],
+            [
+              "2025",
+              1295,
+              1540
+            ],
+            [
+              "2026",
+              1337,
+              1550
+            ]
+          ],
+          "compare": true
+        },
+        "小麦": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "市场年度，按起始年标注，最近年度可能为预测。国内产量与国内消费量之差，未计入进出口和库存。",
+          "rows": [
+            [
+              "2017",
+              13424.1,
+              12100
+            ],
+            [
+              "2018",
+              13144.1,
+              12500
+            ],
+            [
+              "2019",
+              13360,
+              12600
+            ],
+            [
+              "2020",
+              13425,
+              15500
+            ],
+            [
+              "2021",
+              13694.6,
+              14800
+            ],
+            [
+              "2022",
+              13772.3,
+              14800
+            ],
+            [
+              "2023",
+              13659,
+              15350
+            ],
+            [
+              "2024",
+              14009.9,
+              15000
+            ],
+            [
+              "2025",
+              14007,
+              15000
+            ],
+            [
+              "2026",
+              14100,
+              14900
+            ]
+          ],
+          "compare": true
+        }
+      },
+      "hash": "fd93e6fd244ce0e212957d6c377dc1b57c09a75875b48587e2d83bdcb0cf5f4d",
+      "checked": "2026-12-15T05:55:24.270Z",
+      "success": "2026-12-15T05:55:24.270Z",
+      "updated": "2026-12-15T05:32:48.007Z",
+      "modified": "Thu, 10 Dec 2026 16:44:47 GMT",
+      "failure": null
+    },
+    "nbs": {
+      "title": "国家统计局 · 工业生产月报",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "hash": "ffbfb72073e4a9e2a57cccd5545c641c45c2e24c96fdcc392dbe414ca9166b93",
+      "etag": null,
+      "modified": null,
+      "items": {
+        "布匹": {
+          "area": "中国",
+          "unit": "亿米",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为布（亿米）。",
+          "rows": [
+            [
+              "2026-11",
+              27,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "硫酸": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。折 100% 计。原表项目为硫酸（折100％）（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              804,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "烧碱": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。折 100% 计。原表项目为烧碱（折100％）（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              373,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "乙烯": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为乙烯（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              338,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "化学纤维": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为化学纤维（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              686,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "平板玻璃": {
+          "area": "中国",
+          "unit": "万重量箱",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为平板玻璃（万重量箱）。",
+          "rows": [
+            [
+              "2026-11",
+              6541,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "钢材": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为钢材（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              11165,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "金属切削机床": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为金属切削机床（万台）。",
+          "rows": [
+            [
+              "2026-11",
+              8,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "工业机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为工业机器人（套）。",
+          "rows": [
+            [
+              "2026-11",
+              94121,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "服务机器人": {
+          "area": "中国",
+          "unit": "套",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为服务机器人（套）。",
+          "rows": [
+            [
+              "2026-11",
+              1501037,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "新能源汽车": {
+          "area": "中国",
+          "unit": "万辆",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：新能源汽车（万辆）。",
+          "rows": [
+            [
+              "2026-11",
+              208.7,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "光伏电池片": {
+          "area": "中国",
+          "unit": "万千瓦",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为太阳能电池（光伏电池）（万千瓦）。",
+          "rows": [
+            [
+              "2026-11",
+              7747,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "智能手机": {
+          "area": "中国",
+          "unit": "万台",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为其中：智能手机（万台）。",
+          "rows": [
+            [
+              "2026-11",
+              8095,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "集成电路": {
+          "area": "中国",
+          "unit": "亿块",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为集成电路（亿块）。",
+          "rows": [
+            [
+              "2026-11",
+              531,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "焦炭": {
+          "area": "中国",
+          "unit": "万吨",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为焦炭（万吨）。",
+          "rows": [
+            [
+              "2026-11",
+              3818,
+              null
+            ]
+          ],
+          "compare": false
+        },
+        "火电": {
+          "area": "中国",
+          "unit": "亿千瓦时",
+          "note": "国家统计局规模以上工业企业当月产量。原表项目为火力发电量（亿千瓦时）。",
+          "rows": [
+            [
+              "2026-11",
+              5121,
+              null
+            ]
+          ],
+          "compare": false
+        }
+      },
+      "updated": "2026-12-15T05:50:25.343Z",
+      "checked": "2026-12-15T05:55:23.856Z",
+      "failure": null,
+      "success": "2026-12-15T05:55:23.856Z"
+    }
+  },
+  "lastCheck": "2026-12-15T05:55:30.433Z"
+}

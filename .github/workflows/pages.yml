@@ -1,0 +1,63 @@
+name: Publish ChainScope
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - uses: actions/cache/restore@v4
+        if: github.event_name != 'push'
+        with:
+          path: |
+            data/snapshot.json
+            data/world-*.json
+            data/trade.json
+          key: public-feeds-v1-${{ github.run_id }}
+          restore-keys: public-feeds-v1-
+      - name: Check public sources with cached fallback
+        if: github.event_name != 'push'
+        run: |
+          npm run refresh || echo "::warning::Some sources could not be refreshed. Using last verified records."
+          node scripts/trade.mjs due
+      - run: npm test
+      - run: npm run build
+      - uses: actions/cache/save@v4
+        if: github.event_name != 'push'
+        with:
+          path: |
+            data/snapshot.json
+            data/world-*.json
+            data/trade.json
+          key: public-feeds-v1-${{ github.run_id }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: site
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
